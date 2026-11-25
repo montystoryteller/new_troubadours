@@ -1367,6 +1367,15 @@
             </div>
 
             <div class="field-row">
+                <label>Convenor(s)</label>
+                <div>
+                    <div id="club-convenors-field"></div>
+                    <div class="field-hint">Optional. Who runs the club night. One is saved as <code>convenor</code>,
+                        two or more as <code>convenors</code>. A name not already listed creates a new performer.</div>
+                </div>
+            </div>
+
+            <div class="field-row">
                 <label>Club flyer</label>
                 <input type="text" id="club-flyer"
                     placeholder="filename.jpg — generic flyer shown when there's no event-specific one">
@@ -1637,7 +1646,8 @@
                     <code>venue_id</code> and <code>promoter_venues</code> against <code>venues</code>; and
                     <code>performer_id</code>, <code>performer_ids</code>, <code>other_performer_ids</code>,
                     <code>support_performer_ids</code>, <code>host_performer_id</code>, <code>host_id</code>,
-                    <code>promoter_artists</code> and club <code>feature_slots</code> against
+                    <code>promoter_artists</code> and club <code>convenor</code>, <code>convenors</code> and
+                    <code>feature_slots</code> against
                     <code>performers</code> — including nested ones in tour dates, show dates, festival schedules
                     and club alternate locations. Each orphan lists where it's used, a "did you mean" guess, and a
                     note if the same id exists in a different registry (usually the right id in the wrong field).
@@ -6026,9 +6036,26 @@
         // form manages itself; anything else on an edited record
         // (feature_slots, location, geocode_missing, themes, legacy flyers…)
         // is carried over untouched.
-        const CLUB_FORM_KEYS = ["id", "name", "club", "category", "schedule", "exceptions", "time", "price", "venue_id", "description", "club_flyer", "promoter_id", "link", "facebook", "instagram", "ticketing_url", "email", "phone", "contact_form", "online", "isPromoter"];
+        const CLUB_FORM_KEYS = ["id", "name", "club", "category", "schedule", "exceptions", "time", "price", "venue_id", "description", "club_flyer", "promoter_id", "link", "facebook", "instagram", "ticketing_url", "email", "phone", "contact_form", "online", "isPromoter", "convenor", "convenors"];
         let clubKeyAutoValue = "";
         let clubVenueField;
+        let clubConvenorsField;
+        let clubConvenorsLoaded = ""; // field text as loaded, to spot edits
+
+        // `convenor` and `convenors` are both read, each an id or a list of ids.
+        function clubConvenorIds(club) {
+            return [...new Set([club.convenor, club.convenors].flat().filter(Boolean))];
+        }
+
+        function clubConvenorsText() {
+            return clubConvenorsField.rows().map(row => row._field.input.value.trim()).filter(Boolean).join("\n");
+        }
+
+        function initClubConvenorsField(ids) {
+            clubConvenorsField = buildPerformerIdListField(document.getElementById("club-convenors-field"), "Add another convenor");
+            if (ids.length) populatePerformerIdListField(clubConvenorsField, ids);
+            clubConvenorsLoaded = clubConvenorsText();
+        }
 
         // Club ids in use: as loaded, plus any created/edited this session.
         function allClubIds() {
@@ -6084,6 +6111,7 @@
             clubVenueField = buildEntityField(document.getElementById("club-venue-field"), "venue");
             clubVenueField.input.value = venueLabel(match.venue_id);
             clubVenueField.input.dispatchEvent(new Event("input"));
+            initClubConvenorsField(clubConvenorIds(match));
         }
 
         function findClubByName(name) {
@@ -6094,6 +6122,7 @@
 
         function initClubForm() {
             clubVenueField = buildEntityField(document.getElementById("club-venue-field"), "venue");
+            initClubConvenorsField([]);
             clubMatcher = makeRecordMatcher({
                 statusEl: document.getElementById("club-name-status"),
                 // id here is the club's NAME (see updatedClubs) — `club` (the slug) can be missing or shared.
@@ -6152,6 +6181,14 @@
             if (text("club-contact-form")) record.contact_form = text("club-contact-form");
             if (document.getElementById("club-online").checked) record.online = true;
             if (document.getElementById("club-is-promoter").checked) record.isPromoter = true;
+            if (editing && editing.original && clubConvenorsText() === clubConvenorsLoaded) {
+                // Untouched: keep convenor / convenors exactly as they were.
+                ["convenor", "convenors"].forEach(k => { if (k in editing.original) record[k] = editing.original[k]; });
+            } else {
+                const convenorIds = [...new Set(readPerformerIdListField(clubConvenorsField))];
+                if (convenorIds.length === 1) record.convenor = convenorIds[0];
+                else if (convenorIds.length > 1) record.convenors = convenorIds;
+            }
             if (editing && editing.original) {
                 Object.keys(editing.original).forEach(k => {
                     if (!CLUB_FORM_KEYS.includes(k) && !(k in record)) record[k] = editing.original[k];
@@ -7948,6 +7985,7 @@
             other_performer_ids: "performer", support_performer_ids: "performer",
             host_performer_id: "performer", host_id: "performer",
             promoter_artists: "performer",
+            convenor: "performer", convenors: "performer",
         };
         const ORPHAN_KIND_LABELS = { club: "Club", promoter: "Promoter", venue: "Venue", performer: "Performer" };
         const ORPHAN_PLACEHOLDER_RE = /^(tbc|tba)$/i;
