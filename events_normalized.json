@@ -9262,6 +9262,20 @@
       "eventId": "20251205-red-phoenix-the-prize-old-mummers-butser-ancient-farm-hampshire"
     },
     {
+      "name": "The Cailleach Comes: a Storytelling Open Mic",
+      "showname": "The Cailleach Comes: a Storytelling Open Mic",
+      "date": "06/12/2026",
+      "venue_id": "wheel-of-fate-edinburgh",
+      "eventId": "20261206-unknown-performer-wheel-of-fate-edinburgh",
+      "date_added": "30/11/2026",
+      "time": "6:30-8:30pm",
+      "price": "£6.30 / £5.36",
+      "description": "The nights draw in and the Queen of Winter lays her snow-white plaid over the land.\n\n\n\nFor uncounted years, people in Scotland have drawn together on the long winter nights, shared the comfort of the hearth, and told stories. Join us in a continuation of this tradition with THE CAILLEACH COMES, an open-mic storytelling night. Storyteller Frankie Regalia will host the evening, calling down stories of Beira, also known as the Cailleach, the Queen of Winter, the Storm Crone.\n\n\n\nYou are invited to share a story, poem, song, riddle, or anything else that will delight, enchant, or spook our gathering. Please keep all performances to a maximum of ten minutes. We also highly encourage you to recite from memory anything that you want to share, rather than read aloud. You are also more than welcome to come and enjoy the performances without sharing anything yourself.\n\n\n\nFor THE CAILLEACH COMES, we are drawing on generations of practice and tradition. Winter brings long, dark nights in Scotland. People would gather together around the communal hearth to conserve fuel and pass the long hours with stories of strange spirits, heroic deeds, or puzzling riddles. This tradition built connection amongst remote communities and allowed centuries-old lore to be passed down through the ages. Storytelling is one of the oldest art forms in the world. Come be a part of it.\n\n\n\nThis event is BYOB, and tickets can be purchased on our website for £6. It will start around 18:30 and finish around 20:30, with a short interval in the middle. Due to BYOB, this event is strictly 18+. We ask that you do not arrive already intoxicated.\n\n\n\nBe sure to arrive 5-10 minutes early to make the most of your time!",
+      "event_flyer": "2026_12_06_calleach_wheel_fate.jpg",
+      "ticket_url": "https://www.wheeloffate.co.uk/products/the-cailleach-comes-a-storytelling-open-mic",
+      "isSpecial": true
+    },
+    {
       "name": "Lilith: The Other Side of the Story [Katy Cawkwell]",
       "showname": "Lilith: The Other Side of the Story",
       "date": "06/12/2025",
@@ -9347,6 +9361,21 @@
       "venue_id": "torriano-meeting-house-london",
       "performer_id": "amelia-ace-armande",
       "eventId": "20251210-amelia-ace-armande-torriano-meeting-house-london"
+    },
+    {
+      "name": "Do You Know What Women Want? [Lords of Misrule]",
+      "showname": "Do You Know What Women Want?",
+      "date": [
+        "11/12/2026",
+        "12/12/2026"
+      ],
+      "venue_id": "the-church-of-st-mary-bishophill-junior",
+      "performer_id": "lords-of-misrule",
+      "date_added": "30/11/2026",
+      "time": "Doors 7.30pm, start 8pm",
+      "price": "£8 / £6 conc",
+      "description": "The Marriage of Sir Gawain and Dame Ragnelle  — A tale of honour, betrayal and stupidity",
+      "isSpecial": true
     },
     {
       "name": "Dark tales for dark nights — Christmas special [P. D. Brown]",
@@ -14200,7 +14229,7 @@
       "isSpecial": true
     },
     {
-      "name": "Christmas Tales [Woolly Tellers]",
+      "name": "Christmas Tales at the Fox & Grapes [Woolly Tellers]",
       "showname": "Christmas Tales",
       "date": "06/12/2026",
       "venue_id": "fox-grapes-nottingham",
@@ -14210,7 +14239,22 @@
       "event_flyer": "2026_12_20_woolly_christmas_fox_grapes.jpg",
       "time": "Doors open 5pm for a 6pm start",
       "price": "£10 advance, £12 on the door",
-      "ticket_url": "https://gifts.castlerockbrewery.co.uk/shop/christmas-tales-with-the-woolly-tellers",
+      "ticket_url": "https://www.castlerockbrewery.co.uk/events/story-telling-woolly-tellers-fox-grapes-christmas/",
+      "isSpecial": true
+    },
+    {
+      "name": "Christmas Tales at the Horse & Plough [Woolly Tellers]",
+      "showname": "Christmas Tales",
+      "date": "08/12/2026",
+      "venue_id": "horse-and-plough-bingham",
+      "performer_id": "woolly-tellers",
+      "eventId": "20261208-woolly-tellers-horse-and-plough-bingham",
+      "date_added": "30/11/2026",
+      "time": "Doors 6:30pm for 7:30pm performance",
+      "price": "£8 in advance, £10 on the door",
+      "description": "Don't miss out on an evening of Christmas Tales from the Woolly Tellers, performed at the Horse & Plough!\n\n\n\nCome and join us for an enchanting evening of festive tales and Christmas storytelling in this truly unique venue. Heart-warming stories that capture the spirit of Christmas. Bring a touch of nostalgia to this special time of year.",
+      "event_flyer": "2026_12_08_woolly_plough_christmas_tales.jpg",
+      "ticket_url": "https://www.castlerockbrewery.co.uk/events/christmas-tales-horse-and-plough/",
       "isSpecial": true
     },
     {
@@ -14226,6 +14270,21 @@
       "description": "Join Monty (Storyteller) for another evening of traditional tales at the Crown & Sceptre, Ross-on-Wye.\n\n\n\nSet includes:\n\n\n\n- Sir Cleges & the Winter Cherries\n- Sir Gawain & the Green Knight\n- The Cursed Dancers of Colbeck\n- The Juniper Tree\n\n\n\nThere may be merch..",
       "event_flyer": "2026_12_08_crown_sceptre_winter_cherries.png",
       "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2504311",
+      "isSpecial": true
+    },
+    {
+      "name": "The Dreamwatcher: Bulgarian Folk Tales in English & Live Music for Adults [A Spell In Time]",
+      "showname": "The Dreamwatcher: Bulgarian Folk Tales in English & Live Music for Adults",
+      "date": "10/12/2026",
+      "venue_id": "the-piano-house-belsize-park",
+      "performer_id": "a-spell-in-time",
+      "eventId": "1936108880698606",
+      "date_added": "30/11/2026",
+      "time": "Doots 7pm, start 7:30pm",
+      "price": "£15 (+ £1.96) / concs. £10 (+ £1.55)",
+      "description": "Enter the world of Bulgarian folklore through traditional storytelling and evocative live music. An intimate evening for adults.\n\n\n\nSeductive serpents, wild men and giant brides: enter the strange and beautiful world of Bulgarian myth and folklore.\n\n\n\nThe Piano House welcomes A Spell in Time for The Dreamwatcher — Tales of Hidden Bulgaria, an evening of traditional storytelling for adults woven together with evocative live music.\n\n\n\nGather close to the performers as they bring these tales to life. Let the stories and music carry you somewhere unfamiliar, offering a different way to encounter Bulgaria’s rich storytelling traditions.\n\n\n\nYou don’t need any previous knowledge of Bulgarian culture. Bring your curiosity and settle in for an intimate evening of magical tales for the darkest nights.",
+      "event_flyer": "2026_12_10_sheehan_dreamwatcher.jpg",
+      "ticket_url": "https://www.eventbrite.co.uk/e/the-dreamwatcher-bulgarian-folk-tales-in-english-live-music-for-adults-tickets-2003659536611",
       "isSpecial": true
     },
     {
@@ -14315,6 +14374,24 @@
       "price": "£7",
       "description": "An evening of tales for a Winter's night in Cowes most intimate storytelling venue.\n\n\n\nBooking essential from the venue.",
       "event_flyer": "2026_12_17_carvel_winter.png",
+      "isSpecial": true
+    },
+    {
+      "name": "Tales and Songs from 1001 Nights (aka The Arabian Nights) [Alastair K. Daniel & Louise Howlett]",
+      "showname": "Tales and Songs from 1001 Nights (aka The Arabian Nights)",
+      "date": "19/12/2026",
+      "venue_id": "st-johns-church-hall-worcester-park",
+      "performer_ids": [
+        "alastair-k-daniel",
+        "louise-howlett"
+      ],
+      "eventId": "20261219-alastair-k-daniel-st-johns-church-hall-worcester-park",
+      "date_added": "30/11/2026",
+      "time": "7.30pm",
+      "price": "£10 (adult), £5 (children + concessions), £25 (family), incl. seasonal refreshments.",
+      "description": "An evening of songs connected with, and stories from, The Tales from 1001 Nights (often called The Arabian Nights). Brought to you by Alasitair K. aniel and Louise Howlett.\n\n\n\nTo reserve tickets, direct message Alatari Daniel through Facebook or use the 'Click here to contact Alastair' button on www.storytent.co.uk",
+      "event_flyer": "2026_12_19_ak_daniel_1001_nights.jpg",
+      "facebook": "https://www.facebook.com/groups/ukstorytellingevents/posts/1009964494903931",
       "isSpecial": true
     },
     {
@@ -15229,6 +15306,24 @@
         -3.18175
       ]
     },
+    "wheel-of-fate-edinburgh": {
+      "id": "wheel-of-fate-edinburgh",
+      "name": "Wheel of Fate, Edinburgh",
+      "venue_type": "Other / unknown",
+      "city": "Edinburgh",
+      "postcode": "EH7 4AF",
+      "full_address": "Wheel of Fate, 24 Haddington Place, Edinburgh, EH7 4AF",
+      "url": "https://www.wheeloffate.co.uk/",
+      "email": "info@wheeloffate.co.uk",
+      "phone": "+44 783 156 0135",
+      "facebook": "wheeloffateedi",
+      "instagram": "wheeloffateedi",
+      "description": "Edinburgh's home for folk arts & witch crafts!\n\n\n\nA creative space prioritising local, ethically sourced crafting materials and supplies. Wheel of Fate offers visitors an authentic, hands-on experience: not just an item to take away, but the knowledge of how to make that item themselves from scratch.",
+      "latlon": [
+        55.96029,
+        -3.18259
+      ]
+    },
     "voodoo-rooms-edinburgh": {
       "id": "voodoo-rooms-edinburgh",
       "name": "Voodoo Rooms, Edinburgh",
@@ -15857,6 +15952,20 @@
       "latlon": [
         52.05641,
         1.16418
+      ]
+    },
+    "the-piano-house-belsize-park": {
+      "id": "the-piano-house-belsize-park",
+      "name": "The Piano House, Belsize Park",
+      "venue_type": "Other / unknown",
+      "city": "London",
+      "postcode": "NW3 4YD",
+      "full_address": "The Piano House, 41 England's Lane, London, NW3 4YD",
+      "ticketing_url": "https://www.eventbrite.co.uk/o/121874289700",
+      "description": "The Piano House is an intimate concert space in Belsize Park dedicated to piano recitals, chamber performances, and family-friendly musical storytelling. Filled with multiple pianos and serving as home to the Maria Vraka Music Academy, it offers a welcoming, community-focused setting for classical and acoustic music lovers.",
+      "latlon": [
+        51.54559,
+        -0.16221
       ]
     },
     "torriano-meeting-house-london": {
@@ -22313,6 +22422,20 @@
         -1.05944
       ]
     },
+    "the-church-of-st-mary-bishophill-junior": {
+      "id": "the-church-of-st-mary-bishophill-junior",
+      "name": "The Church of St Mary, Bishophill Junior",
+      "venue_type": "Church / faith venue",
+      "city": "York",
+      "postcode": "YO1 6EH",
+      "full_address": "The Church of St Mary, Bishophill Junior, York, YO16EH",
+      "url": "https://www.stmary-bishophill.co.uk/",
+      "facebook": "The-Friends-of-St-Marys-Bishophill-Jnr-York-707905029274817",
+      "latlon": [
+        53.95689,
+        -1.08589
+      ]
+    },
     "the-cyclist-york": {
       "id": "the-cyclist-york",
       "name": "The Cyclist, York",
@@ -23706,6 +23829,15 @@
       "bio": "Musician; often collaborates with his wife, storyteller Riikka Polonen.",
       "type": "musician",
       "facebook": "richard.rajaaho",
+      "musician": true
+    },
+    "louise-howlett": {
+      "id": "louise-howlett",
+      "name": "Louise Howlett",
+      "url": "https://www.louisehowlett.com/",
+      "bio": "Louise Howlett, originally from the UK, studied singing at the Royal College of Music.  Her love of classical, jazz and broadway meant she followed a diverse path of music making which led her to South Africa. Combining her administrative skills with her artistic flair, she has become a one of a kind classical music advocate, curator and performer. Establishing a connection with the audience through storytelling and personal interaction is a hallmark of Louise’s musical approach, both in her own performances and in the concerts and events she curates.",
+      "type": "Singer",
+      "facebook": "louise.howlett.2025",
       "musician": true
     },
     "riikka-polonen": {
@@ -25396,6 +25528,14 @@
       "bio": "Shereen Saif is a writer and performance maker working across theatre, dance, storytelling,\nconceptual art and site-responsive practice. Rooted in Indian performance traditions, her\nwork is driven by curiosity about people, places and the stories that shape us.",
       "facebook": "shereen.saifudeen",
       "instagram": "shereensaifme"
+    },
+    "lords-of-misrule": {
+      "id": "lords-of-misrule",
+      "name": "Lords of Misrule",
+      "bio": "Medieval drama group at the Centre for Medieval Studies at the University of York",
+      "facebook": "lordsofmisrulecms",
+      "instagram": "lords.ofmisrule",
+      "email": "lordsofmisrule@gmail.com"
     },
     "simon-heywood": {
       "id": "simon-heywood",
