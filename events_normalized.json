@@ -14394,37 +14394,6 @@
       "isSpecial": true
     },
     {
-      "name": "Tales and Songs from 1001 Nights (aka The Arabian Nights) [Alastair K. Daniel & Louise Howlett]",
-      "showname": "Tales and Songs from 1001 Nights (aka The Arabian Nights)",
-      "date": "19/12/2026",
-      "venue_id": "st-johns-church-hall-worcester-park",
-      "performer_ids": [
-        "alastair-k-daniel",
-        "louise-howlett"
-      ],
-      "eventId": "20261219-alastair-k-daniel-st-johns-church-hall-worcester-park",
-      "date_added": "30/11/2026",
-      "time": "7.30pm",
-      "price": "£10 (adult), £5 (children + concessions), £25 (family), incl. seasonal refreshments.",
-      "description": "An evening of songs connected with, and stories from, The Tales from 1001 Nights (often called The Arabian Nights). Brought to you by Alasitair K. aniel and Louise Howlett.\n\n\n\nTo reserve tickets, direct message Alatari Daniel through Facebook or use the 'Click here to contact Alastair' button on www.storytent.co.uk",
-      "event_flyer": "2026_12_19_ak_daniel_1001_nights.jpg",
-      "facebook": "https://www.facebook.com/groups/ukstorytellingevents/posts/1009964494903931",
-      "isSpecial": true
-    },
-    {
-      "name": "Midwinter Storytelling",
-      "showname": "Midwinter Storytelling",
-      "date": "20/12/2026",
-      "venue_id": "felin-uchaf",
-      "eventId": "20261220-unknown-performer-felin-uchaf",
-      "date_added": "11/11/2026",
-      "time": "19:00 – 20:50",
-      "price": "£10.00 (+ £0.25) / £5.00 (+ £0.13)",
-      "description": "Join us in Caffi'r Felin for a seasonal feast of Candlelit Tales to celebrate the old year's turning and Christmas festival.\n\n\n\nA winter's journey through time and traditions!\n\n\n\nDoors open at 6.30, storytelling starts at 7pm.\n\n\n\nHot & cold drinks, and homemade cakes will be available to purchase during the evening.\n\n\n\n*Limited seating, please make sure to purchase your tickets online beforehand (no tickets at the door)",
-      "ticket_url": "https://www.felinwales.org/event-details-registration/midwinter-storytelling-2",
-      "isSpecial": true
-    },
-    {
       "name": "Winter's Dream — Storytelling for Winter Solstice [Henry Everett and Hannah Sneyd]",
       "showname": "Winter's Dream — Storytelling for Winter Solstice",
       "date": "18/12/2026",
@@ -14485,6 +14454,37 @@
       "age_rating": "16+",
       "min_age": 16,
       "eventId": "20261219-janet-crouch-rectory-cottages-bletchley"
+    },
+    {
+      "name": "Tales and Songs from 1001 Nights (aka The Arabian Nights) [Alastair K. Daniel & Louise Howlett]",
+      "showname": "Tales and Songs from 1001 Nights (aka The Arabian Nights)",
+      "date": "19/12/2026",
+      "venue_id": "st-johns-church-hall-worcester-park",
+      "performer_ids": [
+        "alastair-k-daniel",
+        "louise-howlett"
+      ],
+      "eventId": "20261219-alastair-k-daniel-st-johns-church-hall-worcester-park",
+      "date_added": "30/11/2026",
+      "time": "7.30pm",
+      "price": "£10 (adult), £5 (children + concessions), £25 (family), incl. seasonal refreshments.",
+      "description": "An evening of songs connected with, and stories from, The Tales from 1001 Nights (often called The Arabian Nights). Brought to you by Alasitair K. aniel and Louise Howlett.\n\n\n\nTo reserve tickets, direct message Alatari Daniel through Facebook or use the 'Click here to contact Alastair' button on www.storytent.co.uk",
+      "event_flyer": "2026_12_19_ak_daniel_1001_nights.jpg",
+      "facebook": "https://www.facebook.com/groups/ukstorytellingevents/posts/1009964494903931",
+      "isSpecial": true
+    },
+    {
+      "name": "Midwinter Storytelling",
+      "showname": "Midwinter Storytelling",
+      "date": "20/12/2026",
+      "venue_id": "felin-uchaf",
+      "eventId": "20261220-unknown-performer-felin-uchaf",
+      "date_added": "11/11/2026",
+      "time": "19:00 – 20:50",
+      "price": "£10.00 (+ £0.25) / £5.00 (+ £0.13)",
+      "description": "Join us in Caffi'r Felin for a seasonal feast of Candlelit Tales to celebrate the old year's turning and Christmas festival.\n\n\n\nA winter's journey through time and traditions!\n\n\n\nDoors open at 6.30, storytelling starts at 7pm.\n\n\n\nHot & cold drinks, and homemade cakes will be available to purchase during the evening.\n\n\n\n*Limited seating, please make sure to purchase your tickets online beforehand (no tickets at the door)",
+      "ticket_url": "https://www.felinwales.org/event-details-registration/midwinter-storytelling-2",
+      "isSpecial": true
     },
     {
       "name": "Two Sagas for the Solstice [P. D. Brown / Half Man, Half Myth]",
