@@ -2175,9 +2175,10 @@
       "video_trailer": "https://www.youtube.com/watch?v=qalni2GSq3g",
       "isSpecial": true
     },
-    "spell-in-time-beyond-noine-forests": {
+    "spell-in-time-beyond-nine-forests": {
       "name": "Beyond Nine Forests: Tales of Hidden Bulgaria [A Spell in Time",
       "showname": "Beyond Nine Forests: Tales of Hidden Bulgaria",
+      "previous_id": "spell-in-time-beyond-noine-forests",
       "show_dates": [
         {
           "date": "06/05/2026",
@@ -2188,7 +2189,8 @@
           "date_added": "16/04/2026",
           "fb_event": 973373088378981,
           "venue_id": "cecil-sharp-house-london",
-          "eventId": "R-spell-in-time-beyond-noine-forests-20260506-cecil-sharp-house-london"
+          "eventId": "R-spell-in-time-beyond-nine-forests-20260506-cecil-sharp-house-london",
+          "previous_id": "R-spell-in-time-beyond-noine-forests-20260506-cecil-sharp-house-london"
         },
         {
           "date": "25/09/2026",
@@ -2198,7 +2200,17 @@
           "date_added": "13/09/2026",
           "fb_event": 2973225573010078,
           "venue_id": "all-good-bookshop-wood-green",
-          "eventId": "R-spell-in-time-beyond-noine-forests-20260925-all-good-bookshop-wood-green"
+          "eventId": "R-spell-in-time-beyond-nine-forests-20260925-all-good-bookshop-wood-green",
+          "previous_id": "R-spell-in-time-beyond-noine-forests-20260925-all-good-bookshop-wood-green"
+        },
+        {
+          "date": "21/09/2027",
+          "venue_id": "alder-sheffield",
+          "time": "Doors 7pm, start 7.30pm",
+          "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+          "date_added": "30/11/2026",
+          "club": "sheffieldstoryforge",
+          "eventId": "R-spell-in-time-beyond-nine-forests-20270921-alder-sheffield"
         }
       ],
       "description": "An evening of spine-tingling songs from the glorious London Bulgarian Choir led by Dessislava Stefanova, and heart-stirring stories from A Spell In Time, to celebrate the launch of Moni Georgieva Sheehan's ground-breaking book, Beyond Nine Forests: Tales of Hidden Bulgaria. This stunning collection of Bulgarian traditional tales explores the hidden world of Bulgarian myth and folklore, a world of seductive dragons, magical women, giant-hearted heroes, vampires and demons of the night.\n\n\n\nTranslated and retold from authentic sources, these tales are little known in the West and cross the boundaries of time and space to speak to the heart, mind and soul. With a foreword by Professor Ronald Hutton, the book features full-colour artwork from some of Bulgaria's finest artists.\n\n\n\nWe invite you on a journey through song, storytelling and evocative music, into Bulgaria's rich oral heritage and ancestral past. Come and be spirited away!\n\n\n\n'Beyond Nine Forests, Tales of Hidden Bulgaria' will be on sale. Books purchased at this event will be signed by the author.",
@@ -7850,7 +7862,10 @@
       "time": "7pm",
       "facebook": "https://www.facebook.com/groups/94064587663",
       "club": "sheffieldstoryforge",
-      "venue_id": "alder-sheffield"
+      "venue_id": "alder-sheffield",
+      "email": "storyforgemail@gmail.com",
+      "ticketing_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "club_flyer": "2027_story_forge.jpg"
     },
     {
       "name": "Hebden Bridge Shaggydog storytellers",
@@ -14588,6 +14603,21 @@
       "age_rating": "Adults only",
       "eventId": "20270116-jane-lambourne-rectory-cottages-bletchley"
     },
+      {
+        "name": "The Thief's Tale [Daniel Morden]",
+        "showname": "The Thief's Tale",
+        "date": "19/01/2027",
+        "venue_id": "alder-sheffield",
+        "performer_id": "daniel-morden",
+        "eventId": "20270119-daniel-morden-alder-sheffield",
+        "date_added": "30/11/2026",
+        "time": "Doors 7pm, start 7.30pm",
+        "club": "sheffieldstoryforge",
+        "price": "Recommended donation £8-10",
+        "description": "A thrilling adventure from long ago, brimming with monsters, madness and gruesome humour, told by festival favourite celebrated storyteller DANIEL MORDEN. Conall was once a hero of the people, but he has left behind his thieving ways- until three strangers come to his door and he reluctantly agrees to One Last Job, with predictably disastrous results! One part Homer's Odyssey, one part anxiety dream, THE THIEF'S TALE is demonstration of the power of a great tale well told.\n\n\n\nSuitable for anyone over 12.",
+        "ticket_url": "https://www.eventbrite.co.uk/e/the-thiefs-tale-with-master-storyteller-daniel-morden-tickets-2004288374482",
+        "isSpecial": true
+      },
     {
       "name": "Tales of Trees [Lisa Schneidau]",
       "showname": "Tales of Trees",
@@ -14636,6 +14666,22 @@
       "age_rating": "16+",
       "min_age": 16,
       "eventId": "20270207-stephen-hobbs-rectory-cottages-bletchley"
+    },
+    {
+      "name": "Bayeux Tapestry — The Full Yarn [Daisy Black]",
+      "showname": "Bayeux Tapestry — The Full Yarn",
+      "date": "10/02/2027",
+      "venue_id": "highfield-trinity-methodist-church-sheffield",
+      "performer_id": "daisy-black",
+      "eventId": "20270210-unknown-performer-highfield-trinity-methodist-church-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7pm, show 7.30pm",
+      "club": "sheffieldstoryforge",
+      "price": "Recommended donation £10",
+      "description": "Storyteller Daisy Black provides a hawk’s eye view of the Bayeux Tapestry - kings battle, oaths are broken and wheels of cheese are stolen!\n\n\n\nThe beasts of battle gather in the tapestry borders.\n\n\n\nRavens, wolves, eagles.\n\n\n\nAll creatures – common, fantastic, wild, domestic –\n\n\n\nhold their stitched breath\n\n\n\nas the battle gathers\n\n\n\nWaiting.\n\n\n\nUntil at last, William and Harold face each other over some few feet of linen.\n\n\n\nThe embroidered King wants to finish his church at Westminster.  The English Earl and Norman Duke want the English throne.  The hawk wants to be out in the fields, hunting for mice.\n\n\n\nStoryteller Daisy Black provides a hawk’s eye view of the Bayeux Tapestry, where kings battle, oaths are broken and wheels of cheese are stolen by crafty foxes.  Interweaving the fables of the Tapestry’s margins with Anglo-Saxon poetry and English folk song, this show stitches together a vivid and moving account of the events leading up to 1066.\n\n\n\nSeventy metres of history in a single hour!\n\n\n\nDoors open at 7.00 p.m and the show starts at 7.30pm.\n\n\n\nThere will be soft refreshments available for free. This venue does not allow alcohol on the premises. Dogs are also not allowed unless rehistered aides for the disabled.\n\n\n\nThere is free parking in the vicinity and many buses stop along Abbeydale Rd and London Road.",
+      "min_age": 14,
+      "ticket_url": "https://www.eventbrite.co.uk/e/bayeux-tapestry-the-full-yarn-tickets-2003928227272",
+      "isSpecial": true
     },
     {
       "name": "Fire & Ice Stories from a life on two continents [Gauri Raje]",
@@ -14696,6 +14742,23 @@
       "isSpecial": true
     },
     {
+      "name": "Kali [Emily Hennessey & Sheema Mukherjee]",
+      "showname": "Kali",
+      "date": "16/03/2027",
+      "venue_id": "alder-sheffield",
+      "performer_ids": [
+        "emily-hennessey",
+        "sheema-mukherjee"
+      ],
+      "eventId": "20270316-emily-hennessey-alder-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7pm, show 7.30pm",
+      "club": "sheffieldstoryforge",
+      "description": "Join storyteller, Emily Hennessey and sitar player Sheema Mukherjee, for a white-knuckled tuc-tuc ride with the goddess Kali- Demon-slayer, Life-saver, Supreme-Mother, Destruction-dancer.",
+      "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
+    },
+    {
       "name": "Beasts [Corinne Harragin]",
       "showname": "Beasts",
       "date": [
@@ -14731,6 +14794,37 @@
       "isSpecial": true
     },
     {
+      "name": "Beyond the Glass Mountain [Cath Little & Bronia Evers]",
+      "showname": "Beyond the Glass Mountain",
+      "date": "18/05/2027",
+      "venue_id": "alder-sheffield",
+      "performer_ids": [
+        "cath-little",
+        "bronia-evers"
+      ],
+      "eventId": "20270518-cath-little-alder-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7pm, start 7.30pm",
+      "club": "sheffieldstoryforge",
+      "description": "How can love and our connection with the natural world help us to remember and renew the parts of ourselves that have been forgotten? Beyond the Glass Mountain weaves traditional and contemporary tales, spoken and sung, with the simple visual magic of crankie theatre.",
+      "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
+    },
+    {
+      "name": "Last Orders [Mike Payton]",
+      "showname": "Last Orders",
+      "date": "20/07/2027",
+      "venue_id": "alder-sheffield",
+      "performer_id": "mike-payton",
+      "eventId": "20270720-mike-payton-alder-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7, start 7.30pm",
+      "club": "sheffieldstoryforge",
+      "description": "Four strangers gather in the corner of an inn, leaving the darkness of the road.\n\n\n\nBut why are they there? And who is calling for them from the upstairs bar, ever more insistently?",
+      "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
+    },
+    {
       "name": "Kulkolka [Ronnie Conboy]",
       "showname": "Kulkolka",
       "date": "03/11/2027",
@@ -14744,6 +14838,19 @@
       "venue_id": "quaker-meeting-house-northampton",
       "performer_id": "ronnie-conboy",
       "eventId": "20271103-ronnie-conboy-quaker-meeting-house-northampton"
+    },{
+      "name": "Your HILDEGARDeners [Adderstone]",
+      "showname": "Your HILDEGARDeners",
+      "date": "17/11/2027",
+      "venue_id": "alder-sheffield",
+      "performer_id": "adderstone",
+      "eventId": "20271117-adderstone-alder-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7pm, start 7.30pm",
+      "club": "sheffieldstoryforge",
+      "description": "Hildegard of Bingen: visionary, composer, scientist, healer, proto-ecologist, rebel. Inventor of 'greening power\" and bane of the corrupt. Not what you'd expect from a 12th century nun with migraines. Threaded through with songs and illuminations, Adderstone take you inside her incredible life.",
+      "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
     }
   ],
   "musicEvents": [
@@ -16342,6 +16449,38 @@
         -0.07964
       ]
     },
+    "folklore-centre-todmorden": {
+      "id": "folklore-centre-todmorden",
+      "name": "Folklore Centre, Todmorden",
+      "venue_type": "Other / unknown",
+      "city": "Todmorden",
+      "postcode": "OL14 5BB",
+      "full_address": "Folklore Centre, 65, Halifax Road, Todmorden, OL14 5BB",
+      "url": "https://www.folkloremythmagic.com/",
+      "email": "folkloremythmagic@gmail.com",
+      "phone": "01706 816249",
+      "facebook": "folkloremythmagic",
+      "description": "A gathering place for folklore enthusiasts across Northern England, the Folklore Centre in Todmorden celebrates cultural heritage through arts, film, crafts, a library and an archive.\n\n\n\nHere, visitors can experience talks, workshops, exhibitions, storytelling sessions, conferences, and a wealth of local folk history, all designed to preserve and share the timeless narratives that connect communities.​ Our exhibitions are all free, but any donations are gratefully received and contribute to the running of the centre.\n\n\n\nCurrently the library is open on Fridays, 10am to 4pm. Please check upcoming events for times the Centre is open for activities.",
+      "latlon": [
+        53.71421,
+        -2.09299
+      ]
+    },
+    "golden-lion-todmorden": {
+      "id": "golden-lion-todmorden",
+      "name": "Golden Lion, Todmorden",
+      "venue_type": "Pub / bar / café",
+      "city": "Todmorden",
+      "postcode": "OL14 6LZ",
+      "full_address": "Golden Lion, Fielden Square, Todmorden, OL14 6LZ",
+      "url": "https://www.goldenliontodmorden.com/",
+      "phone": "01706 816333",
+      "description": "Pub, music venue and community hub in Todmorden",
+      "latlon": [
+        53.71213,
+        -2.09867
+      ]
+    },
     "todmorden-unitarian-church": {
       "id": "todmorden-unitarian-church",
       "name": "Todmorden Unitarian Church",
@@ -17729,7 +17868,7 @@
     },
     "alder-sheffield": {
       "id": "alder-sheffield",
-      "name": "Alder",
+      "name": "Alder, Sheffield",
       "city": "Sheffield",
       "postcode": "S3 8BT",
       "full_address": "Alder, Percy Street, Neepsend, Sheffield, S3 8BT",
