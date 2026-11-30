@@ -14487,6 +14487,21 @@
       "eventId": "20261219-janet-crouch-rectory-cottages-bletchley"
     },
     {
+      "name": "Two Sagas for the Solstice [P. D. Brown / Half Man, Half Myth]",
+      "showname": "Two Sagas for the Solstice",
+      "performer_id": "p-d-brown",
+      "date": "21/12/2026",
+      "price": "£5 (+ £1)",
+      "time": "7.30-9pm",
+      "date_added": "27/10/2026",
+      "description": "Two Viking sagas retold: Iron Words and the Wooden Man (Thorleifs thattr jarlsskáld — The Short Story of Thorleif the Earl's Poet) and The Scorned Queen and Skuld the Elf-Child  (episodes from Hrolfs saga kraka, contains adult themes). Both these tales feature Yule; whilst Yule was not the solstice, it played an important part in determining the full moon of the original Old Norse 'Jól'.",
+      "venue_id": "angels-cut-darlington",
+      "ticket_url": "https://www.skiddle.com/whats-on/Darlington/Angels-Cut-Bar/",
+      "event_flyer": "",
+      "isSpecial": true,
+      "eventId": "20261221-p-d-brown-angels-cut-darlington"
+    },
+    {
       "name": "A Christmas Carol [Jason Buck]",
       "showname": "A Christmas Carol",
       "date": "21/12/2026",
@@ -24454,11 +24469,18 @@
         }
       ]
     },
+    "halfmanhalfmyth": {
+      "id": "halfmanhalfmyth"
+    },
     "p-d-brown": {
       "id": "p-d-brown",
-      "name": "P. D. Brown",
+      "aliases": [
+        "halfmanhalfmyth"
+      ],
+      "name": "P. D. Brown / Half Man, Half Myth",
       "facebook": "halfmanhalfmyth",
-      "bio": "Since 1985, David Brown has been telling stories in theatres, art centres, libraries, city farms and schools, in woods and fields, at camp sites and festivals from Orkney to Land's End.\n\n\n\nDavid specialises in epics, myths and legends from the so-called “Dark Ages” or early mediaeval period including the Welsh Four Branches of the Mabinogion, the Norse mythological cycle, Beowulf, Wayland the Smith and historical tales of sixth century northern British kings, from Gwynedd to Edinburgh.\n\n\n\nHe is keen to promote storytelling for the enjoyment of adults as well as children. Ghost and horror stories are his second favourite genre which he has collected from trips to Cornwall and Iceland as well as his native Cumbria.\n\n\n\nDavid first started telling stories after hearing a cassette of Robin Williamson's tales. He learnt a couple of the stories on the cassette, commenced learning the Norse mythological cycle and has not stopped since then. To more fully recreate the voice of the bards, David's translations of appropriate poems are interspersed in the narrative of such stories, as well as his own poems composed according to the rules of Anglo-Saxon and Norse verse. The lyre — the storyteller's instrument up until the early Middle Ages — accompanies some of these tales."
+      "bio": "Since 1985, David Brown has been telling stories in theatres, art centres, libraries, city farms and schools, in woods and fields, at camp sites and festivals from Orkney to Land's End.\n\n\n\nDavid specialises in epics, myths and legends from the so-called “Dark Ages” or early mediaeval period including the Welsh Four Branches of the Mabinogion, the Norse mythological cycle, Beowulf, Wayland the Smith and historical tales of sixth century northern British kings, from Gwynedd to Edinburgh.\n\n\n\nHe is keen to promote storytelling for the enjoyment of adults as well as children. Ghost and horror stories are his second favourite genre which he has collected from trips to Cornwall and Iceland as well as his native Cumbria.\n\n\n\nDavid first started telling stories after hearing a cassette of Robin Williamson's tales. He learnt a couple of the stories on the cassette, commenced learning the Norse mythological cycle and has not stopped since then. To more fully recreate the voice of the bards, David's translations of appropriate poems are interspersed in the narrative of such stories, as well as his own poems composed according to the rules of Anglo-Saxon and Norse verse. The lyre — the storyteller's instrument up until the early Middle Ages — accompanies some of these tales.",
+      "email": "pdandjulia@gmail.com"
     },
     "ben-haggarty": {
       "id": "ben-haggarty",
