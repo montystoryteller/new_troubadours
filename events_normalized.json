@@ -14574,6 +14574,22 @@
       "eventId": "20261223-jason-buck-cafe-9-sheffield"
     },
     {
+      "name": "Inanna's Descent & Return [Alexandra Simson]",
+      "showname": "Inanna's Descent & Return",
+      "date": "01/01/2027",
+      "venue_id": "tithe-barn-dunster",
+      "performer_id": "alexandra-simson",
+      "eventId": "20270123-alexandra-simson-east-quantoxhead-village-hall-bridgewater",
+      "date_added": "30/11/2026",
+      "time": "4pm",
+      "price": "£10",
+      "description": "Traditional storytelling in the magical setting of Dunster's Tithe Barn, as we journey with Inanna, Queen of Heaven and Earth, leaving behind all that is familiar to descend into the mysterious Great Below, the realm of her sister Ereshkigal.\n\n\n\nThrough this ancient Sumerian myth, we encounter the mysteries of life and death, love and loss, courage and vulnerability, and the eternal cycles of transformation and renewal.\n\n\n\nSuitable for ages 12 and over. Please note that this ancient tale explores some darker themes, including death and the mysteries of the Underworld.\n\n\n\nFull venue details and parking information will be provided with your booking confirmation.",
+      "age_rating": "12+",
+      "min_age": 12,
+      "ticket_url": "https://www.sound-well.co.uk/experiences/events",
+      "isSpecial": true
+    },
+    {
       "name": "Sacred Herbs of Britain [Claire Mace]",
       "showname": "Sacred Herbs of Britain",
       "date": "15/01/2027",
@@ -14603,21 +14619,53 @@
       "age_rating": "Adults only",
       "eventId": "20270116-jane-lambourne-rectory-cottages-bletchley"
     },
-      {
-        "name": "The Thief's Tale [Daniel Morden]",
-        "showname": "The Thief's Tale",
-        "date": "19/01/2027",
-        "venue_id": "alder-sheffield",
-        "performer_id": "daniel-morden",
-        "eventId": "20270119-daniel-morden-alder-sheffield",
-        "date_added": "30/11/2026",
-        "time": "Doors 7pm, start 7.30pm",
-        "club": "sheffieldstoryforge",
-        "price": "Recommended donation £8-10",
-        "description": "A thrilling adventure from long ago, brimming with monsters, madness and gruesome humour, told by festival favourite celebrated storyteller DANIEL MORDEN. Conall was once a hero of the people, but he has left behind his thieving ways- until three strangers come to his door and he reluctantly agrees to One Last Job, with predictably disastrous results! One part Homer's Odyssey, one part anxiety dream, THE THIEF'S TALE is demonstration of the power of a great tale well told.\n\n\n\nSuitable for anyone over 12.",
-        "ticket_url": "https://www.eventbrite.co.uk/e/the-thiefs-tale-with-master-storyteller-daniel-morden-tickets-2004288374482",
-        "isSpecial": true
-      },
+    {
+      "name": "The Thief's Tale [Daniel Morden]",
+      "showname": "The Thief's Tale",
+      "date": "19/01/2027",
+      "venue_id": "alder-sheffield",
+      "performer_id": "daniel-morden",
+      "eventId": "20270119-daniel-morden-alder-sheffield",
+      "date_added": "30/11/2026",
+      "time": "Doors 7pm, start 7.30pm",
+      "club": "sheffieldstoryforge",
+      "price": "Recommended donation £8-10",
+      "description": "A thrilling adventure from long ago, brimming with monsters, madness and gruesome humour, told by festival favourite celebrated storyteller DANIEL MORDEN. Conall was once a hero of the people, but he has left behind his thieving ways- until three strangers come to his door and he reluctantly agrees to One Last Job, with predictably disastrous results! One part Homer's Odyssey, one part anxiety dream, THE THIEF'S TALE is demonstration of the power of a great tale well told.\n\n\n\nSuitable for anyone over 12.",
+      "ticket_url": "https://www.eventbrite.co.uk/e/the-thiefs-tale-with-master-storyteller-daniel-morden-tickets-2004288374482",
+      "isSpecial": true
+    },
+    {
+      "name": "Inanna's Descent & Return [Alexandra Simson]",
+      "showname": "Inanna's Descent & Return",
+      "date": "23/01/2027",
+      "venue_id": "east-quantoxhead-village-hall-bridgewater",
+      "performer_id": "alexandra-simson",
+      "eventId": "20270123-alexandra-simson-east-quantoxhead-village-hall-bridgewater",
+      "date_added": "30/11/2026",
+      "time": "6-7pm",
+      "price": "£10",
+      "description": "Traditional storytelling in the cosy setting of East Quantoxhead Village Hall. as we journey with Inanna, Queen of Heaven and Earth, leaving behind all that is familiar to descend into the mysterious Great Below, the realm of her sister Ereshkigal.\n\n\n\nThrough this ancient Sumerian myth, we encounter the mysteries of life and death, love and loss, courage and vulnerability, and the eternal cycles of transformation and renewal.\n\n\n\nSuitable for ages 12 and over. Please note that this ancient tale explores some darker themes, including death and the mysteries of the Underworld.\n\n\n\nFull venue details and parking information will be provided with your booking confirmation.",
+      "age_rating": "12+",
+      "min_age": 12,
+      "ticket_url": "https://www.sound-well.co.uk/experiences/events",
+      "isSpecial": true
+    },
+    {
+      "name": "Inanna's Descent & Return [Alexandra Simson]",
+      "showname": "Inanna's Descent & Return",
+      "date": "30/01/2027",
+      "venue_id": "resurgence-centre-hartand",
+      "performer_id": "alexandra-simson",
+      "eventId": "20270123-alexandra-simson-east-quantoxhead-village-hall-bridgewater",
+      "date_added": "30/11/2026",
+      "time": "4.30pm - 5.30pm",
+      "price": "£10",
+      "description": "Traditional storytelling in the magical setting of the Resurgence Centre Old School Room, as we journey with Inanna, Queen of Heaven and Earth, leaving behind all that is familiar to descend into the mysterious Great Below, the realm of her sister Ereshkigal.\n\n\n\nThrough this ancient Sumerian myth, we encounter the mysteries of life and death, love and loss, courage and vulnerability, and the eternal cycles of transformation and renewal.\n\n\n\nSuitable for ages 12 and over. Please note that this ancient tale explores some darker themes, including death and the mysteries of the Underworld.\n\n\n\nFull venue details and parking information will be provided with your booking confirmation.",
+      "age_rating": "12+",
+      "min_age": 12,
+      "ticket_url": "https://www.sound-well.co.uk/experiences/events",
+      "isSpecial": true
+    },
     {
       "name": "Tales of Trees [Lisa Schneidau]",
       "showname": "Tales of Trees",
@@ -14838,7 +14886,8 @@
       "venue_id": "quaker-meeting-house-northampton",
       "performer_id": "ronnie-conboy",
       "eventId": "20271103-ronnie-conboy-quaker-meeting-house-northampton"
-    },{
+    },
+    {
       "name": "Your HILDEGARDeners [Adderstone]",
       "showname": "Your HILDEGARDeners",
       "date": "17/11/2027",
@@ -15588,6 +15637,22 @@
         -4.54699
       ]
     },
+    "resurgence-centre-hartand": {
+      "id": "resurgence-centre-hartand",
+      "name": "Resurgence Centre, Hartland",
+      "venue_type": "Other / unknown",
+      "city": "Bideford / Bude",
+      "postcode": "EX39 6BS",
+      "full_address": "Resurgence Centre, School Lane, Hartland, EX39 6BS",
+      "url": "https://resurgenceevents.org/",
+      "facebook": "ResurgenceTrust",
+      "instagram": "resurgencetrust",
+      "description": "The Resurgence Centre offers a warm and welcoming community space for educational courses, classes and events focussing on environmental issues, arts and wellbeing. The Resurgence Trust has a commitment to sustainability and a mindful, ethical approach which is reflected in everything we do.\n\n\n\nThe carbon negative building is set in the heart of Hartland, North Devon. Hartland is a remote and charming village boasting wild, untouched and beautiful scenery. The Hartland Peninsula is a designated Area of Outstanding Natural Beauty (AONB) and a UNESCO Biosphere reserve.\n\n\n\nThe building is highly insulated and benefits from a bio-fuel heating system, rainwater harvesting, solar panels and modern LED lighting throughout.\n\n\n\nThe car park can be accessed from School Lane, Hartland EX39 6BS",
+      "latlon": [
+        50.99237,
+        -4.47915
+      ]
+    },
     "falcon-hotel-bude": {
       "id": "falcon-hotel-bude",
       "name": "Falcon Hotel, Bude",
@@ -15938,6 +16003,20 @@
       "latlon": [
         51.12945,
         -3.00231
+      ]
+    },
+    "east-quantoxhead-village-hall-bridgwater": {
+      "id": "east-quantoxhead-village-hall-bridgwater",
+      "name": "East Quantoxhead Village Hall, Bridgwater",
+      "venue_type": "Village / community hall",
+      "city": "Bridgwater",
+      "postcode": "TA5 1EJ",
+      "full_address": "27, East Quantoxhead, Bridgwater, TA51EJ",
+      "email": "eqhvillagehall@gmail.com",
+      "facebook": "EQHVillageHall",
+      "latlon": [
+        51.18286,
+        -3.23521
       ]
     },
     "avalon-archaeology": {
@@ -17194,6 +17273,23 @@
       "latlon": [
         51.18166,
         -3.32897
+      ]
+    },
+    "tithe-barn-dunster": {
+      "id": "tithe-barn-dunster",
+      "name": "Tithe Barn, Dunster",
+      "city": "Minehead",
+      "postcode": "TA24 6RY",
+      "full_address": "Tithe Barn, 3, Priory Green, Dunster, Minehead, TA24 6RY",
+      "url": "https://www.dunstertithebarn.org.uk/",
+      "email": "info@dunstertithebarn.org.uk",
+      "phone": "01643 821658",
+      "facebook": "DunsterTitheBarnOfficial",
+      "instagram": "dunstertithe",
+      "description": "Originally part of a Benedictine Priory, the 14th Century Tithe Barn is nestled in the heart of one of the most perfectly preserved medieval villages in the country. Neighbouring to the west are the Dovecote, the Memorial Gardens and St George’s Church (with the longest rood screen in the country). To the south, overlooking the adjoining Gardens and Linhay, are the towers and battlements of Dunster Castle. Conygar Tower looms to one side of the Tithe Barn’s private car park, whilst on the other, there are sweeping views across the Bristol Channel towards the Quantocks. On a clear day you might also see the steam trains of the West Somerset Railway running across the flat land between the village and Dunster Beach.\n\n\n\nThe original barn has been refurbished to a high standard with large and small event spaces, a bar area and a full catering kitchen.\n\n\n\nThe barn is home to many local groups and activities throughout the week and often hosts open events (such as the popular Antiques Fair) at weekends. It is also available for private hire for conferences, parties and celebrations of all kinds and is a wonderful venue for weddings.",
+      "latlon": [
+        51.18385,
+        -3.44548
       ]
     },
     "taunton-brewhouse": {
@@ -25979,6 +26075,16 @@
       "name": "Suzanne Arnold",
       "url": "https://suzannearnold.co.uk/",
       "bio": "Suzanne Arnold is a Wild and Wise Woman, Weaver of Magic through Ceremony and Storytelling and a Holder of Sacred Space.\n\n\n\nSuzanne works intuitively with the energies of the Earth Cycles and the Elements, using nature-based, heart-led and soul-centred ceremony, ritual, story and more, holding space for individuals and groups, as they realign and reconnect with the energy of their heart and soul and give birth to their authentic selves."
+    },
+    "alexandra-simson": {
+      "id": "alexandra-simson",
+      "name": "Alexandra Simson",
+      "url": "https://www.sound-well.co.uk/about/bio",
+      "bio": "Qualified as a Sound and Story therapist with the Sesame Institute in 1997, Dedicated to the belief that sound and specifically the sacred sound of stories and the gongs is healing and life enhancing Alexandra runs retreats, sound baths and storytelling workshops to inspire connection, healing and meaning.\n\n\n\nAfter 10 years working in mental health as researcher, consultant, therapist and charity manager, she founded Story-Well in 2011. Sharing some of the world’s oldest stories, since then she has inspired people of all ages working with community groups, businesses and services, charities and more.",
+      "facebook": "SoundWellUK",
+      "instagram": "https://www.instagram.com/",
+      "email": "alex@sound-well.co.uk",
+      "phone": "07980 197737"
     },
     "shonaleigh": {
       "id": "shonaleigh",
