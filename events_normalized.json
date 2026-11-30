@@ -3666,6 +3666,7 @@
           "price": "£17.50 (+ £1.80)",
           "ticket_url": "https://wegottickets.com/af/671/f/24257",
           "isSpecial": true,
+          "event_flyer": "2026_12_18_tony_wright_compass_bar.jpg",
           "eventId": "T-tony-wright-winter-2026-20261218-compass-cafe-blackpool"
         }
       ],
@@ -24470,7 +24471,9 @@
       ]
     },
     "halfmanhalfmyth": {
-      "id": "halfmanhalfmyth"
+      "id": "halfmanhalfmyth",
+      "name": "Half Man, Half Myth",
+      "facebook": "halfmanhalfmyth"
     },
     "p-d-brown": {
       "id": "p-d-brown",
