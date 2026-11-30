@@ -14654,7 +14654,7 @@
       "name": "Inanna's Descent & Return [Alexandra Simson]",
       "showname": "Inanna's Descent & Return",
       "date": "30/01/2027",
-      "venue_id": "resurgence-centre-hartand",
+      "venue_id": "resurgence-centre-hartland",
       "performer_id": "alexandra-simson",
       "eventId": "20270123-alexandra-simson-east-quantoxhead-village-hall-bridgewater",
       "date_added": "30/11/2026",
@@ -15637,8 +15637,8 @@
         -4.54699
       ]
     },
-    "resurgence-centre-hartand": {
-      "id": "resurgence-centre-hartand",
+    "resurgence-centre-hartland": {
+      "id": "resurgence-centre-hartland",
       "name": "Resurgence Centre, Hartland",
       "venue_type": "Other / unknown",
       "city": "Bideford / Bude",
