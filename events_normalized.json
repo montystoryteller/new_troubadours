@@ -16316,6 +16316,24 @@
         1.288
       ]
     },
+    "louis-marchesi-pub-norwich": {
+      "id": "louis-marchesi-pub-norwich",
+      "name": "Louis Marchesi Pub, Norwich",
+      "venue_type": "Pub / bar / café",
+      "city": "Norwich",
+      "postcode": "NR3 1HR",
+      "full_address": "Louis Marchesi, 17 Tombland, Norwich, NR3 1HR",
+      "url": "http://www.louismarchesi.co.uk/",
+      "email": "lisaatkins@live.co.uk",
+      "phone": "01603 763099",
+      "facebook": "17tombland",
+      "instagram": "Louis_MarchesiTombland",
+      "description": "Pub in Tombland with live music, new menu and a range of local ales, real ciders.",
+      "latlon": [
+        52.63176,
+        1.29831
+      ]
+    },
     "white-lion-norwich": {
       "id": "white-lion-norwich",
       "name": "White Lion pub, Norwich",
@@ -17111,6 +17129,21 @@
         -2.38386
       ]
     },
+    "the-canopi-cardiff": {
+      "id": "the-canopi-cardiff",
+      "name": "The Canopi, Cardiff",
+      "venue_type": "Other / unknown",
+      "city": "Cardiff",
+      "postcode": "CF11 6AD",
+      "full_address": "The Canopi, 59-61 Tudor St, Cardiff, CF11 6AD",
+      "url": "https://www.thecanopi.org/",
+      "instagram": "thecanopicardiff",
+      "description": "Where music, the arts, fashion and community collide. Set up as a Community Interest Company, we’re here to support the next generation of creatives through hands-on workshops, internships, mentoring, and real-world opportunities.\n\n\n\nBy day, we’re a coffee bar, co-working hub, and gallery — a place to learn new skills, share your work, or plan your next big idea. By night, we turn down the lights and open up the floor for first gigs, pop-up exhibitions, spoken word, and intimate live sessions. Whether you're just starting out or experimenting with something new, The Canopi is your space to grow, connect, and create on your own terms.\n\n\n\nOpen mic: second tuesday, 7-10pm",
+      "latlon": [
+        51.47654,
+        -3.18704
+      ]
+    },
     "chapter-arts-cardiff": {
       "id": "chapter-arts-cardiff",
       "name": "Chapter Arts",
@@ -17193,6 +17226,21 @@
       "latlon": [
         53.8297,
         -1.95461
+      ]
+    },
+    "fox-newt-leeds": {
+      "id": "fox-newt-leeds",
+      "name": "Fox & Newt, Leeds",
+      "venue_type": "Pub / bar / café",
+      "city": "9 Burley Street. Leeds",
+      "postcode": "LS3 1LD",
+      "full_address": "Fox & Newt, 9 Burley Street. Leeds, LS3 1LD",
+      "email": "foxandnewtpub@gmail.com",
+      "phone": "0113 245 4527",
+      "facebook": "thefoxandnewt",
+      "latlon": [
+        53.80006,
+        -1.55929
       ]
     },
     "carriageworks-theatre-leeds": {
@@ -17406,6 +17454,22 @@
       "latlon": [
         51.5553352,
         -1.7844856
+      ]
+    },
+    "the-peer-hat-manchester": {
+      "id": "the-peer-hat-manchester",
+      "name": "The Peer Hat, Manchester",
+      "venue_type": "Live music venue",
+      "city": "Manchester",
+      "postcode": "M1 1BE",
+      "full_address": "The Peer Hat, 14-16 Faraday St, Manchester, M1 1BE",
+      "url": "https://thepeerhat.com/",
+      "email": "nick@thepeerhat.com",
+      "facebook": "thepeerhat",
+      "description": "The basement of The Peer Hat is a 120 capacity venue (standing).\n\n\n\nThe space is fully soundproofed and boasts a wooden floor and a small stage. The Peer Hat boasts a Danley SM80F sound system.\n\n\n\nThe space has various lighting options which make it ideal for parties, live music, theatre and film screenings.",
+      "latlon": [
+        53.48268,
+        -2.23282
       ]
     },
     "portico-library-manchester": {
@@ -18306,7 +18370,7 @@
       "full_address": "Duke of Wellington, 368 Brighton Road, Shoreham-by-Sea, BN43 6RE",
       "url": "https://www.thewelly.co.uk/",
       "email": "info@thewelly.co.uk",
-      "telephone": "01273 441297",
+      "phone": "01273 441297",
       "description": "The Duke of Wellington is a vibrant and friendly local committed to safeguarding the traditions of fine beer and grassroots live music. As a freehold pub it stands out as a welcoming space extending into covered areas and a lovely beer garden at the back.\n\n\n\nThe pub's reputation as 'The home of live music in Shoreham-by-Sea' goes back to at least the early '80s and today, it goes from strength to strength. The lineup is eclectic with something for everyone across a busy timetable of weekly, monthly, and seasonal events, including long weekend beer festivals held twice a year.\n\n\n\nhome of live music\nThe home of live music in Shoreham-by-Sea\nThe pub's reputation as 'The home of live music in Shoreham-by-Sea' goes back to at least the early '80s and today, it goes from strength to strength. The lineup is eclectic with something for everyone across a busy timetable of weekly, monthly, and seasonal events, including long weekend beer festivals held twice a year.\n\n\n\nview what's on\nlocal legends\nFrom Local Legends to Rising Stars\nDrawing from a vibrant local music scene and bands from further afield, it has been an honor to platform a superb range of music that reflects our diverse customer base. From the promising young bands of the Shoreham Allstars, to veteran musicians who have been performing since the 70's ; our legendary sea shanty group 'the Wellington Wailers'; and, even the occasional celebrity... For full listings of events please check the Event calendar and find us on Facebook and Instagram for regular updates.",
       "latlon": [
         50.83288,
@@ -19003,6 +19067,23 @@
         -2.72057
       ]
     },
+    "cherry-reds-cafe-bar-birmingham": {
+      "id": "cherry-reds-cafe-bar-birmingham",
+      "name": "Cherry Red's Cafe Bar, Birmingham",
+      "venue_type": "Pub / bar / café",
+      "city": "Birmingham",
+      "postcode": "B1 1BN",
+      "full_address": "Cherry Red's Cafe bar, 88-92 John Bright St, Birmingham, B1 1BN",
+      "url": "https://cherryreds.com/",
+      "email": "people@cherryreds.com",
+      "phone": "0121 643 5716",
+      "facebook": "cherryredscafe",
+      "description": "Map Room:\nCapacity: 17 seated/20 standing comfortably\n\n\n\nBest used for: Meetings, baby showers, tasting sessions\n\n\n\nMinimum spend* required at following times…\nSunday-Thursday 5pm-11pm = £50\nFriday after 5pm, all day Saturday and Sunday 10am-5pm = £100\nAlso there must be a minimum of 8 of you\n\n\n\nBosta Room:\nCapacity: 40 place settings for more formal dining/50 theatre/60 standing\n\n\n\nBest used for: Private parties, Wedding receptions (Mon – Fri hire the rest of the floor, total capacity 120) Conferences, Comedy shows, you get the idea…\n\n\n\nMinimum spend* requirements…\nSunday to Friday 10am-5pm = £200 (can be waived if short notice or for a charity etc)\nSunday to Friday 5pm until we close = £200\nSaturday 10am-2pm = £200… 2pm-7pm = £200…7pm until we close = £500",
+      "latlon": [
+        52.47661,
+        -1.90097
+      ]
+    },
     "birmingham-glee-club": {
       "id": "birmingham-glee-club",
       "name": "Birmingham Glee Club",
@@ -19086,6 +19167,23 @@
       "latlon": [
         53.07661,
         -0.80583
+      ]
+    },
+    "angel-microbrewery-nottingham": {
+      "id": "angel-microbrewery-nottingham",
+      "name": "Angel Microbrewery, Nottingham",
+      "venue_type": "Pub / bar / café",
+      "city": "Nottingham",
+      "postcode": "NG1 1LG",
+      "full_address": "Angel Microbrewery, 7 Stoney Street, Lace Market, Nottingham, NG1 1LG",
+      "url": "https://theangelmicrobrewery.co.uk/",
+      "phone": "07908 942417",
+      "facebook": "angelmicrobrewery",
+      "instagram": "theangelmicrobrewery",
+      "description": "A legendary landmark pub and a unique place serving seasonal menu, with our own microbrewery. Come and try our brews made with locally grown hops and homemade food. We’re dog friendly with a hidden beer garden and a sunny rooftop terrace. We host events in the pub, in The Chesterfield Lounge and The Chapel throughout the whole week.\n\n\n\nThe Chapel above the pub, hosting gigs and events throughout the whole week.\n\n\n\nThe Chesterfield Lounge, our newly refurbished, warm, cosy and welcoming space upstairs right next to The Chapel. Grab a pint, find a comfy sofa, play a board game with friends, reserve tables for a business meeting or book the whole room for a private party.",
+      "latlon": [
+        52.95339,
+        -1.14339
       ]
     },
     "bodega-nottingham": {
@@ -19429,7 +19527,7 @@
     },
     "the-black-swan-inn-york": {
       "id": "the-black-swan-inn-york",
-      "name": "The Black Swan Inn",
+      "name": "The Black Swan Inn, York",
       "city": "York",
       "postcode": "YO1 7DE",
       "full_address": "The Black Swan Inn, York, YO1 7DE",
@@ -22924,6 +23022,8 @@
       "name": "Strings Bar & Venue, Isle of Wight",
       "city": "Newport, Isle of Wight",
       "postcode": "PO30 1RR",
+      "email": "info@stringsbarandvenue.com",
+      "phone": "01983 537378",
       "full_address": "Strings Bar & Venue, 9 Bowling Green Lane, Newport, Isle of Wight, PO30 1RR",
       "url": "https://www.stringsbarandvenue.com/",
       "description": "Opening in 2017, the award winning Strings Bar & Venue is a 300 capacity live music and performing arts venue situated in Newport, at the heart of the Isle of Wight, an iconic geographical location within popular music history. \n\n\n\nFounded and run by musicians for music lovers, Strings has established itself as the Island's premier live venue, hosting a wide variety of bands, DJ's and comedians.\n\n\n\nAs well as programming a wealth of our own live shows, we love working with outside promoters and anyone who is as passionate about live music as we are.",
