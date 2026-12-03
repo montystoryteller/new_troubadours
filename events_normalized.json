@@ -14410,6 +14410,23 @@
       "eventId": "20261218-henry-everett-and-hannah-sneyd-moor-imagination-collective-buckfastleigh"
     },
     {
+      "name": "The Princess & the Pea [Sarah Mooney & Sarah Curtis]",
+      "showname": "The Princess & the Pea",
+      "date": "18/12/2026",
+      "venue_id": "st-benedicts-church-glastonbury",
+      "performer_ids": [
+        "sarah-mooney",
+        "sarah-curtis"
+      ],
+      "eventId": "20261218-sarah-mooney-st-benedicts-church-glastonbury",
+      "date_added": "03/12/2026",
+      "time": "Doors 7pm, 7.30pm start",
+      "price": "£10 reserver, £12 OTD",
+      "description": "This Christmas, join storyteller Sarah Mooney for a wonderful retelling of a beloved classic, brought to life with enchanting live music by Sarah Curtis.\n\n\n\nHome made cakes, tea & coffee in the interval.\n\n\n\nCash only event.",
+      "event_flyer": "2026_12_18_princess_pea_glastonbury.jpg",
+      "isSpecial": true
+    },
+    {
       "name": "Midwinter Mischief and Granny's Gifts [Jo Munton & Simone Gilliatt]",
       "showname": "Midwinter Mischief and Granny's Gifts",
       "date": "18/12/2026",
@@ -16308,7 +16325,7 @@
       "venue_type": "Arts centre / venue",
       "city": "Norwich",
       "postcode": "NR2 4PG",
-      "full_address": "Norwich Arts Centre, St. Benedict’s Street, Norwich, NR2 4PG",
+      "full_address": "Norwich Arts Centre, St. Benedict's Street, Norwich, NR2 4PG",
       "url": "https://norwichartscentre.co.uk/",
       "description": "Internationally recognised and nestled in Norwich’s cultural and independent community, award-winning Norwich Arts Centre (NAC) is a contemporary multi-arts venue housed within a Grade 1 listed beautiful flint building.\n\n\n\nSince 1980, NAC has delivered an alternative programme of new music, theatre, comedy, live art and dance. As well as providing quality cultural experiences all year round NAC is also available to hire for a city centre wedding, civil service or party.\n\n\n\nWe are an independently run venue with charitable status and a mission to support the development of artists and nurture emerging talent across a range of art forms.",
       "latlon": [
@@ -19738,6 +19755,22 @@
       "latlon": [
         52.2144516,
         0.124653
+      ]
+    },
+    "st-benedicts-church-glastonbury": {
+      "id": "st-benedicts-church-glastonbury",
+      "name": "St Benedict's Church, Glastonbury",
+      "venue_type": "Other / unknown",
+      "city": "Glastonbury",
+      "postcode": "BA6 9NB",
+      "full_address": "St Benedict's Church, Benedict St, Glastonbury, BA6 9NB",
+      "url": "https://stbens-glastonbury.uk/",
+      "email": "abbeyparishes@gmail.com",
+      "facebook": "StBenedictsChurchGlastonbury",
+      "description": "Our beautiful church is available to hire for your event(s). There is easy restricted mobility access, and its facilities include kitchen, disabled lavatory, and modern audio-visual equipment. To enquire about hiring our building, please first contact Liz Pearson on 07967 046672 or by email at liz@stbens-glastonbury.uk.",
+      "latlon": [
+        51.14747,
+        -2.72202
       ]
     },
     "avalon-club-glastonbury": {
@@ -24175,6 +24208,15 @@
       "name": "Anna Maria Vilhelmina Hellberg Moberg",
       "url": "https://amhellbergmoberg.co.uk/",
       "bio": "UK-based, Swedish author, journalist and storyteller Anna Maria Vilhelmina Hellberg Moberg (formerly Anna Maria Espsäter). She is the author of 25+ books, including five works of fiction, numerous travel books, three books about cats and, most recently, a book of Swedish folk tales (published October 2024 by the History Press).\n\n\n\nIn recent years, as Vilhelmina Hellberg Moberg, she has branched out into live storytelling for adults. She is multilingual, both as a writer and speaker/storyteller, and a keen photographer who's had several solo exhibitions in the UK and Sweden."
+    },
+    "sarah-curtis": {
+      "id": "sarah-curtis",
+      "name": "Sarah Curtis",
+      "url": "https://www.sarahcurtismusic.com/",
+      "bio": "Sarah Curtis is a Wells-based folk singer-songwriter whose acoustic sound blends spiritual depth with lyrical intimacy. Her music draws from Sufi-inspired traditions and contemporary folk storytelling, carried by her voice, guitar, harp, and piano. Influenced by artists such as Loreena McKennitt, Nick Mulvey, Martha Tilston, and Tori Amos, Sarah’s songs are rooted in nature, love, and the healing power of music.\n\n\n\nIn 2017, Sarah added the harp to her repertoire, deepening the mystic quality of her sound. Her performances have graced stages at Glastonbury Festival, Priddy Folk Festival, Ely Festival, and QEH London. She has supported acts such as The Roots Union and Nizlopi, and continues to share new music and covers with her growing YouTube community.",
+      "type": "musician",
+      "email": "musicsarahcurtis@gmail.com",
+      "musician": true
     },
     "richard-clarke": {
       "id": "richard-clarke",
