@@ -31,17 +31,22 @@ from pathlib import Path
 # Captures: (1) everything before and including the filename,
 #           (2) the existing "?...query" if present (optional),
 #           (3) the closing quote character.
-def build_pattern(basename: str) -> re.Pattern:
-    escaped = re.escape(basename)
 
-    if escaped.endswith(".js"):
-        return re.compile(r'(src=(["\'])[^"\']*' + escaped + r')(\?[^"\']*)?(\2)')
-    elif escaped.endswith(".css"):
-        return re.compile(
-            r'(<link rel="stylesheet" href=(["\'])[^"\']*'
-            + escaped
-            + r')(\?[^"\']*)?(\2)'
-        )
+def build_pattern(spec: str) -> re.Pattern:
+    # Turn a glob like "*.js" or "shared_*.js" into a regex fragment for the filename
+    name_re = re.escape(spec).replace(r"\*", r"[^\"'/?]*").replace(r"\?", r"[^\"'/?]")
+
+    if spec.endswith(".js"):
+        attr = "src"
+    elif spec.endswith(".css"):
+        attr = "href"
+    else:
+        raise SystemExit(f"error: '{spec}' must end in .js or .css")
+
+    # (1) prefix up to and including filename, (2) quote, (3) old query, (4) closing quote
+    return re.compile(
+        r"(\b" + attr + r'=(["\'])[^"\']*' + name_re + r')(\?[^"\']*)?(\2)'
+    )
 
 
 def next_version(existing_query: str | None, scheme: str) -> str:
