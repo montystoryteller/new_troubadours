@@ -1922,8 +1922,9 @@ function buildTouringRow(tours, label, labelClass, container, badgeFn) {
 // Groups shown within each touring panel (Now Touring / Upcoming / Past),
 // in display order. Add a tuple here to introduce another tour-type row
 // without touching renderTouringPanel itself. "test" should be mutually
-// exclusive across entries for a given tour (first match wins in practice
-// since a tour should only carry one of isMusic/isPoetry/neither).
+// exclusive across entries for a given tour. A tour flagged as BOTH music
+// and poetry is listed only in the Music row, but keeps its poetry colouring
+// (the .poetry card styles come after .music in tour-styles.css, so they win).
 const TOUR_PANEL_GROUPS = [
   {
     test: (t) => !t.isMusic && !t.isPoetry,
@@ -1931,7 +1932,7 @@ const TOUR_PANEL_GROUPS = [
     labelClass: "label-stories",
   },
   {
-    test: (t) => !!t.isPoetry,
+    test: (t) => !!t.isPoetry && !t.isMusic,
     label: "Poetry",
     labelClass: "label-poetry",
   },

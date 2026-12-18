@@ -2263,8 +2263,8 @@ function createFestivalElement(fest) {
   progLink.href = `festival.html?festival=${fest.festival_id}`;
   progLink.className = "festival-programme-link";
   progLink.textContent = fest.schedule_populated
-    ? "📋 Full programme →"
-    : "📋 Programme TBA →";
+    ? "Full programme →"
+    : "Programme TBA →";
   progLink.onclick = (ev) => ev.stopPropagation();
   ticketDiv.appendChild(progLink);
   div.appendChild(ticketDiv);
