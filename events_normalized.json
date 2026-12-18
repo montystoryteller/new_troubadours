@@ -14797,6 +14797,19 @@
       "min_age": 12,
       "ticket_url": "https://www.sound-well.co.uk/experiences/events",
       "isSpecial": true
+    },{
+      "name": "Traditional Scottish Tales [Monty Storyteller (Tony \"Monty\" Hirst)]",
+      "showname": "Traditional Scottish Tales",
+      "date": "26/01/2027",
+      "venue_id": "crown-sceptre-ross",
+      "performer_id": "monty-storyteller",
+      "eventId": "20270126-monty-storyteller-crown-sceptre-ross",
+      "date_added": "18/12/2026",
+      "time": "Doors 7pm, first story 7.30pm",
+      "price": "£5",
+      "event_flyer": "2027_01_26_monty_crown.png",
+      "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2584912",
+      "isSpecial": true
     },
     {
       "name": "Inanna's Descent & Return [Alexandra Simson]",
@@ -14905,6 +14918,20 @@
       "description": "An evening of Welsh folktales and legends.\n\n\n\nStep into a world of ancient mountains, mysterious lakes and stories whispered through generations.\n\n\n\nDragons Whisper brings storyteller Owen Staton (Time between Times storytelling — Weird in the Wade) to The BIGG Theatre in Biggleswade for an enchanting journey into the folklore and legends of Wales.\n\n\n\nFrom dragons and fairies to restless spirits, doomed lovers and strange encounters beneath the moonlit Welsh hills, these are tales filled with wonder, mystery, humour and a little darkness.\n\n\n\nWith Owen's warm and atmospheric storytelling, prepare to leave the everyday world behind and enter the Time Between Times — where old stories still breathe, and the dragons are never far away.",
       "event_flyer": "2027_02_28_staton_dragons_whisper_biggleswade.jpg",
       "ticket_url": "https://biggtheatre.ticketsolve.com/ticketbooth/shows/1173694453",
+      "isSpecial": true
+    },
+    {
+      "name": "Traditional Irish Tales [Monty Storyteller (Tony \"Monty\" Hirst)]",
+      "showname": "Traditional Irish Tales",
+      "date": "13/03/2027",
+      "venue_id": "crown-sceptre-ross",
+      "performer_id": "monty-storyteller",
+      "eventId": "20270313-monty-storyteller-crown-sceptre-ross",
+      "date_added": "18/12/2026",
+      "time": "Doors 7pm, first story 7.30pm",
+      "price": "£5",
+      "event_flyer": "2027_03_13_monty_crown.png",
+      "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2584913",
       "isSpecial": true
     },
     {
