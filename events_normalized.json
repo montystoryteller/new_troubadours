@@ -14950,6 +14950,7 @@
       "date_added": "18/12/2026",
       "time": "Doors 7pm, first story 7.30pm",
       "price": "£5",
+      "description": "Join Monty (Storyteller) for a Burns' night adjacent evening of traditional Scottish tales at the Crown & Sceptre, Ross-on-Wye.\n\n\n\nTravellers' tales, folk tales, gypsy tales and historical tales, all with a Scots origin. And maybe even a selkie or two...\n\n\n\nThere may be merch..",
       "event_flyer": "2027_01_26_monty_crown.png",
       "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2584912",
       "isSpecial": true
@@ -14968,6 +14969,24 @@
       "age_rating": "12+",
       "min_age": 12,
       "ticket_url": "https://www.sound-well.co.uk/experiences/events",
+      "isSpecial": true
+    },
+    {
+      "name": "Dark Tales for Winter [Shane Ibbs & Lisa Schneidau]",
+      "showname": "Dark Tales for Winter",
+      "date": "31/01/2027",
+      "venue_id": "the-folk-preservation-society-teignmouth",
+      "performer_ids": [
+        "shane-ibbs",
+        "lisa-schneidau"
+      ],
+      "eventId": "20270131-shane-ibbs-the-folk-preservation-society-teignmouth",
+      "date_added": "18/12/2026",
+      "time": "7-9pm",
+      "price": "£14 / £10 / £8 (all + £1)",
+      "description": "The nights are dark and it's cosy inside... the perfect time to listen to spoken-word storytelling in the folk tradition.\n\n\n\nJoin storytellers Shane Ibbs and Lisa Schneidau for a night of dark tales with a twist. These traditional tales will make you think, make you laugh and make you wonder. Age advisory 12+.\n\n\n\nShane Ibbs first heard storytelling around the family hearth. He is a festival storyteller, a Bushcraft instructor, Therapist and woodland immersion facilitator, with storytelling experience in Canada, Morrocco, Holland, Sweden, Ireland and Sri Lanka.\n\n\n\nLisa Schneidau is a storyteller, folklorist and environmentalist based on Dartmoor. She works with creative storytelling to stregnthen our connections with nature and landscape. Lisa is the author of five bestselling books of folk tales, the co-founder of South Devon Storytellers and the founder of Dartmoor Storytellers.\n\n\n\nTickets are also available on the door at Folk Preservation Society, with £1 from each going towards FPS upkeep.",
+      "event_flyer": "2027_01_31_ibbs_schneidau_dark_tales_winter.jpg",
+      "ticket_url": "https://www.tickettailor.com/events/lisaschneidau/2565051",
       "isSpecial": true
     },
     {
@@ -15073,6 +15092,7 @@
       "date_added": "18/12/2026",
       "time": "Doors 7pm, first story 7.30pm",
       "price": "£5",
+      "description":"Join Monty (Storyteller) for a St Patrick's day adjacent evening of traditional Irish tales at the Crown & Sceptre, Ross-on-Wye.\n\n\n\nLikely to feature: tales of the heroes, of Fionn MacCumhail, and the faery folk — the 'Other People' — and a droll of the Goban Saor. And maybe a Devil-ish tale too...\n\n\n\nThere may be merch...",
       "event_flyer": "2027_03_16_monty_crown.png",
       "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2584913",
       "isSpecial": true
