@@ -2086,6 +2086,15 @@
           "ticket_url": "https://ivybridgewatermark.ticketsolve.com/ticketbooth/shows/1173674013",
           "date_added": "18/12/2026",
           "eventId": "R-john-hegley-biscuit-of-destiny-20270409-ivybridge-watermark"
+        },
+        {
+          "date": "30/04/2027",
+          "venue_id": "ivybridge-watermark",
+          "time": "Doors 19:30, start 20:00",
+          "price": "£15 (+ £2)",
+          "ticket_url": "https://komediabrighton.ticketsolve.com/ticketbooth/shows/873669014/events/128674448",
+          "date_added": "18/12/2026",
+          "eventId": "R-john-hegley-biscuit-of-destiny-20270430-komedia-brighton"
         }
       ],
       "performer_id": "john-hegley",
@@ -23244,6 +23253,22 @@
       "latlon": [
         50.8194,
         -0.37032
+      ]
+    },
+    "komedia-brighton": {
+      "id": "komedia-brighton",
+      "name": "Komedia Brighton",
+      "venue_type": "Other / unknown",
+      "city": "Brighton",
+      "postcode": "BN1 1UN",
+      "full_address": "Komedia, 44-47 Gardner Street, Brighton, BN1 1UN",
+      "url": "https://www.komedia.co.uk/",
+      "facebook": "KomediaBrighton",
+      "instagram": "komedia_brighton",
+      "description": "Brighton’s premier, independent entertainment venue in the heart of the North Laine. Hosting the best in comedy, music, cabaret, club nights, kids shows and more. Home to the famous Komedia Comedy Club and awarded the best venue in the south.\n\n\n\nKomedia operates two vibrant performance spaces with flexible set-ups and a kitchen serving freshly prepared food. Built for live entertainment, with unparalleled operational and technical equipment and staff, Komedia has earned itself a glowing reputation as a hotspot for event hires, as well as private and corporate events.\n\n\n\nHome to the legendary, award-winning Komedia Comedy Club as well as music gigs & club nights, the Basement at Komedia boasts one of the best sound, lighting, and AV set-ups in Brighton. It has been awarded the Chortle Best Venue in the South award a record 17 times!\n\n\n\nThe Studio at Komedia is a much sought-after intimate music & comedy space, and a regular feature in The Great Escape and Brighton Fringe.",
+      "latlon": [
+        50.82491,
+        -0.13933
       ]
     },
     "concorde-2-brighton": {
