@@ -2870,6 +2870,99 @@
     }
   },
   "tours": {
+    "she-drew-the-gun-poetry-song-april-2027": {
+      "tour_name": "An Evening of Poetry, Story and Song",
+      "isPoetry": true,
+      "isMusic": true,
+      "tour_dates": [
+        {
+          "date": "07/04/2027",
+          "venue_id": "the-grayston-unity-halifax",
+          "time": "Doors 8pm",
+          "price": "£23.80",
+          "ticket_url": "https://dice.fm/event/ekopvw-she-drew-the-gun-7th-apr-the-grayston-unity-halifax-tickets",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270407-the-grayston-unity-halifax"
+        },
+        {
+          "date": "08/04/2027",
+          "venue_id": "metronome-nottingham",
+          "time": "Doors 7pm",
+          "price": "£18.50 (+ £1.85)",
+          "ticket_url": "https://www.gigantic.com/she-drew-the-gun-tickets/nottingham-metronome-nottingham/2027-04-08-19-00",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270408-metronome-nottingham"
+        },
+        {
+          "date": "10/04/2027",
+          "venue_id": "the-wight-bear-southbourne",
+          "time": "8pm",
+          "price": "£18.00 (+ £1.51)",
+          "ticket_url": "https://www.ticketsource.com/booking/select/zxmwvamyxkjd",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270410-the-wight-bear-southbourne"
+        },
+        {
+          "date": "11/04/2027",
+          "venue_id": "wagner-hall-brighton",
+          "time": "Doors 7pm",
+          "price": "£20.50",
+          "ticket_url": "https://dice.fm/event/bvbm3k-she-drew-the-gun-11th-apr-wagner-hall-brighton-tickets",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270411-wagner-hall-brighton"
+        },
+        {
+          "date": "13/04/2027",
+          "venue_id": "barrel-house-ballroom-totnes",
+          "time": "7.30pm",
+          "price": "£20",
+          "ticket_url": "https://cabaretvoltaireevents.com/event/she-drew-the-gun/",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270413-barrel-house-ballroom-totnes"
+        },
+        {
+          "date": "14/07/2027",
+          "venue_id": "the-lantern-at-bristol-beacon",
+          "time": "Doors 7.30pm",
+          "price": "£21.01",
+          "ticket_url": "https://dice.fm/event/2owe77-she-drew-the-gun-14th-apr-the-lantern-at-bristol-beacon-bristol-tickets",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270714-the-lantern-at-bristol-beacon"
+        },
+        {
+          "date": "15/04/2027",
+          "venue_id": "the-night-owl-birmingham",
+          "time": "7-10pm",
+          "price": "£17.50 (+£2.02)",
+          "ticket_url": "https://www.skiddle.com/whats-on/Birmingham/The-Night-Owl/She-Drew-The-Gun/43365695",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270415-the-night-owl-birmingham"
+        },
+        {
+          "date": "16/04/2027",
+          "venue_id": "st-michael-in-the-hamlet-church-liverpool",
+          "time": "7-10.30pm",
+          "price": "£18 (+ £2.07)",
+          "ticket_url": "https://www.skiddle.com/whats-on/Liverpool/St-Michael-In-The-Hamlet-Church/She-Drew-The-Gun---An-Evening-of-Poetry-and-Song/43363827/",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270416-st-michael-in-the-hamlet-church-liverpool"
+        },
+        {
+          "date": "18/04/2027",
+          "venue_id": "oran-more-glasgow",
+          "time": "7pm",
+          "price": "£20 (+ £2.70)",
+          "ticket_url": "https://432presents.seetickets.com/event/an-evening-with-she-drew-the-gun/oran-mor/3775848",
+          "isSpecial": true,
+          "eventId": "T-she-drew-the-gun-poetry-song-april-2027-20270418-oran-more-glasgow"
+        }
+      ],
+      "name": "An Evening of Poetry, Story and Song",
+      "performer_id": "she-drew-the-gun",
+      "tour_description": "Experience an intimate evening with the Merseyside artist, exploring stories, songs and poems from four albums and beyond. Over four studio albums, Wirral-born Louisa Roach has built She Drew The Gun into a project that fully lives up to its incendiary name. A place for Roach to explore a visceral musical world informed by influences ranging 80's electronica, hip-hop, political poetry, and cosmic scouse psychedelia. Lyrically she’s found her taking aim at the wild injustices she was persistently seeing in the world at large, decrying corrupt governments and rallying for a more empathetic way of living.\n\n\n\nTickets: https://bnds.us/4rxi7h",
+      "touring_event_flyer": "tour_she_drew_the_gun_april_2027.jpg",
+      "isSpecial": true
+    },
     "lisa-schneidau-tree-folk-book-tour": {
       "tour_name": "Tree Folk Book Tour",
       "name": "Tree Folk: Tree folk tales, songs and lore from Britain & Ireland",
@@ -3907,6 +4000,7 @@
     "the-dirt-november-dates-2026": {
       "tour_name": "The Dirt — November Dates, 2026",
       "isPoetry": true,
+      "isMusic": true,
       "previous_id": "the-dirt-the-dirt-november-dates-2026",
       "tour_dates": [
         {
@@ -8262,7 +8356,9 @@
         "08/2027"
       ],
       "venue_id": "moor-imagination-collective-buckfastleigh",
-      "flyers": ["2026_12_23_south_devon_weird_britain.jpg"],
+      "flyers": [
+        "2026_12_23_south_devon_weird_britain.jpg"
+      ],
       "description": "South Devon Storytellers are back this autumn to continue our exploration into the traditional tales of Weird Britain!\n\n\n\nWe are an informal group of story lovers who tell tales in the oral storytelling tradition (no notes or prompts). We champion outspoken stand-up storytelling.\n\n\n\nDates for the year ahead:\n\n\n\n23rd September 2026 - theme: Fruits\n\n\n\n28th October 2026 - theme: Ancestors\n\n\n\n25th November 2026 - theme: Water\n\n\n\n23rd December 2026 - theme: Yule\n\n\n\n27th January2027 - theme: Quiet\n\n\n\n24th February 2027 - theme: Earth\n\n\n\n24th March 2027 - theme: Seeds\n\n\n\n28th April 2027 - theme: Fools\n\n\n\n26th May 2027 - theme: Air\n\n\n\n23rd June 2027 - theme: Mead\n\n\n\n28th July 2027 - theme: Fire\n\n\n\nMeeting 7:30-9:30pm on the fourth Wednesday of every month, in the MIC Cafe, Buckfastleigh, we will be travelling through time and place into weird and wonderful tales that are held by the land and brought to life by its people!\n\n\n\nFor the longer story this September, Henry Everett will be telling juicy, fruity tales of the fae, from orchards beneath the unknown stars of Britains Faerie otherland's.\n\n\n\nGlimpse at the evening's format:\n\n\n\nUp to 5 ten minute 'open mic' spaces - Bring a tale, a story, a poem or a song to share, or simply to listen! The optional theme for September's shorter stories is 'FRUITS'\n\n\n\nAfter a break we have a dedicated story inspired by the theme 'Weird Britain'.\n\n\n\nDonations to cover room hire welcome!\n\n\n\nBring the tales that excite you!\n\n\n\nMeet you in the wonder!"
     },
     {
@@ -15564,6 +15660,24 @@
         -3.45836
       ]
     },
+    "oran-more-glasgow": {
+      "id": "oran-more-glasgow",
+      "name": "Oran More, Glasgow",
+      "venue_type": "Other / unknown",
+      "city": "Glasgow",
+      "postcode": "G12 8QX",
+      "full_address": "Òran Mór, Top of Byres Road, Glasgow, G12 8QX",
+      "url": "https://oran-mor.co.uk/",
+      "email": "info@oran-mor.co.uk",
+      "phone": "0141 357 6200",
+      "facebook": "OranMorGlasgow",
+      "instagram": "oranmorglasgow",
+      "description": "A truly unique and stunning multi-purpose venue with a focus on the arts and events, in the heart of Glasgow’s West End.",
+      "latlon": [
+        55.87749,
+        -4.28923
+      ]
+    },
     "pavilion-theatre-glasgow": {
       "id": "pavilion-theatre-glasgow",
       "name": "Pavilion Theatre, Glasgow",
@@ -19153,6 +19267,23 @@
         -1.90369
       ]
     },
+    "the-night-owl-birmingham": {
+      "id": "the-night-owl-birmingham",
+      "name": "The Night Owl, Birmingham",
+      "venue_type": "Other / unknown",
+      "city": "Birmingham",
+      "postcode": "B9 4AG",
+      "full_address": "The Night Owl, 17-18 Lower Trinity St, Deritend, Digbeth, Birmingham, B9 4AG",
+      "url": "https://thenightowl.club/",
+      "contact_form": "https://nightowlbirmingham.us12.list-manage.com/subscribe?u=b2384b0659bbef8de8cf6a0da&id=0e301e5084",
+      "facebook": "thenightowlbham",
+      "instagram": "thenightowlbirmingham",
+      "description": "The Night Owl is The Midlands’ finest soul and retro club. An intimate live music venue set in the heart of Digbeth, the Creative Quarter of Birmingham.\n\n\n\nBased on Lower Trinity Street in Digbeth, The Night Owl is the perfect club for any fan of music from days gone by. Taking its name from the Northern Soul song of the same name by Bobby Paris, The Night Owl was the first ever purpose built Northern Soul and Motown club, opening its doors in 2015.\n\n\n\nA sprung wooden dance-floor, designed by Stax Creations enables safe acrobatics of any type of dancing, from classic Northern Soul, to kicks and flips of 1970s hip hop, and disco moves and grooves at Soul train dance offs. The venue also features a modern spin on the vintage interiors and hand painted paisley murals on the walls and stage. The DJ booth is kitted out with both vinyl turntables and CDJs with the highest quality sound.",
+      "latlon": [
+        52.47517,
+        -1.88141
+      ]
+    },
     "merlins-cafe-bar-birmingham": {
       "id": "merlins-cafe-bar-birmingham",
       "name": "Merlin's Cafe Bar",
@@ -19536,6 +19667,20 @@
       "latlon": [
         52.458169,
         -2.1578764
+      ]
+    },
+    "st-michael-in-the-hamlet-church-liverpool": {
+      "id": "st-michael-in-the-hamlet-church-liverpool",
+      "name": "St Michael in the Hamlet Church, Liverpool",
+      "venue_type": "Church / faith venue",
+      "city": "Liverpool",
+      "postcode": "L17 7BD",
+      "full_address": "St Michaels, Church Road, Aigberth, Liverpool, L17 7BD",
+      "url": "https://www.stmichaelshamlet.org/",
+      "facebook": "https://www.facebook.com/groups/stmichaelsL17",
+      "latlon": [
+        53.37516,
+        -2.94843
       ]
     },
     "prohibition-recording-studios-liverpool": {
@@ -22161,6 +22306,25 @@
         -1.8652
       ]
     },
+    "the-wight-bear-southbourne": {
+      "id": "the-wight-bear-southbourne",
+      "name": "The Wight Bear, Southbourne",
+      "venue_type": "Pub / bar / café",
+      "city": "Bournemouth",
+      "postcode": "BH6 3QU",
+      "full_address": "The Wight Bear, 65 Southbourne Grove, Southbourne, Bournemouth, BH6 3QU",
+      "url": "https://www.thewightbear.co.uk/",
+      "ticketing_url": "https://www.ticketsource.com/the-wight-bear",
+      "email": "hello@thewightbear.co.uk",
+      "phone": "01202 433 733",
+      "facebook": "thewightbear",
+      "instagram": "thewightbear",
+      "description": "A passion for live music, the arts and a hunger for a bit of good grub, we bring you live music, Djs and foodie colabs not to be missed.\n\n\n\nLive music, comedy, poetry, artist’s, food pairings up close, so keep your eyes peeled on our events page, and all our socials for any upcoming events.",
+      "latlon": [
+        50.72605,
+        -1.81479
+      ]
+    },
     "chaplins-the-cellar-bar-bournemouth": {
       "id": "chaplins-the-cellar-bar-bournemouth",
       "name": "Chaplin's & The Cellar Bar, Bournemouth",
@@ -22607,6 +22771,23 @@
       "latlon": [
         50.34356,
         -4.7846
+      ]
+    },
+    "wagner-hall-brighton": {
+      "id": "wagner-hall-brighton",
+      "name": "Wagner Hall, Brighton",
+      "venue_type": "Other / unknown",
+      "city": "Brighton",
+      "postcode": "BN1 2RU",
+      "full_address": "Wagner Hall, Regency Road, Brighton, BN1 2RU",
+      "url": "https://www.wagnerhallbrighton.co.uk/",
+      "phone": "07535 638855",
+      "facebook": "Wagner-Hall-Brighton-753467925034587",
+      "instagram": "wagnerbrighton",
+      "description": "The Wagner Hall, Fig Tree Garden and 2 meeting rooms are just 10 minutes from Brighton Station and under 5 minutes to the sea, we couldn’t be more central.\n\n\n\nWagner Hall is a truly versatile 16×12.m blank canvas with its raked theatre seating for 112 (+ floor seating approximately a further 38), the 6x7m stage (with stage lighting rig, sound desk and changing facilities) and shiny new catering kitchen. Whether you’re looking to hold a film festival, a dance performance, film a music video, a photo shoot, a conference, a workshop, an installation or a wedding reception, there really are endless possibilities.\n\n\n\nFrom fairs to workshops, performing arts to cinema.",
+      "latlon": [
+        50.82242,
+        -0.1447
       ]
     },
     "the-brunswick-hove": {
@@ -23666,6 +23847,23 @@
         -1.1784
       ]
     },
+    "metronome-nottingham": {
+      "id": "metronome-nottingham",
+      "name": "Metronome, Nottingham",
+      "venue_type": "Other / unknown",
+      "city": "Nottingham",
+      "postcode": "NG1 1AP",
+      "full_address": "Metronome, Huntingdon Street, Nottingham, NG1 1AP",
+      "url": "https://metronome.uk.com/",
+      "email": "hello@metronome.uk.com",
+      "facebook": "metronomenotts",
+      "instagram": "metronomenotts",
+      "description": "Metronome is a world-class music and entertainment venue situated in the heart of Nottingham’s thriving Creative Quarter. From intimate seated performances to high-energy sold-out gigs – with our versatile spaces and unrivalled audio-visual facilities we guarantee to take your event to another level.\n\n\n\nMain stage.\nStanding capacity: 400.\nSeated capacity: 228.\nStage dimensions: 10.9m x 4.2m.\nProjector screen: 7m x 3m.\nLoad in: Level access from road",
+      "latlon": [
+        52.95592,
+        -1.14253
+      ]
+    },
     "rescue-rooms-nottingham": {
       "id": "rescue-rooms-nottingham",
       "name": "Rescue Rooms, Nottingham",
@@ -23741,6 +23939,24 @@
       "latlon": [
         51.0798,
         -1.86326
+      ]
+    },
+    "the-lantern-at-bristol-beacon": {
+      "id": "the-lantern-at-bristol-beacon",
+      "name": "The Lantern at Bristol Beacon",
+      "venue_type": "Theatre",
+      "city": "Bristol",
+      "postcode": "BS1 5AR",
+      "full_address": "Bristol Beacon, Trenchard Street, Bristol, BS1 5AR",
+      "url": "https://bristolbeacon.org/plan-your-visit/lantern-hall/",
+      "email": "hello@bristolbeacon.org",
+      "phone": "0117 203 4040",
+      "facebook": "bristolbeacon",
+      "instagram": "bristol_beacon",
+      "description": "Lantern Hall, our elegant and versatile performance space at Bristol Beacon, combines Victorian architectural beauty with unbeatable sound quality.\n\n\n\nLantern Hall is a performance space with a flat floor that can be used in a seated or standing format.\n\n\n\nA space for some of the most exciting and boundary-pushing elements of our artistic programme, Lantern Hall might be the place you discover your new favourite artist or Grammy-winner of tomorrow.",
+      "latlon": [
+        51.45457,
+        -2.59825
       ]
     },
     "bristol-thekla": {
@@ -24237,6 +24453,16 @@
       "type": "musician",
       "email": "musicsarahcurtis@gmail.com",
       "musician": true
+    },
+    "she-drew-the-gun": {
+      "id": "she-drew-the-gun",
+      "name": "She Drew The Gun",
+      "url": "https://shedrewthegun.com/",
+      "bio": "Psych backed spoken word / poetry with a political spin, from the Wirral, fronted by Louisa Roach.",
+      "facebook": "SheDrewTheGun",
+      "instagram": "shedrewthegun",
+      "musician": true,
+      "poet": true
     },
     "richard-clarke": {
       "id": "richard-clarke",
