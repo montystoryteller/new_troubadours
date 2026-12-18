@@ -2963,6 +2963,52 @@
       "touring_event_flyer": "tour_she_drew_the_gun_april_2027.jpg",
       "isSpecial": true
     },
+    "black-water-county-10-years-of-taking-chances": {
+      "tour_name": "10 Years of Taking Chances",
+      "tour_dates": [
+        {
+          "date": "03/03/2027",
+          "venue_id": "bodega-nottingham",
+          "time": "Door 7pm",
+          "price": "£19 (+£1.90)",
+          "ticket_url": "https://www.gigantic.com/black-water-county-tickets/nottingham-the-bodega/2027-03-03-19-00",
+          "isSpecial": true,
+          "eventId": "T-black-water-county-10-years-of-taking-chances-20270303-bodega-nottingham"
+        },
+        {
+          "date": "04/03/22027",
+          "venue_id": "bristol-thekla",
+          "time": "Doors 6.30pm",
+          "price": "£19 (+£1.90)",
+          "ticket_url": "https://www.gigantic.com/black-water-county-tickets/bristol-thekla/2027-03-04-18-30",
+          "isSpecial": true,
+          "eventId": "T-black-water-county-10-years-of-taking-chances-220270304-bristol-thekla"
+        },
+        {
+          "date": "05/03/2027",
+          "venue_id": "papillon-southampton",
+          "time": "Doors 8pm",
+          "price": "£20 (+ £2)",
+          "ticket_url": "https://www.gigantic.com/black-water-county-tickets/southampton-papillon/2027-03-05-20-00",
+          "isSpecial": true,
+          "eventId": "T-black-water-county-10-years-of-taking-chances-20270305-papillon-southampton"
+        },
+        {
+          "date": "06/03/2027",
+          "venue_id": "barfly-camden",
+          "time": "Doors 7pm",
+          "price": "£22 (+ £3.40)",
+          "ticket_url": "https://www.gigantic.com/black-water-county-tickets/london-barfly/2027-03-06-19-00",
+          "isSpecial": true,
+          "eventId": "T-black-water-county-10-years-of-taking-chances-20270306-barfly-camden"
+        }
+      ],
+      "name": "10 Years of Taking Chances",
+      "performer_id": "black-water-county",
+      "tour_description": "Celebrating 10 years of Taking Chances in some of the band's favourite cities and venues.",
+      "touring_event_flyer": "tour_blackwatercounty_spring_2027.jpg",
+      "isMusic": true
+    },
     "lisa-schneidau-tree-folk-book-tour": {
       "tour_name": "Tree Folk Book Tour",
       "name": "Tree Folk: Tree folk tales, songs and lore from Britain & Ireland",
@@ -14797,7 +14843,8 @@
       "min_age": 12,
       "ticket_url": "https://www.sound-well.co.uk/experiences/events",
       "isSpecial": true
-    },{
+    },
+    {
       "name": "Traditional Scottish Tales [Monty Storyteller (Tony \"Monty\" Hirst)]",
       "showname": "Traditional Scottish Tales",
       "date": "26/01/2027",
