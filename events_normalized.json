@@ -2925,6 +2925,91 @@
     }
   },
   "tours": {
+      "nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour": {
+        "tour_name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
+        "isMusic": true,
+        "tour_flyer": "tour_nasty_fishmonger_mexicandave_spring_2027.jpg",
+        "tour_dates": [
+          {
+            "date": "18/02/2027",
+            "venue_id": "le-pub-newport",
+            "time": "19:30-22:30",
+            "price": "£10 (+ £1)",
+            "ticket_url": "https://www.lepublicspace.co.uk/events/nasty-fishmonger-vs-mexican-dave-the-mariachi-scum",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270218-le-pub-newport"
+          },
+          {
+            "date": "19/02/2027",
+            "venue_id": "the-palladium-club-bideford",
+            "time": "Doors: 19:00",
+            "price": "£10 (+ £1)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bideford-the-palladium-club/2027-02-19-19-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270219-the-palladium-club-bideford"
+          },
+          {
+            "date": "20/02/2027",
+            "venue_id": "the-croft-bristol",
+            "time": "Doors: 19:00",
+            "price": "£12 (+£1.20)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bristol-the-croft/2027-02-20-19-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270220-the-croft-bristol"
+          },
+          {
+            "date": "04/03/2027",
+            "venue_id": "star-inn-guildford",
+            "time": "Doors Open: 19:45 Starts: 20:00",
+            "price": "£10 (+ £1)",
+            "ticket_url": "https://tickets.ents24.com/event/nasty-fishmonger/the-star-inn/3775932",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270304-star-inn-guildford"
+          },
+          {
+            "date": "05/03/2027",
+            "venue_id": "aces-eights-london",
+            "time": "Doors: 19:00",
+            "price": "£q2 (+ £1.20)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/london-aces-eights/2027-03-05-19-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270305-aces-eights-london"
+          },
+          {
+            "date": "18/03/2027",
+            "venue_id": "the-grove-nottingham",
+            "time": "Doors: 19:00",
+            "price": "£12 (+ £1.20)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/nottingham-the-grove/2027-03-18-19-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270318-the-grove-nottingham"
+          },
+          {
+            "date": "19/03/2027",
+            "venue_id": "the-commune-liverpool",
+            "time": "Doors: 19:00",
+            "price": "£10 (+ £1)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/liverpool-commune/2027-03-19-19-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270319-the-commune-liverpool"
+          },
+          {
+            "date": "20/03/2027",
+            "venue_id": "hug-and-pint-glasgow",
+            "time": "1pm",
+            "price": "£10 (+ £1)",
+            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/glasgow-the-hug-and-pint/2027-03-20-13-00",
+            "isSpecial": true,
+            "eventId": "T-nasty-fishmonger-nastry-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270320-hug-and-pint-glasgow"
+          }
+        ],
+        "name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
+        "performer_ids": [
+          "nasty-fishmonger",
+          "mexican-dave"
+        ],
+        "isSpecial": true
+      },
     "she-drew-the-gun-poetry-song-april-2027": {
       "tour_name": "An Evening of Poetry, Story and Song",
       "isPoetry": true,
@@ -15763,6 +15848,23 @@
         -4.28923
       ]
     },
+    "hug-and-pint-glasgow": {
+      "id": "hug-and-pint-glasgow",
+      "name": "Hug and Pint, Glasgow",
+      "venue_type": "Other / unknown",
+      "city": "Glasgow",
+      "postcode": "G4 9AW",
+      "full_address": "The Hug & Pint, 171 Great Western Road, Glasgow, G4 9AW",
+      "url": "https://www.thehugandpint.com/",
+      "email": "manager@thehugandpint.com",
+      "facebook": "TheHugandPint",
+      "instagram": "thehugandpint",
+      "description": "Providing a community space to play awesome music together, to make everlasting human connections that enrich the world around us.",
+      "latlon": [
+        55.87215,
+        -4.27219
+      ]
+    },
     "pavilion-theatre-glasgow": {
       "id": "pavilion-theatre-glasgow",
       "name": "Pavilion Theatre, Glasgow",
@@ -19754,6 +19856,21 @@
         -2.1578764
       ]
     },
+    "the-commune-liverpool": {
+      "id": "the-commune-liverpool",
+      "name": "The Commune, Liverpool",
+      "venue_type": "Other / unknown",
+      "city": "Liverpool",
+      "postcode": "L3 8HB",
+      "full_address": "Commune, Constance Street, Liverpool, L3 8HB",
+      "url": "https://www.communeliverpool.com/",
+      "email": "contact@communeliverpool.com",
+      "description": "Commune is a creative bar in the heart of the Fabric District. Offering gigs, films, exhibitions, and events out of a small conservatory & courtyard. Tucked down the side of an old printing warehouse. it is a space for locals, musicians, artists, & creatives to come together and have fun.",
+      "latlon": [
+        53.41048,
+        -2.97016
+      ]
+    },
     "st-michael-in-the-hamlet-church-liverpool": {
       "id": "st-michael-in-the-hamlet-church-liverpool",
       "name": "St Michael in the Hamlet Church, Liverpool",
@@ -19806,7 +19923,7 @@
     },
     "the-grove-nottingham": {
       "id": "the-grove-nottingham",
-      "name": "The Grove",
+      "name": "The Grove, Nottingham",
       "city": "Nottingham",
       "postcode": "NG1 1DQ",
       "full_address": "The Grove, Nottingham, NG1 1DQ",
@@ -19923,18 +20040,19 @@
         -5.07336
       ]
     },
-    "the-palladium-club-bideford": {
-      "id": "the-palladium-club-bideford",
-      "name": "The Palladium Club",
-      "city": "Bideford",
-      "postcode": "EX39 2DE",
-      "full_address": "The Palladium Club, Bideford, EX39 2DE",
-      "url": "https://palladiumclub.uk/",
-      "latlon": [
-        51.018545,
-        -4.2073
-      ]
-    },
+  "the-palladium-club-bideford": {
+    "id": "the-palladium-club-bideford",
+    "name": "The Palladium Club",
+    "city": "Bideford",
+    "postcode": "EX39 2DE",
+    "full_address": "The Palladium Club, Bideford, EX39 2DE",
+    "url": "https://palladiumclub.uk/",
+    "latlon": [
+      51.01855,
+      -4.20728
+    ],
+    "description": "North Devon's premier grassroots live music venue.\n\n\n\nCapacity of 250, gigs most Fridays and Saturdays, showcasing a mix of local talent and touring acts. A well-established Jam Night every Tuesday invites musicians of all levels to collaborate and perform in a supportive environment."
+  },
     "feniton-sports-social-club": {
       "id": "feniton-sports-social-club",
       "name": "Feniton Sports & Social Club",
@@ -20485,7 +20603,7 @@
     },
     "the-grove-huddersfield": {
       "id": "the-grove-huddersfield",
-      "name": "The Grove",
+      "name": "The Grove, Huddersfield",
       "city": "Huddersfield",
       "postcode": "HD1 4BP",
       "full_address": "The Grove, Huddersfield, HD1 4BP",
@@ -23239,6 +23357,22 @@
         -3.13967
       ]
     },
+    "le-pub-newport": {
+      "id": "le-pub-newport",
+      "name": "Le Pub, Newport",
+      "venue_type": "Pub / bar / café",
+      "city": "Newport",
+      "postcode": "NP20 1FW",
+      "full_address": "Le Pub, 14 High Street, Newport, NP20 1FW",
+      "url": "https://www.lepublicspace.co.uk/",
+      "facebook": "lepublicspace",
+      "instagram": "lepub",
+      "description": "Community ownerd bar and live music venue at the heart of Newport, South Wales.",
+      "latlon": [
+        51.58949,
+        -2.99701
+      ]
+    },
     "the-factory-live-worthing": {
       "id": "the-factory-live-worthing",
       "name": "The Factory Live, Worthing",
@@ -24581,6 +24715,21 @@
       "instagram": "shedrewthegun",
       "musician": true,
       "poet": true
+    },
+    "nasty-fishmonger": {
+      "id": "nasty-fishmonger",
+      "name": "Nasty FIshmonger",
+      "url": "https://www.nastyfishmonger.com/",
+      "bio": "Fist-raising folk punk from Bristol. Nasty Fishmonger play anti-facist anthems with a camaraderie and charm that is hard to resist.",
+      "facebook": "NastyFishmonger",
+      "youtube_videos": [
+        {
+          "story_name": "Full Performance at Republic Day 2025",
+          "yt_url": "https://www.facebook.com/profile.php?id=61586042694908"
+        }
+      ],
+      "instagram": "nastyfishmonger",
+      "musician": true
     },
     "richard-clarke": {
       "id": "richard-clarke",
@@ -27172,13 +27321,20 @@
           "yt_url": "https://www.youtube.com/watch?v=WIfMu037w4A"
         }
       ]
-    },
+    }
+  ,
+"mexican-dave-mariachi-scum":{
+  "id": "mexican-dave-mariachi-scum",
+  "name": "Mexican Dave & The Mariachi Scum"},
     "mexican-dave": {
       "id": "mexican-dave",
       "name": "Mexican Dave",
       "url": "https://www.mexicandave.uk/",
       "facebook": "MexicanDaveMusic",
       "instagram": "MexicanDaveMusic",
+      "aliases": [
+        "mexican-dave-mariachi-scum"
+      ],
       "musician": true,
       "bio": "Mexican Dave is a rising folk-punk artist based in Bristol. Following the release of his debut EP, Kinda Wasted, he has taken his energetic performances across the UK, playing everywhere from intimate pubs and cozy house shows to renowned venues and major festivals like 2000 Trees, Beautiful Days, Barnstomper and Here for the Music."
     },
