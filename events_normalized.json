@@ -15752,6 +15752,39 @@
         -3.18414
       ]
     },
+        "victoria-hall-sheffield": {
+          "id": "victoria-hall-sheffield",
+          "name": "Victoria Hall, Sheffield",
+          "venue_type": "Other / unknown",
+          "city": "Sheffield",
+          "postcode": "S1 2JB",
+          "full_address": "Victoria Hall, Norfolk Street, Sheffield, S1 2JB",
+          "url": "https://www.victoriahallsheffield.org/",
+          "email": "events@victoriahallsheffield.org",
+          "phone": "0114 272 1749, option 2",
+          "facebook": "victoriahallsheffield",
+          "instagram": "victoria_hall_sheffield",
+          "description": "Events, conferences, room hire and office space in Sheffield city centre\n\n\n\nDistinctive event space with the capacity from single meeting rooms to 450 people conferences and concerts.\n\n\n\nWith over 15 rooms including 4 halls to choose from, Victoria Hall is in a prime central Sheffield location and offers flexible, cost-effective spaces perfect for hosting smaller events, functions, gatherings, seminars and training sessions.",
+          "latlon": [
+            53.38179,
+            -1.46716
+          ]
+        },
+        "the-crossing-church-worksop": {
+          "id": "the-crossing-church-worksop",
+          "name": "THe Crossing Church, Worksop",
+          "venue_type": "Other / unknown",
+          "city": "Worksop",
+          "postcode": "S80 2AT",
+          "full_address": "The Crossing Church, Newcastle Street, Worksop, S80 2AT",
+          "url": "https://www.thecrossing.co.uk/",
+          "phone": "01909 473375",
+          "facebook": "TheCrossingWorksop",
+          "latlon": [
+            53.30402,
+            -1.12384
+          ]
+        },
     "highfield-trinity-methodist-church-sheffield": {
       "id": "highfield-trinity-methodist-church-sheffield",
       "name": "Highfield Trinity Methodist Church, Sheffield",
@@ -19328,6 +19361,23 @@
         -1.48257
       ]
     },
+    "wesley-memorial-church-oxford": {
+      "id": "wesley-memorial-church-oxford",
+      "name": "Wesley Memorial Church, Oxford",
+      "venue_type": "Other / unknown",
+      "city": "Oxford",
+      "postcode": "OX1 2DH",
+      "full_address": "Wesley Memorial Church, New Inn Hall Street, Oxford, OX1 2DH",
+      "url": "https://www.wesleymem.org.uk/",
+      "email": "office@oxfordmethodists.org.uk",
+      "phone": "01865 243216",
+      "facebook": "WesleyMemorialOxford",
+      "instagram": "wesleymemorialoxford",
+      "latlon": [
+        51.75299,
+        -1.26093
+      ]
+    },
     "burton-taylor-studio-oxford": {
       "id": "burton-taylor-studio-oxford",
       "name": "Burton Taylor Studio",
@@ -21080,6 +21130,24 @@
         -2.76571
       ]
     },
+    "the-dukes-lancaster": {
+      "id": "the-dukes-lancaster",
+      "name": "The Dukes, Lancaster",
+      "venue_type": "Other / unknown",
+      "city": "Lancaster",
+      "postcode": "LA1 1QE",
+      "full_address": "The Dukes, Moor Lane, Lancaster, LA1 1QE",
+      "url": "https://dukeslancaster.org/",
+      "email": "ask@dukeslancaster.org",
+      "phone": "(01524) 598500",
+      "facebook": "dukeslancaster",
+      "instagram": "thedukeslancaster",
+      "description": "Lancashire's only Professional Producing Theatre.",
+      "latlon": [
+        54.04917,
+        -2.79672
+      ]
+    },
     "gregson-community-arts-centre": {
       "id": "gregson-community-arts-centre",
       "name": "Gregson Community & Arts Centre",
@@ -21526,6 +21594,23 @@
       "latlon": [
         56.19648,
         -4.74509
+      ]
+    },
+    "penrith-methodist-church": {
+      "id": "penrith-methodist-church",
+      "name": "Penrith Methodist Church",
+      "venue_type": "Other / unknown",
+      "city": "Penrith",
+      "postcode": "CA11 7QY",
+      "full_address": "Penrith Methodist Church, Wordsworth Street, Penrith, CA11 7QY",
+      "url": "https://www.penrithmethodist.co.uk/",
+      "email": "admin@penrithmethodist.co.uk",
+      "phone": "01768 862787",
+      "facebook": "Penrith-Methodist-Church-105752872846824",
+      "description": "A variety of spaces perfect for your meeting, conference or event. Great facilities, a warm welcome, and only five minutes from J40 of the M6.",
+      "latlon": [
+        54.66793,
+        -2.75374
       ]
     },
     "lowther-parish-hall-penrith": {
@@ -23923,6 +24008,38 @@
       "latlon": [
         52.1956,
         -2.22065
+      ]
+    },
+    "the-generator-loughborough": {
+      "id": "the-generator-loughborough",
+      "name": "The Generator, Loughborough",
+      "venue_type": "Other / unknown",
+      "city": "Loughborough",
+      "postcode": "LE11 3EZ",
+      "full_address": "The Generator, Packe Street, Loughborough, LE11 3EZ",
+      "url": "https://www.generatorlboro.org/",
+      "email": "hello@generatorlboro.org",
+      "contact_form": "https://www.generatorlboro.org/connect",
+      "facebook": "generatorlboro",
+      "instagram": "generatorlboro",
+      "description": "Performances, exhibitions, workshops and a space for everyone.\n\n\n\nSix characterful spaces in the heart of Loughborough, for performances, workshops, exhibitions and community groups, as well as business and private hire.",
+      "latlon": [
+        52.771,
+        -1.209
+      ]
+    },
+    "braunstone-civic-centre": {
+      "id": "braunstone-civic-centre",
+      "name": "Braunstone Civic Centre,",
+      "venue_type": "Other / unknown",
+      "city": "Leicester",
+      "postcode": "LE3 2PP",
+      "full_address": "Braunstone Civic Centre, 209 Kingsway, Leicester, LE3 2PP",
+      "url": "https://www.braunstonetowncouncil.gov.uk/community-centres/braunstone-civic-centre/",
+      "description": "Millfield Hall – A large hall with a stage area, suitable for performances, events, parties, conferences and community activities. Capacity: up to 200 people.\n\n\n\nRavenhurst Room – A versatile medium-sized room suitable for meetings, workshops and classes. Capacity: up to 45 people.",
+      "latlon": [
+        52.61361,
+        -1.18124
       ]
     },
     "the-international-leicester": {
