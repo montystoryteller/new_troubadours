@@ -613,7 +613,7 @@ async function loadFlyers() {
         showFlyer,
         "event",
         rep.date,
-        "story",
+        classifyPerformanceType(show),
         show.showname || show.name,
         show.performer_id,
         rep.venue_id,
@@ -632,7 +632,7 @@ async function loadFlyers() {
             f.filename,
             "event",
             dateStr,
-            "story",
+            classifyPerformanceType(show),
             show.showname || show.name,
             show.performer_id,
             sd.venue_id,
@@ -870,7 +870,7 @@ async function loadFlyers() {
       show.showname || show.name,
       show.performer_id,
       expandAllDates(show.show_dates),
-      { type: "story" },
+      { type: classifyPerformanceType(show) },
     );
   }
 

@@ -159,16 +159,16 @@
 <body class="page-builder">
 
     <nav class="site-nav" aria-label="Site navigation">
-        <a href="index.html">Home</a>
-        <a href="event_guide.html">Calendar</a>
-        <a href="tour_guide.html">Tours & Repertoire</a>
-        <a href="storyclub.html">Story Clubs</a>
-        <a href="performers.html">Performers</a>
-        <a href="venues.html">Venues</a>
-        <a href="festival.html">Festivals</a>
+        <a href="index.html">🏠 Home</a>
+        <a href="event_guide.html">🗺️ Calendar</a>
+        <a href="tour_guide.html">🎭 Tours & Repertoire</a>
+        <a href="storyclub.html">📖 Story Clubs</a>
+        <a href="performers.html">🎤 Performers</a>
+        <a href="venues.html">📍 Venues</a>
+        <a href="festival.html">🎪 Festivals</a>
         <a href="event.html">Event Pages</a>
-        <a href="flyers.html">Flyers</a>
-        <a href="stats.html">Stats</a>
+        <a href="flyers.html">📋 Flyers</a>
+        <a href="stats.html">📊 Stats</a>
     </nav>
 
     <div class="builder-wrap">
@@ -628,6 +628,12 @@
                     <label><input type="checkbox" id="show-special" checked> Special event</label>
                     <label><input type="checkbox" id="show-touring"> Touring show</label>
                     <label><input type="checkbox" id="show-storywalk"> Story walk</label>
+                    <label><input type="checkbox" id="show-music"> Music (isMusic)</label>
+                    <label><input type="checkbox" id="show-poetry"> Poetry (isPoetry)</label>
+                    <div class="field-hint">Music / Poetry set the show's colour band (calendar, tours page, flyers,
+                        performer pages) — leave both off for a storytelling show. Tours linked to this show
+                        inherit them. If both are ticked, the show is listed under Music but coloured as poetry
+                        on the tours page.</div>
                     <div class="field-hint">Story walk marks a one-off walking/route-based show — saved as
                         <code>isStoryWalk</code>. Displayed the same as any other repertoire show for now; if a
                         walk later needs route/waypoint data of its own, that's a separate
@@ -4652,6 +4658,8 @@
             const s = getRepertoireShowsCombined()[key];
             if (!s) { hint.textContent = ""; return; }
             const performerNames = [s.performer_id, ...(s.performer_ids || [])].filter(Boolean).map(repertoirePerformerLabel).join(", ");
+            const kindSel = document.getElementById("tour-kind");
+            if (kindSel && (s.isMusic || s.isPoetry)) kindSel.value = s.isMusic ? "music" : "poetry";
             hint.textContent = `Linked to "${s.showname || s.name}"${performerNames ? ` [${performerNames}]` : ""} — leave Show name/Performer/Video trailer/Tour flyer blank above to inherit them from this show.`;
         }
 
@@ -4845,6 +4853,8 @@
             if (document.getElementById("show-special").checked) record.isSpecial = true;
             if (document.getElementById("show-touring").checked) record.isTouringShow = true;
             if (document.getElementById("show-storywalk").checked) record.isStoryWalk = true;
+            if (document.getElementById("show-music").checked) record.isMusic = true;
+            if (document.getElementById("show-poetry").checked) record.isPoetry = true;
 
             if (editing.show) { if (!commitEdit("show", key, record)) return; }
             else batch.shows.push({ key, record });
@@ -4859,6 +4869,8 @@
             document.getElementById("show-special").checked = true;
             document.getElementById("show-touring").checked = false;
             document.getElementById("show-storywalk").checked = false;
+            document.getElementById("show-music").checked = false;
+            document.getElementById("show-poetry").checked = false;
             showKeyAutoValue = "";
             initShowForm();
         }
@@ -4887,6 +4899,8 @@
             document.getElementById("show-video").value = ev.video_trailer || "";
             document.getElementById("show-special").checked = !!ev.isSpecial;
             document.getElementById("show-storywalk").checked = !!ev.isStoryWalk;
+            document.getElementById("show-music").checked = !!ev.isMusic || sourceKey === "musicEvents";
+            document.getElementById("show-poetry").checked = !!ev.isPoetry || sourceKey === "poetryEvents";
 
             const performerIds = [ev.performer_id, ...(ev.performer_ids || [])].filter(Boolean);
             populateMultiPerformerField(showPerformerMulti, performerIds);
@@ -4937,7 +4951,7 @@
                     <label><input type="checkbox" class="copy-field-group" value="performers" checked> Performers</label>
                     <label><input type="checkbox" class="copy-field-group" value="description" checked> Description</label>
                     <label><input type="checkbox" class="copy-field-group" value="media" checked> Media (flyer, video trailer)</label>
-                    <label><input type="checkbox" class="copy-field-group" value="flags" checked> Flags (special / touring show / story walk)</label>
+                    <label><input type="checkbox" class="copy-field-group" value="flags" checked> Flags (special / touring show / story walk / music / poetry)</label>
                     <label><input type="checkbox" class="copy-field-group" value="dates"> Dates (venue, time, price, tickets — per date)</label>
                 </div>
                 <div class="btn-row">
@@ -4970,6 +4984,8 @@
                     document.getElementById("show-special").checked = !!record.isSpecial;
                     document.getElementById("show-touring").checked = !!record.isTouringShow;
                     document.getElementById("show-storywalk").checked = !!record.isStoryWalk;
+                    document.getElementById("show-music").checked = !!record.isMusic;
+                    document.getElementById("show-poetry").checked = !!record.isPoetry;
                 }
                 if (checked.has("dates") && record.show_dates && record.show_dates.length) {
                     populateDateRowsContainer(document.getElementById("show-date-rows"), "show", record.show_dates);
@@ -6439,7 +6455,7 @@
             "other_performer_ids", "support_performer_ids", "isDoubleHeadline", "tour_description",
             "touring_event_flyer", "touring_event_flyers", "video_trailer", "isMusic", "isPoetry", "isSpecial"];
         const SHOW_TOP_OWNED = ["name", "showname", "show_dates", "performer_id", "performer_ids", "description",
-            "touring_event_flyer", "video_trailer", "isSpecial", "isTouringShow", "isStoryWalk"];
+            "touring_event_flyer", "video_trailer", "isSpecial", "isTouringShow", "isStoryWalk", "isMusic", "isPoetry"];
         const DATE_COMMON_OWNED = ["date", "venue_id", "time", "structured_time", "price", "structured_price",
             "ticket_url", "video_trailer", "date_added", "promoter_id", "promoter", "club", "isCancelled", "isSoldOut"];
         const TOUR_DATE_OWNED = [...DATE_COMMON_OWNED, "club_event", "title", "description", "other_performer_ids",
@@ -6561,6 +6577,8 @@
             $("show-special").checked = !!r.isSpecial;
             $("show-touring").checked = !!r.isTouringShow;
             $("show-storywalk").checked = !!r.isStoryWalk;
+            $("show-music").checked = !!r.isMusic;
+            $("show-poetry").checked = !!r.isPoetry;
             populateMultiPerformerField(showPerformerMulti, r.performer_ids && r.performer_ids.length ? r.performer_ids : (r.performer_id ? [r.performer_id] : []));
         }
 

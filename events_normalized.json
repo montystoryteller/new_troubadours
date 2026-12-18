@@ -2046,6 +2046,52 @@
     }
   },
   "repertoire_shows": {
+    "john-hegley-biscuit-of-destiny": {
+      "name": "John Hegley — Biscuit of Destiny",
+      "showname": "Biscuit of Destiny",
+      "isPoetry": true,
+      "show_dates": [
+        {
+          "date": "13/02/2027",
+          "venue_id": "quay-arts-newport",
+          "time": "Doors 19:00 Onstage from 19:30",
+          "price": "£20 (+ £1.75 adv), £23 OTD",
+          "ticket_url": "https://www.quayarts.org/event/john-hegley/",
+          "date_added": "18/12/2026",
+          "eventId": "R-john-hegley-biscuit-of-destiny-20270213-quay-arts-newport"
+        },
+        {
+          "date": "17/02/2027",
+          "venue_id": "colchester-arts-centre",
+          "time": "Doors 7.30pm, show 8pm",
+          "price": "£16/£15 concs",
+          "ticket_url": "https://colchesterartscentre.ticketsolve.com/ticketbooth/shows/1173670611/events/428766276",
+          "date_added": "18/12/2026",
+          "eventId": "R-john-hegley-biscuit-of-destiny-20270217-colchester-arts-centre"
+        },
+        {
+          "date": "02/04/2027",
+          "venue_id": "marine-theatre-lyme-regis",
+          "time": "Bar opens 7:00 P.M. Starts 8:00 P.M.",
+          "price": "£18.00 adv, £23 OTD",
+          "ticket_url": "https://www.marinetheatre.com/john-hegley-biscuit-of-destiny/",
+          "date_added": "18/12/2026",
+          "eventId": "R-john-hegley-biscuit-of-destiny-20270402-marine-theatre-lyme-regis"
+        },
+        {
+          "date": "09/04/2027",
+          "venue_id": "ivybridge-watermark",
+          "time": "19:30",
+          "price": "£13.50 (+ £0.50)",
+          "ticket_url": "https://ivybridgewatermark.ticketsolve.com/ticketbooth/shows/1173674013",
+          "date_added": "18/12/2026",
+          "eventId": "R-john-hegley-biscuit-of-destiny-20270409-ivybridge-watermark"
+        }
+      ],
+      "performer_id": "john-hegley",
+      "description": "After over a year's absence from the Arts Centre, here comes a celebratory jamboree chock-full of daft and deft wordplay, community song and a selection of his drawings and cardboard curiosities. Gape in baffled exhilaration as the much loved bespectacled poet lays out a treasury of new and selected potatoes for your enjoyment, drawing on his recently published book ‘A Scarcity of Biscuit’. The collection weaves gentle fanciful meanderings around family the letters of Romantic poet John Keats…",
+      "isSpecial": true
+    },
     "carmel-page-attercliffe-stupid-club": {
       "name": "The Attercliffe Stupid Club [Carmel Page]",
       "showname": "The Attercliffe Stupid Club",
@@ -22846,6 +22892,23 @@
       "latlon": [
         50.38873,
         -3.92192
+      ]
+    },
+    "ivybridge-watermark": {
+      "id": "ivybridge-watermark",
+      "name": "Ivybridge Watermark",
+      "venue_type": "Other / unknown",
+      "city": "Ivybridge",
+      "postcode": "PL21 0SZ",
+      "full_address": "The Watermark, Erme Court, Leonards Road, Ivybridge, PL21 0SZ",
+      "url": "https://www.ivybridgewatermark.co.uk/",
+      "email": "info@ivybridgewatermark.co.uk",
+      "facebook": "Watermark.Ivybridge",
+      "instagram": "thewatermarkivybridge",
+      "description": "The Watermark is a modern, purpose built venue with excellent facilities for small parties and meetings, training sessions, exercise classes, exhibitions, wedding breakfasts, large conferences and receptions, concerts and live performances.\n\n\n\nEvery event or celebration is tailored especially for you. We can provide a full range of refreshments with our in-house catering service, from teas & coffees, breakfasts, buffet lunches, hot buffet suppers through to banquets.\n\n\n\n210 seat tiered auditorium\nDinner dances for up to 120 people\nBeeson Suite for smaller events\nSmaller meeting room for 6-8 people\nFull bar\nFree WiFi\n2K cinema projector, theatre lighting and 7.1 Dolby surround sound system\nContact us on 01752 897035 or email bookings@ivybridgewatermark.co.uk for more details. Prices vary by day and time\n\n\n\nBeeson Suite\n\n\n\nA superb room with capacity to hold 40 people theatre style or up to 36 delegates in a class room layout. With its own screen and free WiFi, it is an ideal venue for small/medium sized events and training.\n\n\n\nStowford Hall\n\n\n\nStowford Hall is an ideal venue for small groups right up to 210 people. The room is adaptable and can provide a variety of layouts, including raked theatre seats for 210 and banquet tables for 120, or reduced in size for much smaller events.\n\n\n\nThe flexibility means it can be used as a concert hall, for your company’s AGM or product launch, a party venue or a training room. We also offer equipment hire including screens, flipcharts, 2K Cinema projector and portable projector, PA system, staging etc.",
+      "latlon": [
+        50.3891,
+        -3.91916
       ]
     },
     "barrel-house-ballroom-totnes": {

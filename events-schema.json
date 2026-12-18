@@ -1130,6 +1130,14 @@
         "isSpecial": {
           "type": "boolean"
         },
+        "isMusic": {
+          "type": "boolean",
+          "description": "Marks this show as music. Tours linked via repertoire_id inherit it; the events calendar, tours page, flyers and performer pages colour the show as music. If both isMusic and isPoetry are set, the show is listed under Music."
+        },
+        "isPoetry": {
+          "type": "boolean",
+          "description": "Marks this show as punk-poetry/spoken-word. Tours linked via repertoire_id inherit it; the events calendar, tours page, flyers and performer pages colour the show as poetry. On the tours page a show that is both isMusic and isPoetry is listed under Music but coloured as poetry."
+        },
         "isTouringShow": {
           "type": "boolean"
         },

@@ -138,8 +138,8 @@ function repertoireShowAsTourShape(showId, show) {
     performer_ids: Array.isArray(show.performer_ids) ? show.performer_ids : [],
     isSpecial: !!show.isSpecial,
     isStoryWalk: !!show.isStoryWalk,
-    isMusic: false,
-    isPoetry: false,
+    isMusic: !!show.isMusic,
+    isPoetry: !!show.isPoetry,
     repertoire_id: null,
   };
 }

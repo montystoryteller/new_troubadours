@@ -1333,7 +1333,7 @@ function collectEventsOnDate(targetDate) {
       date: parseDateString(s.showDate.date),
       data: s,
       venueId: s.showDate.venue_id,
-      category: "story",
+      category: classifyPerformanceType(s.ts),
     })),
     ...festivalsHere.map(([fid, f]) => ({
       type: "festival",

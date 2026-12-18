@@ -847,12 +847,21 @@ function buildFestivalData(festKey, fest, venue, festStart, festEnd) {
   };
 }
 
+// A repertoire show's isMusic / isPoetry (same precedence as TOUR_TYPE_FLAGS
+// and classifyPerformanceType(): music first) decide its event type before
+// the isSpecial/storyclub fallback.
+function getRepertoireShowEventType(show) {
+  if (show.isMusic) return EVENT_TYPES.MUSIC;
+  if (show.isPoetry) return EVENT_TYPES.POETRY;
+  return show.isSpecial ? "special" : "storyclub";
+}
+
 async function processRepertoireShows(startDate, endDate) {
   const repertoireShows = eventsData.repertoire_shows || {};
 
   for (const showKey in repertoireShows) {
     const show = repertoireShows[showKey];
-    const eventType = show.isSpecial ? "special" : "storyclub";
+    const eventType = getRepertoireShowEventType(show);
 
     await forEachDateInRange(
       show.show_dates,
@@ -2263,8 +2272,8 @@ function createFestivalElement(fest) {
   progLink.href = `festival.html?festival=${fest.festival_id}`;
   progLink.className = "festival-programme-link";
   progLink.textContent = fest.schedule_populated
-    ? "Full programme →"
-    : "Programme TBA →";
+    ? "📋 Full programme →"
+    : "📋 Programme TBA →";
   progLink.onclick = (ev) => ev.stopPropagation();
   ticketDiv.appendChild(progLink);
   div.appendChild(ticketDiv);
@@ -2683,7 +2692,7 @@ async function searchAllUpcoming() {
   const repertoireShows = eventsData.repertoire_shows || {};
   for (const showKey in repertoireShows) {
     const show = repertoireShows[showKey];
-    const eventType = show.isSpecial ? "special" : "storyclub";
+    const eventType = getRepertoireShowEventType(show);
 
     for (const showDate of show.show_dates || []) {
       if (!showDate.date) continue;
@@ -3572,7 +3581,7 @@ function collectNewlyAddedEvents(cutoff) {
   for (const showKey in touringShows) {
     const show = touringShows[showKey];
     if (!isNewlyAdded(show, cutoff)) continue;
-    const eventType = show.isSpecial ? "special" : "storyclub";
+    const eventType = getRepertoireShowEventType(show);
     const upcomingShowDates = (show.show_dates || [])
       .map((sd) => ({ sd, date: parseDateString(sd.date) }))
       .filter(({ date }) => date && date >= today)

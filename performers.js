@@ -1657,7 +1657,7 @@ function collectPerformerMapPoints(
         type: ts.isStoryWalk ? "storywalk" : "repertoire",
         venueId: sd.venue_id,
         ...dateFields(sd.date),
-        isMusic: false,
+        isMusic: !!ts.isMusic,
         title: ts.showname || ts.name,
         groupKey: `show:${tsId}`,
         href: `tour_guide.html?tour=${encodeURIComponent(
@@ -2262,9 +2262,9 @@ function renderFlyerGallery(myTours, myTouringShows, allOther, performerRec) {
         tsFlyer,
         ts.showname || ts.name,
         "",
+        !!ts.isMusic,
         false,
-        false,
-        false,
+        !!ts.isPoetry,
         representativeShowDate(ts),
       );
     }
@@ -2275,9 +2275,9 @@ function renderFlyerGallery(myTours, myTouringShows, allOther, performerRec) {
           f.filename,
           ts.showname || ts.name,
           d ? formatShortDate(d) : sd.date || "",
-          false,
+          !!ts.isMusic,
           d && d < today,
-          false,
+          !!ts.isPoetry,
           d,
         );
       });
