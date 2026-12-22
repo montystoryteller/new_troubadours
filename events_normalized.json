@@ -2925,91 +2925,91 @@
     }
   },
   "tours": {
-      "nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour": {
-        "tour_name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
-        "isMusic": true,
-        "tour_flyer": "tour_nasty_fishmonger_mexicandave_spring_2027.jpg",
-        "tour_dates": [
-          {
-            "date": "18/02/2027",
-            "venue_id": "le-pub-newport",
-            "time": "19:30-22:30",
-            "price": "£10 (+ £1)",
-            "ticket_url": "https://www.lepublicspace.co.uk/events/nasty-fishmonger-vs-mexican-dave-the-mariachi-scum",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270218-le-pub-newport"
-          },
-          {
-            "date": "19/02/2027",
-            "venue_id": "the-palladium-club-bideford",
-            "time": "Doors: 19:00",
-            "price": "£10 (+ £1)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bideford-the-palladium-club/2027-02-19-19-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270219-the-palladium-club-bideford"
-          },
-          {
-            "date": "20/02/2027",
-            "venue_id": "the-croft-bristol",
-            "time": "Doors: 19:00",
-            "price": "£12 (+£1.20)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bristol-the-croft/2027-02-20-19-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270220-the-croft-bristol"
-          },
-          {
-            "date": "04/03/2027",
-            "venue_id": "star-inn-guildford",
-            "time": "Doors Open: 19:45 Starts: 20:00",
-            "price": "£10 (+ £1)",
-            "ticket_url": "https://tickets.ents24.com/event/nasty-fishmonger/the-star-inn/3775932",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270304-star-inn-guildford"
-          },
-          {
-            "date": "05/03/2027",
-            "venue_id": "aces-eights-london",
-            "time": "Doors: 19:00",
-            "price": "£q2 (+ £1.20)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/london-aces-eights/2027-03-05-19-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270305-aces-eights-london"
-          },
-          {
-            "date": "18/03/2027",
-            "venue_id": "the-grove-nottingham",
-            "time": "Doors: 19:00",
-            "price": "£12 (+ £1.20)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/nottingham-the-grove/2027-03-18-19-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270318-the-grove-nottingham"
-          },
-          {
-            "date": "19/03/2027",
-            "venue_id": "the-commune-liverpool",
-            "time": "Doors: 19:00",
-            "price": "£10 (+ £1)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/liverpool-commune/2027-03-19-19-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270319-the-commune-liverpool"
-          },
-          {
-            "date": "20/03/2027",
-            "venue_id": "hug-and-pint-glasgow",
-            "time": "1pm",
-            "price": "£10 (+ £1)",
-            "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/glasgow-the-hug-and-pint/2027-03-20-13-00",
-            "isSpecial": true,
-            "eventId": "T-nasty-fishmonger-nastry-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270320-hug-and-pint-glasgow"
-          }
-        ],
-        "name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
-        "performer_ids": [
-          "nasty-fishmonger",
-          "mexican-dave"
-        ],
-        "isSpecial": true
-      },
+    "nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour": {
+      "tour_name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
+      "isMusic": true,
+      "tour_flyer": "tour_nasty_fishmonger_mexicandave_spring_2027.jpg",
+      "tour_dates": [
+        {
+          "date": "18/02/2027",
+          "venue_id": "le-pub-newport",
+          "time": "19:30-22:30",
+          "price": "£10 (+ £1)",
+          "ticket_url": "https://www.lepublicspace.co.uk/events/nasty-fishmonger-vs-mexican-dave-the-mariachi-scum",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270218-le-pub-newport"
+        },
+        {
+          "date": "19/02/2027",
+          "venue_id": "the-palladium-club-bideford",
+          "time": "Doors: 19:00",
+          "price": "£10 (+ £1)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bideford-the-palladium-club/2027-02-19-19-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270219-the-palladium-club-bideford"
+        },
+        {
+          "date": "20/02/2027",
+          "venue_id": "the-croft-bristol",
+          "time": "Doors: 19:00",
+          "price": "£12 (+£1.20)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/bristol-the-croft/2027-02-20-19-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270220-the-croft-bristol"
+        },
+        {
+          "date": "04/03/2027",
+          "venue_id": "star-inn-guildford",
+          "time": "Doors Open: 19:45 Starts: 20:00",
+          "price": "£10 (+ £1)",
+          "ticket_url": "https://tickets.ents24.com/event/nasty-fishmonger/the-star-inn/3775932",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270304-star-inn-guildford"
+        },
+        {
+          "date": "05/03/2027",
+          "venue_id": "aces-eights-london",
+          "time": "Doors: 19:00",
+          "price": "£q2 (+ £1.20)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/london-aces-eights/2027-03-05-19-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270305-aces-eights-london"
+        },
+        {
+          "date": "18/03/2027",
+          "venue_id": "the-grove-nottingham",
+          "time": "Doors: 19:00",
+          "price": "£12 (+ £1.20)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/nottingham-the-grove/2027-03-18-19-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270318-the-grove-nottingham"
+        },
+        {
+          "date": "19/03/2027",
+          "venue_id": "the-commune-liverpool",
+          "time": "Doors: 19:00",
+          "price": "£10 (+ £1)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/liverpool-commune/2027-03-19-19-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270319-the-commune-liverpool"
+        },
+        {
+          "date": "20/03/2027",
+          "venue_id": "hug-and-pint-glasgow",
+          "time": "1pm",
+          "price": "£10 (+ £1)",
+          "ticket_url": "https://www.gigantic.com/nasty-fishmonger-and-mexican-dave-the-mariachi-scum-tickets/glasgow-the-hug-and-pint/2027-03-20-13-00",
+          "isSpecial": true,
+          "eventId": "T-nasty-fishmonger-nastry-fishmonger-vs-mexican-dave-mask-off-the-luchatour-20270320-hug-and-pint-glasgow"
+        }
+      ],
+      "name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
+      "performer_ids": [
+        "nasty-fishmonger",
+        "mexican-dave"
+      ],
+      "isSpecial": true
+    },
     "she-drew-the-gun-poetry-song-april-2027": {
       "tour_name": "An Evening of Poetry, Story and Song",
       "isPoetry": true,
@@ -15068,6 +15068,20 @@
       "eventId": "20270226-gauri-raje-town-hall-bishops-castle"
     },
     {
+      "name": "Dragons Whisper [Owen Staton]",
+      "showname": "Dragons Whisper",
+      "date": "28/02/2027",
+      "venue_id": "bigg-theatre-biggleswade",
+      "performer_id": "owen-staton",
+      "eventId": "20270228-owen-staton-bigg-theatre-biggleswade",
+      "date_added": "22/12/2026",
+      "time": "3pm",
+      "price": "£13.50 (+ £1.35)",
+      "description": "Step into a world of ancient mountains, mysterious lakes and stories whispered through generations.\n\n\n\nDragons Whisper brings storyteller Owen Staton (Time between Times storytelling – Weird in the Wade) to The BIGG Theatre in Biggleswade for an enchanting journey into the folklore and legends of Wales.\n\n\n\nFrom dragons and fairies to restless spirits, doomed lovers and strange encounters beneath the moonlit Welsh hills, these are tales filled with wonder, mystery, humour and a little darkness.\n\n\n\nWith Owen's warm and atmospheric storytelling, prepare to leave the everyday world behind and enter the Time Between Times — where old stories still breathe, and the dragons are never far away.",
+      "event_flyer": "2027_02_28_staton_dragon_bigg.jpg",
+      "isSpecial": true
+    },
+    {
       "name": "The Dragon's Whisper [Owen Staton]",
       "showname": "The Dragon's Whisper",
       "date": "28/02/2027",
@@ -15092,7 +15106,7 @@
       "date_added": "18/12/2026",
       "time": "Doors 7pm, first story 7.30pm",
       "price": "£5",
-      "description":"Join Monty (Storyteller) for a St Patrick's day adjacent evening of traditional Irish tales at the Crown & Sceptre, Ross-on-Wye.\n\n\n\nLikely to feature: tales of the heroes, of Fionn MacCumhail, and the faery folk — the 'Other People' — and a droll of the Goban Saor. And maybe a Devil-ish tale too...\n\n\n\nThere may be merch...",
+      "description": "Join Monty (Storyteller) for a St Patrick's day adjacent evening of traditional Irish tales at the Crown & Sceptre, Ross-on-Wye.\n\n\n\nLikely to feature: tales of the heroes, of Fionn MacCumhail, and the faery folk — the 'Other People' — and a droll of the Goban Saor. And maybe a Devil-ish tale too...\n\n\n\nThere may be merch...",
       "event_flyer": "2027_03_16_monty_crown.png",
       "ticket_url": "https://www.tickettailor.com/events/montystoryteller/2584913",
       "isSpecial": true
@@ -15752,39 +15766,39 @@
         -3.18414
       ]
     },
-        "victoria-hall-sheffield": {
-          "id": "victoria-hall-sheffield",
-          "name": "Victoria Hall, Sheffield",
-          "venue_type": "Other / unknown",
-          "city": "Sheffield",
-          "postcode": "S1 2JB",
-          "full_address": "Victoria Hall, Norfolk Street, Sheffield, S1 2JB",
-          "url": "https://www.victoriahallsheffield.org/",
-          "email": "events@victoriahallsheffield.org",
-          "phone": "0114 272 1749, option 2",
-          "facebook": "victoriahallsheffield",
-          "instagram": "victoria_hall_sheffield",
-          "description": "Events, conferences, room hire and office space in Sheffield city centre\n\n\n\nDistinctive event space with the capacity from single meeting rooms to 450 people conferences and concerts.\n\n\n\nWith over 15 rooms including 4 halls to choose from, Victoria Hall is in a prime central Sheffield location and offers flexible, cost-effective spaces perfect for hosting smaller events, functions, gatherings, seminars and training sessions.",
-          "latlon": [
-            53.38179,
-            -1.46716
-          ]
-        },
-        "the-crossing-church-worksop": {
-          "id": "the-crossing-church-worksop",
-          "name": "THe Crossing Church, Worksop",
-          "venue_type": "Other / unknown",
-          "city": "Worksop",
-          "postcode": "S80 2AT",
-          "full_address": "The Crossing Church, Newcastle Street, Worksop, S80 2AT",
-          "url": "https://www.thecrossing.co.uk/",
-          "phone": "01909 473375",
-          "facebook": "TheCrossingWorksop",
-          "latlon": [
-            53.30402,
-            -1.12384
-          ]
-        },
+    "victoria-hall-sheffield": {
+      "id": "victoria-hall-sheffield",
+      "name": "Victoria Hall, Sheffield",
+      "venue_type": "Other / unknown",
+      "city": "Sheffield",
+      "postcode": "S1 2JB",
+      "full_address": "Victoria Hall, Norfolk Street, Sheffield, S1 2JB",
+      "url": "https://www.victoriahallsheffield.org/",
+      "email": "events@victoriahallsheffield.org",
+      "phone": "0114 272 1749, option 2",
+      "facebook": "victoriahallsheffield",
+      "instagram": "victoria_hall_sheffield",
+      "description": "Events, conferences, room hire and office space in Sheffield city centre\n\n\n\nDistinctive event space with the capacity from single meeting rooms to 450 people conferences and concerts.\n\n\n\nWith over 15 rooms including 4 halls to choose from, Victoria Hall is in a prime central Sheffield location and offers flexible, cost-effective spaces perfect for hosting smaller events, functions, gatherings, seminars and training sessions.",
+      "latlon": [
+        53.38179,
+        -1.46716
+      ]
+    },
+    "the-crossing-church-worksop": {
+      "id": "the-crossing-church-worksop",
+      "name": "THe Crossing Church, Worksop",
+      "venue_type": "Other / unknown",
+      "city": "Worksop",
+      "postcode": "S80 2AT",
+      "full_address": "The Crossing Church, Newcastle Street, Worksop, S80 2AT",
+      "url": "https://www.thecrossing.co.uk/",
+      "phone": "01909 473375",
+      "facebook": "TheCrossingWorksop",
+      "latlon": [
+        53.30402,
+        -1.12384
+      ]
+    },
     "highfield-trinity-methodist-church-sheffield": {
       "id": "highfield-trinity-methodist-church-sheffield",
       "name": "Highfield Trinity Methodist Church, Sheffield",
@@ -20110,19 +20124,19 @@
         -5.07336
       ]
     },
-  "the-palladium-club-bideford": {
-    "id": "the-palladium-club-bideford",
-    "name": "The Palladium Club",
-    "city": "Bideford",
-    "postcode": "EX39 2DE",
-    "full_address": "The Palladium Club, Bideford, EX39 2DE",
-    "url": "https://palladiumclub.uk/",
-    "latlon": [
-      51.01855,
-      -4.20728
-    ],
-    "description": "North Devon's premier grassroots live music venue.\n\n\n\nCapacity of 250, gigs most Fridays and Saturdays, showcasing a mix of local talent and touring acts. A well-established Jam Night every Tuesday invites musicians of all levels to collaborate and perform in a supportive environment."
-  },
+    "the-palladium-club-bideford": {
+      "id": "the-palladium-club-bideford",
+      "name": "The Palladium Club",
+      "city": "Bideford",
+      "postcode": "EX39 2DE",
+      "full_address": "The Palladium Club, Bideford, EX39 2DE",
+      "url": "https://palladiumclub.uk/",
+      "latlon": [
+        51.01855,
+        -4.20728
+      ],
+      "description": "North Devon's premier grassroots live music venue.\n\n\n\nCapacity of 250, gigs most Fridays and Saturdays, showcasing a mix of local talent and touring acts. A well-established Jam Night every Tuesday invites musicians of all levels to collaborate and perform in a supportive environment."
+    },
     "feniton-sports-social-club": {
       "id": "feniton-sports-social-club",
       "name": "Feniton Sports & Social Club",
@@ -27458,11 +27472,11 @@
           "yt_url": "https://www.youtube.com/watch?v=WIfMu037w4A"
         }
       ]
-    }
-  ,
-"mexican-dave-mariachi-scum":{
-  "id": "mexican-dave-mariachi-scum",
-  "name": "Mexican Dave & The Mariachi Scum"},
+    },
+    "mexican-dave-mariachi-scum": {
+      "id": "mexican-dave-mariachi-scum",
+      "name": "Mexican Dave & The Mariachi Scum"
+    },
     "mexican-dave": {
       "id": "mexican-dave",
       "name": "Mexican Dave",
