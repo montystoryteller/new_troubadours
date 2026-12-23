@@ -4078,7 +4078,7 @@
       "name": "Have It",
       "performer_id": "john-cooper-clarke",
       "isPoetry": true,
-      "tour_description": "2025 saw Dr John Cooper Clarke achieve historical feats as he became the first poet to headline a UK arena – the biggest indoor arena in Europe, Manchester’s Co-op Live. The celebrated poet also received the prestigious 2025 Northern Music Award in March of this year in recognition of his phenomenal influence in the music world.\n\n\n\nDr John Cooper Clarke’s anarchic punk poetry has thrilled people for decades, and his no-nonsense approach to his work has seen his career spanning cultures, audiences, art forms and continents. His critically acclaimed 2020 memoir ‘I Wanna Be Yours’ explored his extraordinary life, filled with remarkable personalities.\n\n\n\nHis latest collection, ‘Have It’, will be a completely new collection of work and follows on from 2024’s ‘WHAT’, an instant Sunday Times bestseller. Across his 20-date 2026 tour, Dr John Cooper Clarke will be introducing this new body of work alongside his beloved, hilarious and classic fan-favourites.",
+      "tour_description": "2025 saw Dr John Cooper Clarke achieve historical feats as he became the first poet to headline a UK arena – the biggest indoor arena in Europe, Manchester’s Co-op Live. The celebrated poet also received the prestigious 2025 Northern Music Award in March of this year in recognition of his phenomenal influence in the music world.\n\n\n\nDr John Cooper Clarke’s anarchic punk poetry has thrilled people for decades, and his no-nonsense approach to his work has seen his career spanning cultures, audiences, art forms and continents. His critically acclaimed 2020 memoir 'I Wanna Be Yours' explored his extraordinary life, filled with remarkable personalities.\n\n\n\nHis latest collection, 'Have It', will be a completely new collection of work and follows on from 2024's 'WHAT', an instant Sunday Times bestseller. Across his 20-date 2026 tour, Dr John Cooper Clarke will be introducing this new body of work alongside his beloved, hilarious and classic fan-favourites.",
       "touring_event_flyer": "tour_johncooperclarke_have-it-2026.jpg",
       "isSpecial": true
     },
@@ -9108,6 +9108,11 @@
           "performer_id": "daniel-morden",
           "title": "Daniel Morden (Taking the Tradition On)",
           "yt_url": "https://www.youtube.com/watch?v=0vn7eZGm1bc"
+        },
+        {
+          "performer_id": "zahra-afsah",
+          "title": "Zahra Afsah (Taking the Tradition On)",
+          "yt_url": "https://www.youtube.com/watch?v=xDTDWo0-yQc"
         }
       ]
     },
@@ -14880,6 +14885,22 @@
       "isSpecial": true
     },
     {
+      "name": "Sahra Sahra - An Evening of Storytelling from the Arabic World [Alia Alzougbi]",
+      "showname": "Sahra Sahra - An Evening of Storytelling from the Arabic World",
+      "date": "12/01/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "alia-alzougbi",
+      "eventId": "20270112-alia-alzougbi-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "Join storyteller Alia Alzougbi for an evening of tales from the Arab world, where women outwit the parts written for them, the unexpected is always around the corner, and a little cunning can go a very long way.\n\n\n\nAlia Alzougbi is a BAFTA-nominated storyteller of Syrian and Lebanese heritage and Artistic Director of Shubbak, Europe's largest festival of contemporary Arab culture. In Sahra Sahra she brings the bewitching women of folklore and the 1001 Nights to life.",
+      "event_flyer": "2027_01_27_alzougbi_guesthouse.jpg",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2596646",
+      "isSpecial": true
+    },
+    {
       "name": "Sacred Herbs of Britain [Claire Mace]",
       "showname": "Sacred Herbs of Britain",
       "date": "15/01/2027",
@@ -15038,6 +15059,22 @@
       "min_age": 16,
       "eventId": "20270207-stephen-hobbs-rectory-cottages-bletchley"
     },
+      {
+        "name": "A Harper's Trade [Nick Hennessey]",
+        "showname": "A Harper's Trade",
+        "date": "09/02/2027",
+        "venue_id": "hillcrest-community-centre-newhaven",
+        "performer_id": "nick-hennessey",
+        "eventId": "20270209-nick-hennessey-hillcrest-community-centre-newhaven",
+        "date_added": "23/12/2026",
+        "time": "7:30 PM - 9:30 PM",
+        "club": "guesthouseST",
+        "price": "£12",
+        "description": "There was a time when 'to harp' meant to speak, when harpers travelled the length and breadth of the country telling stories and singing songs. As they travelled, the stories and the songs they carried with them were shaped by the places they went, by the roads they took and by the wind that blew them.\n\n\n\nOver the last 18 years Nick been developing a vibrant and exciting style of performance harpers of old would recognize. Drawing deeply from the wellspring of traditional sources, this performance of song and story re-interprets the material for a modern 21st century, with powerful and evocative language and an innovative style of harp playing.",
+        "event_flyer": "2027_02_09_hennessy_guesthouse.webp",
+        "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2596687",
+        "isSpecial": true
+      },
     {
       "name": "Bayeux Tapestry — The Full Yarn [Daisy Black]",
       "showname": "Bayeux Tapestry — The Full Yarn",
@@ -15080,6 +15117,21 @@
       "description": "An evening of Welsh folktales and legends.\n\n\n\nStep into a world of ancient mountains, mysterious lakes and stories whispered through generations.\n\n\n\nDragons Whisper brings storyteller Owen Staton (Time between Times storytelling — Weird in the Wade) to The BIGG Theatre in Biggleswade for an enchanting journey into the folklore and legends of Wales.\n\n\n\nFrom dragons and fairies to restless spirits, doomed lovers and strange encounters beneath the moonlit Welsh hills, these are tales filled with wonder, mystery, humour and a little darkness.\n\n\n\nWith Owen's warm and atmospheric storytelling, prepare to leave the everyday world behind and enter the Time Between Times — where old stories still breathe, and the dragons are never far away.",
       "event_flyer": "2027_02_28_staton_dragons_whisper_biggleswade.jpg",
       "ticket_url": "https://biggtheatre.ticketsolve.com/ticketbooth/shows/1173694453",
+      "isSpecial": true
+    },{
+      "name": "Un|Earthed – Of Mothers, Grandmothers and Freedom [Inez Aponte]",
+      "showname": "Un|Earthed – Of Mothers, Grandmothers and Freedom",
+      "date": "09/03/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "inez-aponte",
+      "eventId": "20270309-inez-aponte-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "In Un|Earthed, storyteller Inez Aponte follows a fragile thread back\n\n\n\nthrough time to meet the mothers, grandmothers, and great-grandmothers who carried her family to safety and freedom. When her search for her Surinamese grandmother’s lineage met a dead end – a mere footnote reading “Of Non-White Descent”\n\n\n\nInez embarked on a journey to unearth the stories colonial history had wiped off the map. Seamlessly combining biographical accounts with reworkings of Surinamese folklore, she creates a new map of home, rootedness and belonging. In this magical realist landscape, animals shapeshift into human form, unborn children speak from their mothers’ womb, and the wise advice of old crones offers salvation. A beautifully conceived tapestry of autobiography and folklore, Un|Earthed is unflinching in its honesty while remaining sensitive and light in its treatment of difficult themes. Suriname Mothers and Grandmothers make a new map of home",
+      "event_flyer": "2027_03_09_aponte_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2598566",
       "isSpecial": true
     },
     {
@@ -15163,6 +15215,23 @@
       "isSpecial": true
     },
     {
+      "name": "Crow Dawg [TUUP]",
+      "showname": "Crow Dawg",
+      "date": "13/04/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "tuup",
+      "eventId": "20270413-tuup-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "Crow Dawg is the electrifying tale of an African American Boy adopted by Seminole Native Americans. Developed from African and Native American Indian history and 1001 Nights, it is truly remarkable story. We follow Henry, a small African American boy growing up in the Southern States faced with the terror of his times and the wonders of the unknown. Finding himself alone, he is adopted by Seminole Native Americans. The obstacles and challenges of life that he encounters shape him into a man.",
+      "event_flyer": "2027_04_13_tuup_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2598584",
+      "isSpecial": true
+    },
+   
+    {
       "name": "Beowulf: Hugh Lupton at Moor Barton Wilding NEW DATE",
       "showname": "Beowulf: Hugh Lupton at Moor Barton Wilding NEW DATE",
       "date": "13/04/2027",
@@ -15177,6 +15246,22 @@
       "age_rating": "16+",
       "min_age": 16,
       "ticket_url": "https://www.tickettailor.com/events/lisaschneidau/2185165",
+      "isSpecial": true
+    },
+    {
+      "name": "'All That Glitters Is Not Gold' - Ghosts & spirits from African & Caribbean tales",
+      "performer_id": "wendy-shearer",
+      "showname": "'All That Glitters Is Not Gold' - Ghosts & spirits from African & Caribbean tales",
+      "date": "11/05/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "eventId": "20270511-wendy-shearer-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "All That Glitters Is Not Gold\nGhosts & spirits from African & Caribbean tales\n\n\n\nA night of spirits, shape-shifters and tricksters, where the glittering prize is rarely what it seems. Wendy Shearer brings the ghost stories and folktales of Africa and the Caribbean to the Hillcrest Centre. Expect tales of wily tricksters, restless spirits and the people who outwit them, told with warmth, humour and a few shivers along the way.",
+      "event_flyer": "2027_05_11_shearer_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2598570",
       "isSpecial": true
     },
     {
@@ -15195,6 +15280,33 @@
       "description": "How can love and our connection with the natural world help us to remember and renew the parts of ourselves that have been forgotten? Beyond the Glass Mountain weaves traditional and contemporary tales, spoken and sung, with the simple visual magic of crankie theatre.",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
       "isSpecial": true
+    },{
+      "name": "What a Woman [Baden Prince]",
+      "showname": "What a Woman",
+      "date": "08/06/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "baden-prince",
+      "eventId": "20270608-baden-prince-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "Baden Prince Jnr presents his storytelling show “What a Woman,” a rich celebration of a Caribbean household and the woman who held it together. Baden spent his formative years in the care of his Grandmother, Dorothy Prince (neé Sebastian) on the island of Antigua, West Indies before joining his parents in England at the age of fifteen.\n\n\n\nBy turns informative and entertaining, humorous and dark, expect elements of the supernatural, traditional Antiguan folk tales, personal memoirs, patois and poetry, all painting a vivid picture of life in a vibrant 1960’s Caribbean household - a life presided over by “Mama,” an indomitable matriarch.",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2598571",
+      "isSpecial": true
+    },
+    {
+      "name": "Tales of Coexistence [Sef Townsend]",
+      "showname": "Tales of Coexistence",
+      "date": "13/07/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "sef-townsend",
+      "eventId": "20270713-sef-townsend-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "club": "guesthouseST",
+      "description": "Jewish & Muslim stories, ancient & modern.",
+      "event_flyer": "2027_07_13_townsend_guesthouse.webp",
+      "isSpecial": true
     },
     {
       "name": "Last Orders [Mike Payton]",
@@ -15208,6 +15320,34 @@
       "club": "sheffieldstoryforge",
       "description": "Four strangers gather in the corner of an inn, leaving the darkness of the road.\n\n\n\nBut why are they there? And who is calling for them from the upstairs bar, ever more insistently?",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
+    },{
+      "name": "Isis Is You Sis [Xanthe Gresham Knight]",
+      "showname": "Isis Is You Sis",
+      "date": "10/08/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "xanthe-gresham-knight",
+      "eventId": "20270810-xanthe-gresham-knight-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7.30-9.30pm",
+      "club": "guesthouseST",
+      "description": "The ancient Egyptian mythis of Isis.",
+      "event_flyer": "2027_08_10_xanthe_guesthouse.webp",
+      "isSpecial": true
+    },
+    {
+      "name": "Stories From The Other Side [Kate Corkery]",
+      "showname": "Stories From The Other Side",
+      "date": "12/10/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "kate-corkery",
+      "eventId": "20271012-kate-corkery-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7.30-9.30pm",
+      "club": "guesthouseST",
+      "description": "Samain tales from Ireland.",
+      "event_flyer": "2027_10_12_corkery_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/",
       "isSpecial": true
     },
     {
@@ -15224,6 +15364,20 @@
       "venue_id": "quaker-meeting-house-northampton",
       "performer_id": "ronnie-conboy",
       "eventId": "20271103-ronnie-conboy-quaker-meeting-house-northampton"
+    },{
+      "name": "Blood, Bones & Lilies [Dr Anna Walker]",
+      "showname": "Blood, Bones & Lilies",
+      "date": "09/11/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "anna-walker",
+      "eventId": "20271109-anna-walker-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7.30-9.30pm",
+      "club": "guesthouseST",
+      "description": "Faith, defiance, and a few miracles.",
+      "event_flyer": "2027_11_09_walker_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/",
+      "isSpecial": true
     },
     {
       "name": "Your HILDEGARDeners [Adderstone]",
@@ -15237,6 +15391,19 @@
       "club": "sheffieldstoryforge",
       "description": "Hildegard of Bingen: visionary, composer, scientist, healer, proto-ecologist, rebel. Inventor of 'greening power\" and bane of the corrupt. Not what you'd expect from a 12th century nun with migraines. Threaded through with songs and illuminations, Adderstone take you inside her incredible life.",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
+      "isSpecial": true
+    },{
+      "name": "A Cradle of Tales From Iran [Zahra Afsah]",
+      "showname": "A Cradle of Tales From Iran",
+      "date": "07/12/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "zahra-afsah",
+      "eventId": "20271207-zahra-afsah-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "club": "guesthouseST",
+      "description": "Persian coffee-house tales.",
+      "event_flyer": "2027_12_07_afsah_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/",
       "isSpecial": true
     }
   ],
@@ -26427,7 +26594,8 @@
       "id": "inez-aponte",
       "name": "Inez Aponte",
       "url": "https://www.inezaponte.com/",
-      "bio": "Performing traditional tales from around the world, Inez has been a performance storyteller for over 25 years."
+      "bio": "Performing traditional tales from around the world, Inez has been a performance storyteller for over 25 years.",
+      "facebook": "https://www.facebook.com/profile.php?id=556592396"
     },
     "rebecca-bletcher": {
       "id": "rebecca-bletcher",
@@ -26519,7 +26687,22 @@
       "id": "kirsty-hartsiotis",
       "name": "Kirsty Hartsiotis",
       "url": "https://www.kirstyhartsiotis.com/",
-      "bio": "has a repertoire of stories from around the world and from the dawn of time to the present day. She specialises in telling English, Celtic and Greek stories, as well as stories drawn from history. She was the co-founder of Stroud Story Cabaret in 2011, which hosted storytellers and musicians such as Vergine Gulbenkian, Jane Flood and Matt Sage, ran the Stroud Story Circle and currently runs Fire Springs and Friends, a monthly email roundup of the best local storytelling and spoken word events. She's committed to using storytelling as a way to bring the past alive in museums and has told stories, and presented gallery talks and tours, in a diverse range of heritage venues."
+      "bio": "Kirst Hartsiotis has a repertoire of stories from around the world and from the dawn of time to the present day. She specialises in telling English, Celtic and Greek stories, as well as stories drawn from history. She was the co-founder of Stroud Story Cabaret in 2011, which hosted storytellers and musicians such as Vergine Gulbenkian, Jane Flood and Matt Sage, ran the Stroud Story Circle and currently runs Fire Springs and Friends, a monthly email roundup of the best local storytelling and spoken word events. She's committed to using storytelling as a way to bring the past alive in museums and has told stories, and presented gallery talks and tours, in a diverse range of heritage venues."
+    },
+    "vergine-gulbenkian": {
+      "id": "vergine-gulbenkian",
+      "name": "Vergine Gulbenkian",
+      "url": "https://verginegulbenkian.com/",
+      "bio": "Vergine Gulbenkian is a seasoned storyteller, creative practitioner, and researcher with extensive experience in education, arts administration, and cultural heritage.",
+      "facebook": "vergine.gulbenkian"
+    },
+    "wendy-shearer": {
+      "id": "wendy-shearer",
+      "name": "Wendy Shearer",
+      "url": "https://wendyshearer.co.uk/",
+      "bio": "London-based professional storyteller, oral historian and author of British-Guyanese heritage. Wendy love to share tales and histories from the African and Caribbean diasporas. These can be traditional folktales, myths and legends gifted to her by other storytellers, friends and community elders, or uncovered from anthologies, academic journals and archives.",
+      "facebook": "wendy.shearer2007",
+      "instagram": "wendycshearer"
     },
     "martin-shaw": {
       "id": "martin-shaw",
@@ -26827,6 +27010,19 @@
       "bio": "Christine Genders is a story teller, teacher, director and performer.\n\n\n\nShe collects and tells traditional stories from around the world as well as developing new stories from historic events.",
       "facebook": "ChristineGendersStoryteller"
     },
+    "zahra-afsah": {
+      "id": "zahra-afsah",
+      "name": "Zahra Afsah",
+      "bio": "Born and raised in Tehran, Zahra is a storyteller who crafts the ancient Persian stories she tells with precision and passion. A graceful storyteller, full of dignity, she is a bridge between two lands, two cultures and two languages.\n\n\n\nSteeped in story, her telling weaves the many strands of Persian storytelling culture together.",
+      "facebook": "zahra.afsah", "instagram": "khatoon_the_storyteller"
+    },
+    "anna-walker": {
+      "id": "anna-walker",
+      "name": "Dr Anna Walker",
+      "url": "https://www.thedreamerawakes.com/",
+      "bio": "Dr Anna Walker is an artist, researcher, writer and educator. Working across video, sound, photography, writing and participatory practice, she investigates relationships between memory, place, materiality, ancestral knowledge and the more-than-human world. Her work considers how practices of attention, encounter and making can deepen our understanding of trauma, ecology, kinship and belonging.",
+      "facebook": "anna.walker.16100"
+    },
     "sophie-snell": {
       "id": "sophie-snell",
       "name": "Sophie Snell",
@@ -26868,6 +27064,13 @@
       "name": "Olivia Armstrong",
       "url": "https://oliviaarmstrongstoryteller.com/",
       "bio": "Professional storyteller, based in London and originally from Northern Ireland, Oliva Armstrong works with all ages and communities. From museums to universities, broadcasters to libraries, caves to castles,Olivia is your one-stop shop for storytelling.\n\n\n\nOlivia has an extensive repertoire of traditional folktales and historical stories, and is frequently commissioned to create site-specific original stories."
+    },
+    "alia-alzougbi": {
+      "id": "alia-alzougbi",
+      "name": "Alia Alzougbi",
+      "url": "https://aliaalzougbi.wixsite.com/alia-alzougbi",
+      "bio": "Alia Alzougbi is an artist, educator & cultural producer. Her practice is based on storytelling techniques and traditions and, as well as performing. Alia is a BAFTA-nominated storyteller of Syrian and Lebanese heritage and Artistic Director of Shubbak, Europe's largest festival of contemporary Arab culture.",
+      "facebook": "alia.alzougbi"
     },
     "chris-bostock": {
       "id": "chris-bostock",
