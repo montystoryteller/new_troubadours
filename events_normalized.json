@@ -15059,22 +15059,22 @@
       "min_age": 16,
       "eventId": "20270207-stephen-hobbs-rectory-cottages-bletchley"
     },
-      {
-        "name": "A Harper's Trade [Nick Hennessey]",
-        "showname": "A Harper's Trade",
-        "date": "09/02/2027",
-        "venue_id": "hillcrest-community-centre-newhaven",
-        "performer_id": "nick-hennessey",
-        "eventId": "20270209-nick-hennessey-hillcrest-community-centre-newhaven",
-        "date_added": "23/12/2026",
-        "time": "7:30 PM - 9:30 PM",
-        "club": "guesthouseST",
-        "price": "£12",
-        "description": "There was a time when 'to harp' meant to speak, when harpers travelled the length and breadth of the country telling stories and singing songs. As they travelled, the stories and the songs they carried with them were shaped by the places they went, by the roads they took and by the wind that blew them.\n\n\n\nOver the last 18 years Nick been developing a vibrant and exciting style of performance harpers of old would recognize. Drawing deeply from the wellspring of traditional sources, this performance of song and story re-interprets the material for a modern 21st century, with powerful and evocative language and an innovative style of harp playing.",
-        "event_flyer": "2027_02_09_hennessy_guesthouse.webp",
-        "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2596687",
-        "isSpecial": true
-      },
+    {
+      "name": "A Harper's Trade [Nick Hennessey]",
+      "showname": "A Harper's Trade",
+      "date": "09/02/2027",
+      "venue_id": "hillcrest-community-centre-newhaven",
+      "performer_id": "nick-hennessey",
+      "eventId": "20270209-nick-hennessey-hillcrest-community-centre-newhaven",
+      "date_added": "23/12/2026",
+      "time": "7:30 PM - 9:30 PM",
+      "club": "guesthouseST",
+      "price": "£12",
+      "description": "There was a time when 'to harp' meant to speak, when harpers travelled the length and breadth of the country telling stories and singing songs. As they travelled, the stories and the songs they carried with them were shaped by the places they went, by the roads they took and by the wind that blew them.\n\n\n\nOver the last 18 years Nick been developing a vibrant and exciting style of performance harpers of old would recognize. Drawing deeply from the wellspring of traditional sources, this performance of song and story re-interprets the material for a modern 21st century, with powerful and evocative language and an innovative style of harp playing.",
+      "event_flyer": "2027_02_09_hennessy_guesthouse.webp",
+      "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2596687",
+      "isSpecial": true
+    },
     {
       "name": "Bayeux Tapestry — The Full Yarn [Daisy Black]",
       "showname": "Bayeux Tapestry — The Full Yarn",
@@ -15118,7 +15118,8 @@
       "event_flyer": "2027_02_28_staton_dragons_whisper_biggleswade.jpg",
       "ticket_url": "https://biggtheatre.ticketsolve.com/ticketbooth/shows/1173694453",
       "isSpecial": true
-    },{
+    },
+    {
       "name": "Un|Earthed – Of Mothers, Grandmothers and Freedom [Inez Aponte]",
       "showname": "Un|Earthed – Of Mothers, Grandmothers and Freedom",
       "date": "09/03/2027",
@@ -15230,7 +15231,6 @@
       "ticket_url": "https://www.tickettailor.com/events/guesthousestorytellers/2598584",
       "isSpecial": true
     },
-   
     {
       "name": "Beowulf: Hugh Lupton at Moor Barton Wilding NEW DATE",
       "showname": "Beowulf: Hugh Lupton at Moor Barton Wilding NEW DATE",
@@ -15280,7 +15280,8 @@
       "description": "How can love and our connection with the natural world help us to remember and renew the parts of ourselves that have been forgotten? Beyond the Glass Mountain weaves traditional and contemporary tales, spoken and sung, with the simple visual magic of crankie theatre.",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
       "isSpecial": true
-    },{
+    },
+    {
       "name": "What a Woman [Baden Prince]",
       "showname": "What a Woman",
       "date": "08/06/2027",
@@ -15321,7 +15322,8 @@
       "description": "Four strangers gather in the corner of an inn, leaving the darkness of the road.\n\n\n\nBut why are they there? And who is calling for them from the upstairs bar, ever more insistently?",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
       "isSpecial": true
-    },{
+    },
+    {
       "name": "Isis Is You Sis [Xanthe Gresham Knight]",
       "showname": "Isis Is You Sis",
       "date": "10/08/2027",
@@ -15364,7 +15366,8 @@
       "venue_id": "quaker-meeting-house-northampton",
       "performer_id": "ronnie-conboy",
       "eventId": "20271103-ronnie-conboy-quaker-meeting-house-northampton"
-    },{
+    },
+    {
       "name": "Blood, Bones & Lilies [Dr Anna Walker]",
       "showname": "Blood, Bones & Lilies",
       "date": "09/11/2027",
@@ -15392,7 +15395,8 @@
       "description": "Hildegard of Bingen: visionary, composer, scientist, healer, proto-ecologist, rebel. Inventor of 'greening power\" and bane of the corrupt. Not what you'd expect from a 12th century nun with migraines. Threaded through with songs and illuminations, Adderstone take you inside her incredible life.",
       "ticket_url": "https://www.eventbrite.co.uk/o/the-story-forge-59949568873",
       "isSpecial": true
-    },{
+    },
+    {
       "name": "A Cradle of Tales From Iran [Zahra Afsah]",
       "showname": "A Cradle of Tales From Iran",
       "date": "07/12/2027",
@@ -16755,7 +16759,7 @@
     },
     "storyhouse-hunter": {
       "id": "storyhouse-hunter",
-      "name": "Storyhouse",
+      "name": "Storyhouse, Chester",
       "city": "Chester",
       "postcode": "CH1 2AR",
       "full_address": "Storyhouse, Hunter St, Chester, CH1 2AR",
@@ -17197,6 +17201,40 @@
       "latlon": [
         52.82174,
         1.38552
+      ]
+    },
+    "theatre-royal-bury-st-edmunds": {
+      "id": "theatre-royal-bury-st-edmunds",
+      "name": "Theatre Royal, Bury St Edmunds",
+      "venue_type": "Theatre",
+      "city": "Bury St Edmunds",
+      "postcode": "IP33 1QR",
+      "full_address": "Theatre Royal Bury St Edmunds Westgate St, Bury St Edmunds, IP33 1QR",
+      "url": "https://theatreroyal.org/",
+      "facebook": "TheatreRoyalBSE",
+      "instagram": "https://www.instagram.com/theatreroyalbse/?hl=en",
+      "description": "Theatre Royal was designed and built-in 1819 by William Wilkins. With many of its original features still intact, it is the last remaining Regency playhouse in the country and one of the most beautiful, intimate and historic theatres in the world.",
+      "latlon": [
+        52.24053,
+        0.71727
+      ]
+    },
+    "corn-hall-diss": {
+      "id": "corn-hall-diss",
+      "name": "Corn Hall, Diss",
+      "venue_type": "Other / unknown",
+      "city": "Diss",
+      "postcode": "IP22 4LB",
+      "full_address": "The Corn Hall, St Nicholas Street, Diss, IP22 4LB",
+      "url": "https://www.thecornhall.co.uk/",
+      "phone": "01379 652241",
+      "contact_form": "https://www.thecornhall.co.uk/contact-2/",
+      "facebook": "diss.cornhall",
+      "instagram": "disscornhall",
+      "description": "The Corn Hall’s main hall has a seated capacity of 300 and a maximum standing capacity of 450 with plenty of variations and layouts possible.\nMain Auditorium\nBest for: conferences, presentations, performances, launches, fairs, large celebrations and standing receptions.\n\n\n\nTheatre-style capacity: up to 296, including 155 seats on raked seating.\nStanding capacity: up to 400 with the raked seating retracted.\n\n\n\nWaveney Room\nBest for: meetings, training, workshops, breakout sessions, networking and refreshments.\n\n\n\nApproximate dimensions: 10 metres by 6 metres.",
+      "latlon": [
+        52.37773,
+        1.10722
       ]
     },
     "mugwort-and-mistletoe": {
@@ -18649,6 +18687,22 @@
         0.9141
       ]
     },
+    "new-wolsey-theatre": {
+      "id": "new-wolsey-theatre",
+      "name": "New Wolsey Theatre,",
+      "venue_type": "Theatre",
+      "city": "Ipswich",
+      "postcode": "IP1 2AS",
+      "full_address": "The New Wolsey Theatre, Civic Drive, Ipswich, IP1 2AS",
+      "url": "https://www.wolseytheatre.co.uk/",
+      "facebook": "NewWolsey",
+      "instagram": "newwolsey",
+      "description": "Main Theatre Auditorium : A dynamic 400-seat thrust stage, often referred to as the ‘main house,’ where bold, innovative, and unforgettable performances come to life.",
+      "latlon": [
+        52.05893,
+        1.14806
+      ]
+    },
     "the-hold-ipswich": {
       "id": "the-hold-ipswich",
       "name": "The Hold, Ipswich",
@@ -18695,6 +18749,21 @@
       "latlon": [
         50.6797,
         -3.24252
+      ]
+    },
+    "old-fire-station": {
+      "id": "old-fire-station",
+      "name": "Old Fire Station,",
+      "venue_type": "Other / unknown",
+      "city": "Oxford",
+      "postcode": "OX1 2AQ",
+      "full_address": "Old Fire Station, 40 George Street, Oxford, OX1 2AQ",
+      "url": "https://oldfirestation.org.uk/",
+      "email": "info@oldfirestation.org.uk",
+      "description": "The Old Fire Station is a centre for creativity in Oxford.\n\n\n\nTheatre\nA fully equipped, flexible theatre ideal for lectures, performances, panel discussions, film screenings, discos, gigs and large active sessions. The room can also be cleared to create an open space for movement‑based activities.\n\n\n\nCapacities:\n\n\n\nStandard theatre rows: 91\n\n\n\nA bright, adaptable ground‑floor room ideal for academic study, active classes, rehearsals and creative workshops.\n\n\n\nCapacity:\n\n\n\nSeated with tables: up to 35\nActive session: up to 25\n\n\n\nA cheerful, comfortable room complete with a staffed bar. Perfect for informal gatherings, quizzes, small parties, open mic nights, intimate gigs and relaxed performances.\n\n\n\nCapacity: Up to 50\n(Fewer if space is needed for presentations or performances.)\n\n\n\nLoft\nAn atmospheric attic room ideal for active classes, creative workshops, study groups and small social events.\nPlease note: this room is not fully accessible (8 steps to the door).\n\n\n\nCapacity: 20–25, depending on activity\n\n\n\nU-shaped layout: 124\nActive session: 40\nGigs / discos: up to 150",
+      "latlon": [
+        51.75372,
+        -1.26221
       ]
     },
     "the-story-museum-oxford": {
@@ -21583,6 +21652,38 @@
         0.89159
       ]
     },
+    "kino-teatr": {
+      "id": "kino-teatr",
+      "name": "Kino Teatr",
+      "city": "St. Leonards-on-Sea",
+      "postcode": "TN38 0EG",
+      "full_address": "Kino Teatr, 43-49 Norman Road, St. Leonards-on-Sea, TN38 0EG",
+      "url": "https://www.kino-teatr.co.uk/",
+      "phone": "01424 457830",
+      "facebook": "Kino-Teatr-257589337783927",
+      "instagram": "https://www.facebook.com/Kino-Teatr-257589337783927/",
+      "description": "Located in St. Leonards-on-Sea, close to Hastings, East Sussex. The Kinema Palace was opened on 5th November 1913, and was the first purpose-built cinema in the town.\n\n\n\nAs a venue we are able to offer a range of possibilities making it a perfect space for film screenings, meetings, workshops, conferences, rehearsals, parties, celebrations and more.\n\n\n\n​",
+      "latlon": [
+        50.85205,
+        0.55855
+      ]
+    },
+    "lakedown-taproom-kent": {
+      "id": "lakedown-taproom-kent",
+      "name": "Lakedown Taproom, Kent",
+      "city": "Burwash",
+      "postcode": "TN21 8UX",
+      "full_address": "Lakedown Brewery, Swife Lane, Burwash, TN21 8UX,",
+      "url": "https://lakedownbrewing.com/pages/lakedown-live-02",
+      "email": "info@lakedownbrewing.com",
+      "facebook": "Lakedown-Brewing-Co-101213082054548",
+      "instagram": "lakedownbrewingco",
+      "description": "Lakedown Brewery sits directly behind our trout fishing lakes. We brew with the same natural spring water that feeds the fishery and 60% of all our electrical energy is generated by our solar array.",
+      "latlon": [
+        50.99783,
+        0.31929
+      ]
+    },
     "bethersden-village-hall": {
       "id": "bethersden-village-hall",
       "name": "Bethersden Village Hall",
@@ -22009,6 +22110,24 @@
       "latlon": [
         50.70326,
         -2.72498
+      ]
+    },
+    "folkestone-quarterhouse": {
+      "id": "folkestone-quarterhouse",
+      "name": "Folkestone Quarterhouse",
+      "venue_type": "Other / unknown",
+      "city": "Creative Folkestone Quarterhouse Mill Bay Folkestone Kent",
+      "postcode": "CT20 1BN",
+      "full_address": "Creative Folkestone, Quarterhouse, Mill Bay Folkestone, CT20 1BN",
+      "url": "https://www.creativefolkestone.org.uk/folkestone-quarterhouse/",
+      "email": "info@creativefolkestone.org.uk",
+      "phone": "01303 760 740",
+      "facebook": "https://www.facebook.com/Quarterhouse?fref=ts",
+      "instagram": "quarterhouse_uk",
+      "description": "Quarterhouse is a performing arts venue at Folkestone’s cultural heart. We present a regular programme of theatre, music, film, comedy and everything in between.",
+      "latlon": [
+        51.08117,
+        1.18319
       ]
     },
     "capel-le-ferne-village-hall": {
@@ -22743,6 +22862,24 @@
         -2.61364
       ]
     },
+    "wedgewood-rooms-portsmouth": {
+      "id": "wedgewood-rooms-portsmouth",
+      "name": "Wedgewood Rooms, Portsmouth",
+      "venue_type": "Live music venue",
+      "city": "Southsea",
+      "postcode": "PO4 0JW",
+      "full_address": "Wedgewood Rooms, 147b Albert Road, Southsea, PO4 0JW",
+      "url": "https://www.wedgewood-rooms.co.uk/",
+      "email": "info@wedgewood-rooms.co.uk",
+      "phone": "023 9229 3301",
+      "facebook": "TheWedgewoodRooms",
+      "instagram": "wedgewoodrooms",
+      "description": "The Wedgewood Rooms, also known as 'The Wedge' , is an Independent Grassroots Music Venue which predominantly hosts national and international touring acts, comedians, up and coming new bands, both national and local, and tribute nights.\n\n\n\nWe have two venue spaces for hire with limited availability:\n\n\n\nThe Wedgewood Rooms has a capacity of 400 standing / 280 seated.\n\n\n\nThe Edge has a capacity of 100 standing / 60 seated.",
+      "latlon": [
+        50.78681,
+        -1.07592
+      ]
+    },
     "hunter-gatherer-southsea": {
       "id": "hunter-gatherer-southsea",
       "name": "Hunter Gatherer, Southsea",
@@ -23117,6 +23254,23 @@
         -4.1379
       ]
     },
+    "the-old-library-bodmin": {
+      "id": "the-old-library-bodmin",
+      "name": "The Old Library, Bodmin",
+      "city": "Bodmin",
+      "postcode": "PL31 2JX",
+      "full_address": "The Old Library, 10 Lower Bore Street, Bodmin, PL31 2JX",
+      "url": "https://intobodmin.co.uk/the-old-library/",
+      "email": "emailus@intobodmin.co.uk",
+      "phone": "+44 1208 811185",
+      "facebook": "intobodmin",
+      "instagram": "intobodmin",
+      "description": "The Old Library is a vibrant arts and community space in the centre of Bodmin.\n\n\n\nWith a licensed café/bar open Monday to Friday 9am to 4pm, superfast wifi, and wheelchair access throughout, and a range of hireable meeting and event spaces, we offer an exciting multi-purpose venue.\n\n\n\nThe Reading Room is a separate room to the café on the ground floor, and offers a large, bright, flexible space that can be used for talks, workshops and meetings.\n\n\n\nThe room has original features and historic charm, and can comfortably seat 18 people in rows, or 12 people around tables.\n\n\n\nThe Passmore Room is on the first floor, and offers a private space that can be used for meetings, group classes, rehearsals and workshops. Capacity 15 to 30 people.\n\n\n\nCafe (stage & bar) Max Capacity 36 cafe style  or 60 theatre |\n\n\n\nThis is our largest room, and has multiple uses, from a cafe to a performance space, film screening, workshop space or event venue.  It can be set up in rows of seats, groups of tables, or an open space for dancing! The space includes a raised stage and performance area, sound system and projector, lighting and of course the café and bar facilities.",
+      "latlon": [
+        50.4714,
+        -4.72474
+      ]
+    },
     "st-petrocs-church-bodmin": {
       "id": "st-petrocs-church-bodmin",
       "name": "St Petroc’s Church, Bodmin",
@@ -23439,6 +23593,22 @@
       "latlon": [
         53.38084,
         -1.47243
+      ]
+    },
+    "steamworks-sheffield": {
+      "id": "steamworks-sheffield",
+      "name": "Steamworks, Sheffield",
+      "city": "Sheffield",
+      "postcode": "S2 4SJ",
+      "full_address": "The Steam Works, 111 Randall St, Little Sheffield, Sheffield, S2 4SJ",
+      "url": "https://thesteamworks.co.uk/",
+      "email": "Hello@thesteamworks.co.uk",
+      "facebook": "thesteamworks",
+      "instagram": "the_steamworks",
+      "description": "Nestled in the heart of Little Sheffield, just outside the city centre. We're opposite Bramall Lane football stadium in a beautiful old industrial warehouse.\n\n\n\nAvailable for a variety of uses, venue hire, event space, indie market, street food, bar, flea market, vintage market, craft market, art exhibition, poster fair, record fair, beer festival, gin festival, pop up shop, antiques fair, yard sale, wedding, birthday party, conference, exhibition, filming, tv, photoshoot, makers market.",
+      "latlon": [
+        53.36997,
+        -1.47377
       ]
     },
     "greystones-sheffield": {
@@ -24068,6 +24238,23 @@
         0.89429
       ]
     },
+    "sudbury-arts-centre": {
+      "id": "sudbury-arts-centre",
+      "name": "Sudbury Arts Centre",
+      "venue_type": "Arts centre / venue",
+      "city": "Sudbury",
+      "postcode": "CO10 2EA",
+      "full_address": "Sudbury Arts Centre, St Peter's, Market Hill, Sudbury, CO10 2EA",
+      "url": "https://sudburyartscentre.com/",
+      "email": "info@sudburyartscentre.com",
+      "facebook": "https://www.facebook.com/sudburyartscentre/?locale=en_GB",
+      "instagram": "sudburyarts",
+      "description": "A breathtaking performance, heritage, and community space set within the stunning medieval former church of St Peter’s on Market Hill, in the heart of Sudbury, Suffolk.\n\n\n\nSudbury Arts Centre has a variety of venue hire spaces. From the main floor space with a seated capacity of up to 250 and a standing capacity of 300, to the South Chapel for smaller talks or meetings",
+      "latlon": [
+        52.03864,
+        0.73048
+      ]
+    },
     "three-wise-monkeys-colchester": {
       "id": "three-wise-monkeys-colchester",
       "name": "Three Wise Monkeys, Colchester",
@@ -24122,6 +24309,24 @@
       "latlon": [
         51.74717,
         -2.21702
+      ]
+    },
+    "phoenix-arts-bordon": {
+      "id": "phoenix-arts-bordon",
+      "name": "Phoenix Arts, Bordon",
+      "venue_type": "Other / unknown",
+      "city": "Bordon",
+      "postcode": "GU35 0LR",
+      "full_address": "Phoenix Arts, Station Road, Bordon, GU35 0LR",
+      "url": "https://www.phoenixarts.co.uk/",
+      "email": "info@phoenixarts.co.uk",
+      "phone": "01420 472664",
+      "facebook": "thephoenixbordon",
+      "instagram": "phoenixbordon",
+      "description": "Phoenix Arts are the stewards of all things arts in the Bordon and Whitehill area.\n\n\n\nAs a former Edwardian school, The Phoenix Theatre building boasts several large and well-lit former classrooms, which make ideal event spaces.\n\n\n\nThe Phoenix Theatre is a unique, cosy, and recently refurbished auditorium space that can seat up to 100 people.\n\n\n\nThis multipurpose theatre space is fully equipped to allow for all its needs, such as a dance studio, performance space, cinema and multi-sensory space. The theatre has seen and continues to see a variety of high-profile acts as well as unique performances from the best of the country’s theatre companies.",
+      "latlon": [
+        51.12209,
+        -0.86047
       ]
     },
     "the-assembly-rooms-alton": {
@@ -24418,6 +24623,24 @@
       "latlon": [
         52.95592,
         -1.14253
+      ]
+    },
+    "canal-house-nottingham": {
+      "id": "canal-house-nottingham",
+      "name": "Canal House, Nottingham",
+      "venue_type": "Pub / bar / café",
+      "city": "Nottingham",
+      "postcode": "NG1 7EH",
+      "full_address": "Canal House, 48-52 Canal Street, Nottingham, NG1 7EH",
+      "url": "https://www.castlerockbrewery.co.uk/pubs/canalhouse/",
+      "email": "canalhouse@castlerockbrewery.co.uk",
+      "phone": "0115 955 5060",
+      "facebook": "canalhousebar",
+      "instagram": "https://www.instagram.com/canalhousebar/?hl=en",
+      "description": "The Canalhouse is an iconic Nottingham pub, housed in a Grade II listed former canal museum. It's famous for having a canal that extends inside the building, complete with resident narrow boats and a foot bridge.",
+      "latlon": [
+        52.94819,
+        -1.14960
       ]
     },
     "rescue-rooms-nottingham": {
@@ -25350,6 +25573,33 @@
       "bio": "Writer, poet and TV and Film producer and founder of the Manchester Poetry Festival (now the Literature festival) and co-founder of the Nottingham Poetry Festival.\n\n\n\nHenry performs poetry at Literature Festivals around the UK.",
       "facebook": "henrynormal",
       "instagram": "henrynormalpoetry",
+      "poet": true
+    },
+    "harry-baker": {
+      "id": "harry-baker",
+      "name": "Harry Baker",
+      "url": "https://www.harrybaker.co/",
+      "bio": "World Poetry Slam Champion Harry Baker is a poet and a maths graduate. He writes about important stuff like hope, dinosaurs and German falafel-spoons. His work has been shared on TED.com and viewed by millions online but is even better in person.",
+      "facebook": "harrybakerpoetry",
+      "instagram": "harrybakerpoet",
+      "poet": true
+    },
+    "georgie-jones": {
+      "id": "georgie-jones",
+      "name": "Georgie Jones",
+      "url": "https://www.poetryjones.com/",
+      "bio": "Georgie Jones writes poems. It's her favourite thing to do.\n\n\n\nHer poetry career began in 2015 (though she didn't know it then), when she entered the Roundhouse Poetry Slam, somehow ended up in the final, and then simply refused to leave.",
+      "facebook": "https://www.facebook.com/profile.php?id=61588995737930",
+      "instagram": "georgie_jonez",
+      "poet": true
+    },
+    "hollie-mcnish": {
+      "id": "hollie-mcnish",
+      "name": "Hollie Mcnish",
+      "url": "https://www.holliepoetry.com/",
+      "bio": "Hollie McNish is a poet and author based between Scotland and England. She was the first poet to record at Abbey Road Studio.",
+      "facebook": "holliepoetry",
+      "instagram": "holliepoetry",
       "poet": true
     },
     "luke-wright": {
@@ -27014,7 +27264,8 @@
       "id": "zahra-afsah",
       "name": "Zahra Afsah",
       "bio": "Born and raised in Tehran, Zahra is a storyteller who crafts the ancient Persian stories she tells with precision and passion. A graceful storyteller, full of dignity, she is a bridge between two lands, two cultures and two languages.\n\n\n\nSteeped in story, her telling weaves the many strands of Persian storytelling culture together.",
-      "facebook": "zahra.afsah", "instagram": "khatoon_the_storyteller"
+      "facebook": "zahra.afsah",
+      "instagram": "khatoon_the_storyteller"
     },
     "anna-walker": {
       "id": "anna-walker",
