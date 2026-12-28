@@ -435,7 +435,7 @@ function resetPoolState() {
   PLANNER.pickPerf.clear(); PLANNER.pickTour.clear();
   PLANNER.extraVenues = new Map(); PLANNER.primary = null; PLANNER.pool = [];
   PLANNER.exp.focus = new Set(); PLANNER.exp.scope = "all"; PLANNER.exp.discover = false; PLANNER.exp.group = "all"; PLANNER.exp.setop = "any"; PLANNER.exp.hover = null;
-  ["poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs"].forEach((id) => { const c = document.getElementById(id); if (c) c.checked = false; });
+  ["poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs", "poolComedy"].forEach((id) => { const c = document.getElementById(id); if (c) c.checked = false; });
   ["poolPerfChips", "poolTourChips", "poolPerfResults", "poolTourResults"].forEach((id) => { const n = document.getElementById(id); if (n) n.replaceChildren(); });
   ["poolPerfFilter", "poolTourFilter"].forEach((id) => { const n = document.getElementById(id); if (n) n.value = ""; });
   const sim = document.getElementById("poolSimilar"); if (sim) { sim.hidden = true; sim.replaceChildren(); }
@@ -719,6 +719,15 @@ function buildPool() {
     clubs.forEach((rec, id) => {
       if (rows.has("c:" + id) || !isRealPlace({ venue_id: resolveClubVenueId(rec, null) })) return;
       rows.set("c:" + id, { key: "c:" + id, kind: "club", club: id, rec, vid: resolveClubVenueId(rec, null), count: 0, wd: new Array(7).fill(0), artists: new Set(), on: true });
+    });
+  }
+  // comedy tour venues are picked by their flag, so need no gig history
+  if (document.getElementById("poolComedy").checked) {
+    Object.entries(PLANNER.venues).forEach(([vid, v]) => {
+      if (!v.isComedyCircuit || !isRealPlace({ venue_id: vid })) return;
+      const key = "v:" + vid;
+      if (!rows.has(key)) rows.set(key, { key, kind: "venue", vid, count: 0, wd: new Array(7).fill(0), artists: new Set(), on: true });
+      rows.get(key).comedy = true;
     });
   }
   const prev = new Map((PLANNER.pool || []).map((r) => [r.key, r.on]));
@@ -1193,6 +1202,8 @@ function makePicker(prefix, items, picked, onChange, primary) {
 }
 
 function fillPoolSelectors() {
+  document.getElementById("poolComedyCount").textContent =
+    `(${Object.values(PLANNER.venues).filter((v) => v.isComedyCircuit).length} flagged)`;
   const ed = PLANNER.eventsData;
   PLANNER.pickPerf = new Set();
   PLANNER.pickTour = new Set();
@@ -1211,7 +1222,7 @@ function fillPoolSelectors() {
       .sort((a, b) => a.label.localeCompare(b.label)),
     PLANNER.pickTour, refreshPool);
   document.getElementById("poolPreview").addEventListener("click", () => refreshPool(true));
-  ["poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs"].forEach((id) =>
+  ["poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs", "poolComedy"].forEach((id) =>
     document.getElementById(id).addEventListener("change", () => refreshPool()));
   initMustPicker();
 }
@@ -1607,14 +1618,16 @@ function onBuild() {
         })));
       let nodes = pool
         .filter((r) => r.kind === "venue")
-        .filter((r) => !weekdayOnly || r.wd[d.getDay()] > 0)
+        // no history means no usual weekday (comedy venues), and a club night there already covers it
+        .filter((r) => !(r.comedy && !r.count && clubNodes.some((c) => c.venue_id === r.vid)))
+        .filter((r) => !weekdayOnly || (r.comedy && !r.count) || r.wd[d.getDay()] > 0)
         .map((r) => {
           const v = PLANNER.venues[r.vid];
           const clash = clashes.get(r.vid);
           return {
             id: `pool:${r.vid}:${k}`, kind: "venue", name: v.name, date: d, time: "", venue_id: r.vid,
             link: v.url || "", clubId: null,
-            note: `${v.venue_type && !/unknown/i.test(v.venue_type) ? v.venue_type + " · " : ""}${WD[d.getDay()]}×${r.wd[d.getDay()]} of ${r.count}${clash ? " · ⚠ also on: " + clash : ""}`,
+            note: `${v.venue_type && !/unknown/i.test(v.venue_type) ? v.venue_type + " · " : ""}${r.comedy && !r.count ? "comedy circuit" : `${WD[d.getDay()]}×${r.wd[d.getDay()]} of ${r.count}`}${clash ? " · ⚠ also on: " + clash : ""}`,
           };
         })
         .concat(clubNodes)
@@ -2672,7 +2685,7 @@ const PLAN_VERSION = 1;
 const PLAN_VALUES = ["periodStart", "periodEnd", "gigsWanted", "daysBefore", "daysAfter", "areaRadius", "maxFirst", "maxLast",
   "maxHome", "minHop", "minScope", "maxHop", "minSpread"];
 const PLAN_CHECKS = ["catClub", "catStoryEvent", "catMusic", "catPoetry", "catFolk", "catSession", "poolWeekday", "poolDistinct",
-  "poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs"];
+  "poolAll_storyteller", "poolAll_musician", "poolAll_poet", "poolAllClubs", "poolComedy"];
 const placeOut = (p) => (p && Number.isFinite(p.lat) && Number.isFinite(p.lon) ? { lat: p.lat, lon: p.lon, label: String(p.label || "") } : null);
 const placeIn = (p) => (p && Number.isFinite(Number(p.lat)) && Number.isFinite(Number(p.lon)) ? { lat: Number(p.lat), lon: Number(p.lon), label: String(p.label || "") } : null);
 

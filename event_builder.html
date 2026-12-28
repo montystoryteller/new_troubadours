@@ -981,6 +981,11 @@
             </div>
 
             <div class="field-row">
+                <label>Comedy circuit</label>
+                <label><input type="checkbox" id="venue-comedy-circuit"> Comedy tour venue (isComedyCircuit)</label>
+            </div>
+
+            <div class="field-row">
                 <label>Full address</label>
                 <div>
                     <input type="text" id="venue-full-address">
@@ -5672,6 +5677,7 @@
             document.getElementById("venue-type").value =
                 Array.isArray(record.venue_type) ? record.venue_type.join(", ") : (record.venue_type || "");
             document.getElementById("venue-type-hint").textContent = "";
+            document.getElementById("venue-comedy-circuit").checked = !!record.isComedyCircuit;
             document.getElementById("venue-city").value = record.city || "";
             document.getElementById("venue-postcode").value = record.postcode || "";
             document.getElementById("venue-full-address").value = record.full_address || "";
@@ -5744,6 +5750,7 @@
                 const venueTypes = venueType.split(",").map(t => t.trim()).filter(Boolean);
                 record.venue_type = venueTypes.length > 1 ? venueTypes : venueTypes[0];
             }
+            if (document.getElementById("venue-comedy-circuit").checked) record.isComedyCircuit = true;
             if (city) record.city = city;
             if (postcode) record.postcode = postcode;
             if (fullAddress) record.full_address = fullAddress;
@@ -5781,6 +5788,7 @@
                 .forEach(id => document.getElementById(id).value = "");
             document.getElementById("venue-name-status").innerHTML = "";
             document.getElementById("venue-type-hint").textContent = "";
+            document.getElementById("venue-comedy-circuit").checked = false;
             venueTypeAutoValue = "";
             initVenueMatcher();
         }

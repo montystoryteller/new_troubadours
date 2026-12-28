@@ -154,6 +154,7 @@ function renderAllVenues() {
   // that actually appears selected, i.e. no restriction.
   const activeVenueTypes = new Set(presentTypes);
   let mapBounds = null; // null = no bounds filter (map closed / never panned)
+  let comedyOnly = false; // restrict to venues flagged isComedyCircuit
   // Performance-type filter: which of story/music/poetry are
   // selected, and whether a venue must match ANY (union) or ALL
   // (intersection) of them. All three selected + union == no
@@ -186,6 +187,7 @@ function renderAllVenues() {
   }
 
   function isVisible(entry) {
+    if (comedyOnly && !entry.v.isComedyCircuit) return false;
     if (!venueTypeMatches(entry)) return false;
     if (!performanceTypeVisible(entry)) return false;
     if (activeCity && entry.v.city !== activeCity) return false;
@@ -202,6 +204,7 @@ function renderAllVenues() {
   // only the toggle-style filters (venue type / performance type /
   // city) show or hide markers directly.
   function markerVisible(entry) {
+    if (comedyOnly && !entry.v.isComedyCircuit) return false;
     if (!venueTypeMatches(entry)) return false;
     if (!performanceTypeVisible(entry)) return false;
     if (activeCity !== null && entry.v.city !== activeCity) return false;
@@ -371,6 +374,29 @@ function renderAllVenues() {
     });
 
     controls.appendChild(typeBtnsWrap);
+  }
+
+  // ── Comedy circuit toggle. Separate from the performance-type filter,
+  // which is derived from listed events: this is a flag on the venue.
+  {
+    const wrap = document.createElement("div");
+    wrap.className = "dir-filter-btns";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "dir-filter-btn";
+    const n = venueIndex.filter((e) => e.v.isComedyCircuit).length;
+    btn.textContent = `Comedy tour venues only (${n})`;
+    btn.setAttribute("aria-pressed", "false");
+    btn.addEventListener("click", () => {
+      comedyOnly = !comedyOnly;
+      btn.classList.toggle("active-teal", comedyOnly);
+      btn.setAttribute("aria-pressed", String(comedyOnly));
+      renderList();
+      syncMarkerVisibility();
+      fitMapToVisibleVenues();
+    });
+    wrap.appendChild(btn);
+    controls.appendChild(wrap);
   }
 
   // ── Performance-type filter — story/music/poetry, with a
@@ -590,7 +616,7 @@ function renderAllVenues() {
         activePTypes.size !== PTYPE_DEFS.length || ptypeMode !== "union";
       const venueTypeFilterActive =
         activeVenueTypes.size !== presentTypes.length;
-      if (venueTypeFilterActive || activeCity !== null || ptypeFilterActive) {
+      if (venueTypeFilterActive || activeCity !== null || ptypeFilterActive || comedyOnly) {
         venueIndex.forEach((entry) => {
           const marker = markerByVid[entry.vid];
           if (!marker) return;
@@ -714,6 +740,13 @@ function renderAllVenues() {
         pill.textContent = def.label;
         row.appendChild(pill);
       });
+
+      if (v.isComedyCircuit) {
+        const comedyBadge = document.createElement("span");
+        comedyBadge.className = "venue-type-badge";
+        comedyBadge.textContent = "Comedy circuit";
+        row.appendChild(comedyBadge);
+      }
 
       if (!hasCoords) {
         const noLatlonBadge = document.createElement("span");

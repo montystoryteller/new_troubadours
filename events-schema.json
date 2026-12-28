@@ -274,6 +274,10 @@
       "description": "A venue record, keyed by a slug id (e.g. \"wardrobe-theatre-bristol\") in the top-level `venues` object.",
       "type": "object",
       "properties": {
+        "isComedyCircuit": {
+          "type": "boolean",
+          "description": "The venue takes comedy tours. Used by the venue directory filter and the tour planner's venue pool."
+        },
         "id": {
           "type": "string",
           "description": "Same as the object's own key; kept inline for convenience."
