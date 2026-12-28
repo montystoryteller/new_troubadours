@@ -16907,6 +16907,24 @@
         1.28924
       ]
     },
+    "puppet-theatre-norwich": {
+      "id": "puppet-theatre-norwich",
+      "name": "Puppet Theatre, Norwich",
+      "venue_type": "Theatre",
+      "city": "Norwich",
+      "postcode": "NR3 1TN",
+      "full_address": "Norwich Puppet Theatre, St James, Whitefriars, Norwich, NR3 1TN",
+      "url": "https://puppettheatre.co.uk/",
+      "email": "info@puppettheatre.co.uk",
+      "phone": "01603 629921",
+      "facebook": "NorwichPuppetTheatre",
+      "instagram": "norwichpuppettheatre",
+      "description": "Hire a unique and versatile venue. Norwich Puppet Theatre has a church exterior, period features and fully equipped working theatre stage. Our team of staff and volunteers are on hand to make the setting just right, whatever your event might be.\n\n\n\nMain Auditorium — The main theatre is an end-on space, with raked seating for up to 140 audience members (150 when we add an extra front row).\n\n\n\nOctagon Studio — The Octagon can accommodate up to 50 audience members for a performance. This space is perfect for hosting meetings, rehearsals, workshops and other functions.",
+      "latlon": [
+        52.63596,
+        1.30035
+      ]
+    },
     "rectory-cottages-bletchley": {
       "id": "rectory-cottages-bletchley",
       "name": "Rectory Cottages",
@@ -17527,6 +17545,24 @@
       "latlon": [
         52.53756,
         -2.80965
+      ]
+    },
+    "fairfield-social-club-manchester": {
+      "id": "fairfield-social-club-manchester",
+      "name": "Fairfield Social Club, Manchester",
+      "venue_type": "Social club",
+      "city": "Manchester",
+      "postcode": "M4 4JT",
+      "full_address": "Fairfield Social Club, 6, Irk Street, Manchester, M4 4JT",
+      "url": "https://fscmcr.co.uk/",
+      "email": "info@fscmcr.co.uk",
+      "phone": "0161 302 3084",
+      "facebook": "FSCMCR",
+      "instagram": "fairfieldsocialclubmcr",
+      "description": "FSC is your new favourite grass-roots, dog friendly, social bar - the perfect place to relax and recharge in Manchester City Centre.",
+      "latlon": [
+        53.48978,
+        -2.2349
       ]
     },
     "lock-91-bar-manchester": {
@@ -18272,6 +18308,22 @@
       "latlon": [
         53.81991,
         -0.62017
+      ]
+    },
+    "city-screen-basement-york": {
+      "id": "city-screen-basement-york",
+      "name": "City Screen Basement, York",
+      "venue_type": "Other / unknown",
+      "city": "York",
+      "postcode": "YO1 9QL",
+      "full_address": "City Screen Picturehouse York, 13–17 Coney Street, York, YO1 9QL",
+      "url": "https://content.picturehouses.com/food-and-drink/city-screen-picturehouse",
+      "facebook": "picturehouses",
+      "instagram": "picturehouses",
+      "description": "The Basement\nThe Basement, 100 capacity events space situated below City Screen York Picturehouse.\n\n\n\nLicensed venue for live music, comedy, spoken word and theatre.",
+      "latlon": [
+        53.9591,
+        -1.08427
       ]
     },
     "grand-opera-house-york": {
@@ -21305,6 +21357,25 @@
         -2.96885
       ]
     },
+"unity-theatre-liverpool": {
+  "id": "unity-theatre-liverpool",
+  "name": "Unity Theatre, Liverpool",
+  "venue_type": "Theatre",
+  "city": "Liverpool",
+  "postcode": "L1 9BG",
+  "full_address": "Unity Theatre, 1 Hope Place, Liverpool, L1 9BG",
+  "url": "https://www.unitytheatreliverpool.co.uk/",
+  "email": "info@unitytheatre.co.uk",
+  "phone": "0151 709 4988",
+  "contact_form": "https://www.unitytheatreliverpool.co.uk/contact/",
+  "facebook": "unitytheatre",
+  "instagram": "https://www.instagram.com/unity_theatre/?hl=en",
+  "description": "Unique and affordable spaces in the heart of Liverpool’s Georgian quarter. Our venue is located right in the middle of a striking Georgian terrace, just off Liverpool’s bustling Hope Street. We are 10 minutes’ walk from Lime Street and Central train stations and on the city’s major bus routes.\n\n\n\nOriginally built as a synagogue in the 1850s, Unity now houses two state of the art performance spaces and a light-filled bar area whilst maintaining some of its original architectural flourishes. We are a popular host of celebrations, talks and screenings as well as meetings and conferences.\n\n\n\nUnity One | Capacity – 140 Seated\n(expandable to 172 at an extra cost) Our main performance space on the ground floor is a large traditional black box studio with access to two dressing rooms. It has full sound and lighting facilities as well as a projector and screen. Its intimate dimensions make it perfect for conferences, talks, film screenings and performances.\n\n\n\nUnity Two | Capacity – 88 seated\n(100 Standing)\n\n\n\nWith retractable seating, our most versatile space regularly hosts rehearsals, workshops, photoshoots and away days. With full sound and lighting facilities, our technical team can transform the space into whatever you need it to be.\n\n\n\nHire of this space includes a standard lighting rig, microphone and pa, as well as an in-house technician and core front of house team for public events. Bespoke technical support is available on request (additional costs apply). Unfortunately we’re unable to offer Box Office and promotional services as part of our private hire offer.",
+  "latlon": [
+    53.401,
+    -2.97197
+  ]
+},
     "tung-auditorium": {
       "id": "tung-auditorium-liverpool",
       "name": "Tung Auditorium, Liverpool",
