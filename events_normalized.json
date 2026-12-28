@@ -8204,7 +8204,7 @@
       "time": "1.30-3pm",
       "facebook": "https://www.facebook.com/groups/1432324863552369",
       "club": "chestertriplespiral",
-      "venue_id": "storyhouse-hunter"
+      "venue_id": "storyhouse-chester"
     },
     {
       "name": "Grampian Association of Storytellers - GAS",
@@ -16757,8 +16757,9 @@
         -4.63357
       ]
     },
-    "storyhouse-hunter": {
-      "id": "storyhouse-hunter",
+    "storyhouse-chester": {
+      "previous_id": "storyhouse-hunter",
+      "id": "storyhouse-chester",
       "name": "Storyhouse, Chester",
       "city": "Chester",
       "postcode": "CH1 2AR",
