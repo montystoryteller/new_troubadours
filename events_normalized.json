@@ -2925,6 +2925,87 @@
     }
   },
   "tours": {
+    "graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills": {
+      "tour_name": "Tales of the Faeries: Lust, Loss and Hollow Hills",
+      "tour_dates": [
+        {
+          "date": "28/04/2027",
+          "venue_id": "fairfield-social-club-manchester",
+          "time": "7 PM - 11 PM",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007916468208",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270428-fairfield-social-club-manchester"
+        },
+        {
+          "date": "29/04/2027",
+          "venue_id": "puppet-theatre-norwich",
+          "time": "7 PM - 11 PM",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "eries-lust-loss-and-hollow-hills-tickets-2007454989914",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270429-puppet-theatre-norwich"
+        },
+        {
+          "date": "05/05/2027",
+          "venue_id": "city-screen-basement-york",
+          "time": "7 PM - 11 PM",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007916933600",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270505-city-screen-basement-york"
+        },
+        {
+          "date": "06/05/2027",
+          "venue_id": "steamworks-sheffield",
+          "time": "7-11pm",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007916557475?aff=erelpanelorg",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270506-steamworks-sheffield"
+        },
+        {
+          "date": "19/05/2027",
+          "venue_id": "unity-theatre-liverpool",
+          "time": "7-11pm",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007920094053",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270519-unity-theatre-liverpool"
+        },
+        {
+          "date": "20/05/2027",
+          "venue_id": "the-old-cold-store-nottingham",
+          "time": "7-11pm",
+          "price": "£12.50 (+ £1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007727418756?aff=erelpanelorg",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270520-the-old-cold-store-nottingham"
+        },
+        {
+          "date": "09/06//2027",
+          "venue_id": "the-brunswick-hove",
+          "time": "7-11pm",
+          "price": "£12.50 (+£1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007538775519",
+          "isSpecial": true
+        },
+        {
+          "date": "16/06/2027",
+          "venue_id": "the-cluny-newcastle",
+          "time": "7-11pm",
+          "price": "£12.50 (+£1.75)",
+          "ticket_url": "https://www.eventbrite.co.uk/e/tales-of-the-faeries-lust-loss-and-hollow-hills-tickets-2007533631132",
+          "isSpecial": true,
+          "eventId": "T-graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills-20270616-the-cluny-newcastle"
+        }
+      ],
+      "name": "Tales of the Faeries: Lust, Loss and Hollow Hills",
+      "performer_id": "graeme-cooke",
+      "tour_description": "Storytelling for adults: An evening of tales of the 'Good' Folk. All the usual faerie favourites - sex, violence, and fiddle music.\n\n\n\nTales of the Faeries: Lust, Loss and Hollow Hills — Storytelling for adults.\n\n\n\nJoin storyteller Graeme Cooke (Tales of Britain and Ireland podcast) for an evening of tales of the 'Good' Folk, with music from Alice Nicholls.\n\n\n\nExpect all your usual faerie favourites - sex, violence, fiddle music, obligatory liminality, child abduction and very thorough housework. With nary a gossamer wing in sight. Iron will be provided but you'll have to turn your own clothes inside out.\n\n\n\nTales drawn from British and Irish Folklore and Myth, all told with humour, wandering asides and above all else a great love for the stories.",
+      "touring_event_flyer": "tour_tales_britain_ireland_spring_2027.webp",
+      "isSpecial": true
+    },
     "nasty-fishmonger-nasty-fishmonger-vs-mexican-dave-mask-off-the-luchatour": {
       "tour_name": "Nasty Fishmonger vs. Mexican Dave — Mask Off: The Luchatour",
       "isMusic": true,
@@ -26994,9 +27075,13 @@
       "url": "https://sheenablackhall.blogspot.com/",
       "bio": "Sheena Blackhall is a writer, illustrator, traditional ballad singer and storyteller in North East Scotland."
     },
+    "tales-of-britain-and-ireland": {
+      "canonical": "graeme-cooke",
+      "same_as": "graeme-cooke"
+    },
     "graeme-cooke": {
       "id": "graeme-cooke",
-      "name": "Graeme Cooke",
+      "name": "Graeme Cooke / Tales of Britain & Ireland",
       "url": "https://talesofbritainandireland.com/",
       "bio": "Graeme Cooke is a storyteller from Sheffield and tells folktales from across Britain and Ireland, in no particular order.\n\n\n\nHe presents Tales of Britain and Ireland podcast and is now taking these tales live.\n\n\n\nTales told with humour, wandering asides and above all else a great love for the stories, and while children might enjoy some of them they are very much for adults.",
       "facebook": "TalesofBritainandIreland",
