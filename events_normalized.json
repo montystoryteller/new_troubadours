@@ -2925,6 +2925,175 @@
     }
   },
   "tours": {
+    "luke-wright-luke-wright-yes": {
+      "tour_name": "Luke Wright — Yes",
+      "tour_dates": [
+        {
+          "date": "28/01/2027",
+          "venue_id": "komedia-brighton",
+          "ticket_url": "https://komediabrighton.ticketsolve.com/ticketbooth/shows/873667415/events/128664577",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270128-komedia-brighton"
+        },
+        {
+          "date": "29/01/2027",
+          "venue_id": "pound-arts-corsham",
+          "time": "7.30pm",
+          "price": "£16.00",
+          "ticket_url": "https://poundarts.org.uk/whats-on/luke-wright-yes",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270129-pound-arts-corsham"
+        },
+        {
+          "date": [
+            "02/02/2027",
+            "03/02/2027",
+            "04/02/2027"
+          ],
+          "venue_id": "wardrobe-theatre-bristol",
+          "time": "7.30pm",
+          "price": "£15 (+ £1)",
+          "ticket_url": "https://thewardrobetheatre.com/shows/luke-wright-yes/",
+          "isSpecial": true
+        },
+        {
+          "date": "10/02/2027",
+          "venue_id": "theatre-royal-bury-st-edmunds",
+          "time": "7:30 pm",
+          "price": "£12.00 - £28.00",
+          "ticket_url": "https://theatreroyal.org/events/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270210-theatre-royal-bury-st-edmunds"
+        },
+        {
+          "date": "11/02/2027",
+          "venue_id": "phoenix-arts-bordon",
+          "time": "Doors 7pm, start 7.30pm",
+          "price": "£15.00 (+ £2.00)",
+          "ticket_url": "https://www.phoenixarts.co.uk/whats-on/events/luke-wright-yes-2027-02-11",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270211-phoenix-arts-bordon"
+        },
+        {
+          "date": "12/02/2027",
+          "venue_id": "plough-arts-centre-torrington",
+          "time": "8pm",
+          "price": "£20.00",
+          "ticket_url": "https://www.theploughartscentre.org.uk/event/luke-wright-yes",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270212-plough-arts-centre-torrington"
+        },
+        {
+          "date": "18/02/2027",
+          "venue_id": "lighthouse-poole",
+          "time": "8pm",
+          "price": "£19",
+          "ticket_url": "https://www.lighthousepoole.co.uk/event/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270218-lighthouse-poole"
+        },
+        {
+          "date": "19/02/2027",
+          "venue_id": "salisbury-arts-centre",
+          "time": "7.30pm",
+          "price": "£18.50",
+          "ticket_url": "https://www.wiltshirecreative.co.uk/book/instance/641601",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270219-salisbury-arts-centre"
+        },
+        {
+          "date": "24/02/2027",
+          "venue_id": "wedgewood-rooms-portsmouth",
+          "time": "7pm",
+          "price": "£15.00 (+ £1.50)",
+          "ticket_url": "https://www.wedgewood-rooms.co.uk/events/2027-02-24-luke-wright-yes-dot-the-wedgewood-rooms",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270224-wedgewood-rooms-portsmouth"
+        },
+        {
+          "date": "25/02/2027",
+          "venue_id": "old-brewery-store-faversham",
+          "time": "7-8pm",
+          "price": "£16.00",
+          "ticket_url": "https://www.favershamliteraryfestival.org/2027/r2-all/2027/flf27-luke-wright",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270225-old-brewery-store-faversham"
+        },
+        {
+          "date": "26/02/2027",
+          "venue_id": "corn-hall-diss",
+          "time": "7.30pm",
+          "price": "£20",
+          "ticket_url": "https://www.thecornhall.co.uk/shows/hollie-mcnish-and-luke-wright-3/",
+          "description": "Hollie McNish and Luke Wright return to The Corn Hall Diss after last year’s sell out show.\n\n\n\nWhether you think you like poetry or not, come join two of Britain’s most entertaining poets for a night of chat, poems and stories.\n\n\n\nAfter a run of sell out shows up and down the UK, The Sunday Times bestselling author, Hollie McNish, will be read from her newest collection, Virgin, as well as a selection of firm favourites, and new work. Luke Wright will present his new show – Yes. Part poetry, part stand-up Yes. is about changing your mind without losing your convictions – and staying open in an increasingly entrenched world.",
+          "other_performer_ids": [
+            "hollie-mcnish"
+          ],
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270226-corn-hall-diss"
+        },
+        {
+          "date": "27/02/2027",
+          "venue_id": "new-wolsey-theatre",
+          "time": "7.30pm",
+          "price": "£15 - £22",
+          "ticket_url": "https://www.wolseytheatre.co.uk/events/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270227-new-wolsey-theatre"
+        },
+        {
+          "date": "05/03/2027",
+          "venue_id": "theatre-by-the-lake-keswick",
+          "time": "7:30pm",
+          "price": "£16; £12 U26s",
+          "ticket_url": "https://www.theatrebythelake.com/event/yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270305-theatre-by-the-lake-keswick"
+        },
+        {
+          "date": "06/03/2027",
+          "venue_id": "northern-stage-newcastle",
+          "time": "8pm",
+          "price": "£18.00 (+ £2.50)",
+          "ticket_url": "https://northernstage.co.uk/whats-on/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270306-northern-stage-newcastle"
+        },
+        {
+          "date": "10/03/2027",
+          "venue_id": "the-pleasance-london",
+          "time": "7pm",
+          "price": "£20.00 (+ £1.50)",
+          "ticket_url": "https://www.pleasance.co.uk/event/yes",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270310-the-pleasance-london"
+        },
+        {
+          "date": "11/03/2027",
+          "venue_id": "old-fire-station",
+          "time": "8pm",
+          "price": "Standard £16 | Pay more £22 | Pay less £11",
+          "ticket_url": "https://oldfirestation.org.uk/whats-on/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270311-old-fire-station"
+        },
+        {
+          "date": "12/02/2027",
+          "venue_id": "theatre-shop-clevedon",
+          "time": "7:30PM",
+          "price": "£15",
+          "ticket_url": "https://www.ticketsource.com/theatreshop/luke-wright-yes/2027-03-12/19:30/t-oezqjve",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-luke-wright-yes-20270212-theatre-shop-clevedon"
+        }
+      ],
+      "name": "Luke Wright — Yes",
+      "performer_id": "luke-wright",
+      "tour_description": "Luke Wright used to think he had the answers. Now he's not so sure.\n\n\n\nFor twenty-five years, Fringe First winner Luke Wright has been writing poems that wrestle with the world around him. In this new show, he discovers that certainty is rarely as useful as he once thought.\n\n\n\nAs children grow up, heroes become more complicated and old certainties begin to wobble, Wright finds himself looking again: at the country he lives in, the people he loves, and even those he thought he'd already made his mind up about.\n\n\n\nPart poetry, part stand-up Yes. is about changing your mind without losing your convictions – and staying open in an increasingly entrenched world.",
+      "touring_event_flyer": "tour_lukewrightspring_2027.jpg",
+      "isPoetry": true
+    },
     "graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills": {
       "tour_name": "Tales of the Faeries: Lust, Loss and Hollow Hills",
       "tour_dates": [
@@ -18857,7 +19026,7 @@
     },
     "new-wolsey-theatre": {
       "id": "new-wolsey-theatre",
-      "name": "New Wolsey Theatre,",
+      "name": "New Wolsey Theatre, Ipswich",
       "venue_type": "Theatre",
       "city": "Ipswich",
       "postcode": "IP1 2AS",
@@ -18921,7 +19090,7 @@
     },
     "old-fire-station": {
       "id": "old-fire-station",
-      "name": "Old Fire Station,",
+      "name": "Old Fire Station, Oxford",
       "venue_type": "Other / unknown",
       "city": "Oxford",
       "postcode": "OX1 2AQ",
@@ -21828,6 +21997,21 @@
         -0.97288
       ]
     },
+    "old-brewery-store-faversham": {
+      "id": "old-brewery-store-faversham",
+      "name": "Old Brewery Store, Faversham",
+      "venue_type": "Pub / bar / café",
+      "city": "Faversham",
+      "postcode": "ME13 7DY",
+      "full_address": "Old Brewer Store, Mill Place, Faversham, ME13 7DY",
+      "url": "https://www.shepherdneame.co.uk/brewery/virtual-tour/old-brewery-store",
+      "facebook": "oldbrewerystore",
+      "description": "Fabulous venue set in Britain's oldest brewery, in the heart of Kent. perfect for parties, weddings, dinners and all things worth celebrating!",
+      "latlon": [
+        51.31724,
+        0.88744
+      ]
+    },
     "the-alexander-centre-faversham": {
       "id": "the-alexander-centre-faversham",
       "name": "The Alexander Centre",
@@ -22720,6 +22904,24 @@
       "latlon": [
         50.85739,
         0.5914
+      ]
+    },
+    "the-pleasance-london": {
+      "id": "the-pleasance-london",
+      "name": "The Pleasance, London",
+      "venue_type": "Other / unknown",
+      "city": "London",
+      "postcode": "N7 9EF",
+      "full_address": "The Pleasance, 5 Carpenters Mews, North Road, London, N7 9EF",
+      "url": "https://www.pleasance.co.uk/",
+      "email": "info@pleasance.co.uk",
+      "phone": "020 7619 6868",
+      "facebook": "ThePleasance",
+      "instagram": "ThePleasance",
+      "description": "A unique event space in the heart of North London\nLocated near King's Cross, our iconic London venue is available for personal and commercial hire. Situated around the corner from Caledonian Road tube station, we offer a unique events space, around our theatre and comedy programme.\n\n\n\nWe have three spaces available to hire, along with a fully licensed bar and foyer area.\n\n\n\nMain housee 217 cap. Studio 4 cap.",
+      "latlon": [
+        51.54877,
+        -0.12152
       ]
     },
     "union-chapel-london": {
