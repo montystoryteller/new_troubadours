@@ -3380,19 +3380,64 @@
           "eventId": "T-luke-wright-yes-20270311-old-fire-station"
         },
         {
-          "date": "12/02/2027",
+          "date": "12/03/2027",
           "venue_id": "theatre-shop-clevedon",
           "time": "7:30PM",
           "price": "£15",
           "ticket_url": "https://www.ticketsource.com/theatreshop/luke-wright-yes/2027-03-12/19:30/t-oezqjve",
           "isSpecial": true,
-          "eventId": "T-luke-wright-yes-20270212-theatre-shop-clevedon"
+          "eventId": "T-luke-wright-yes-20270312-theatre-shop-clevedon"
+        },
+        {
+          "date": "13/03/2027",
+          "venue_id": "kino-teatr",
+          "time": "7:30PM",
+          "price": "£15.29 - £17.41",
+          "ticket_url": "https://www.ticketsource.com/kinoteatr/yes-luke-wright/e-zxygdez",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-yes-20270313-kino-teatr"
+        },
+        {
+          "date": "14/04/2027",
+          "venue_id": "the-forum-tunbridge-wells",
+          "time": "6:30 PM - 9:30 PM",
+          "price": "£16.50 (+ £2.00)",
+          "ticket_url": "https://www.tickettailor.com/events/quietvictories/2463048",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-yes-20270414-the-forum-tunbridge-wells"
+        },
+        {
+          "date": "18/03/2027",
+          "venue_id": "pontardawe-arts-centre",
+          "time": "7.30pm",
+          "price": "£12.50 / £14.50 / £16.50",
+          "ticket_url": "https://pontardaweartscentre.com/shows/luke-wright-yes/",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-yes-20270318-pontardawe-arts-centre"
+        },
+        {
+          "date": "23/03/2027",
+          "venue_id": "trades-club-hebden-bridge",
+          "time": "7.30pm",
+          "price": "£15.00 (+ £1.50) / £13.00 (+ £1.31)",
+          "ticket_url": "https://www.tickettailor.com/events/thetradesclub/2521560",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-yes-20270323-trades-club-hebden-bridge"
+        },
+        {
+          "date": "24/03/2027",
+          "venue_id": "old-woollen-leeds",
+          "time": "Doors Open: 19:00 Starts: 20:00",
+          "price": "£15 (+ £2.35)",
+          "ticket_url": "https://www.seetickets.com/event/luke-wright-yes-/the-old-woollen/3712216",
+          "isSpecial": true,
+          "eventId": "T-luke-wright-yes-20270324-old-woollen-leeds"
         }
       ],
       "name": "Luke Wright — Yes",
       "performer_id": "luke-wright",
       "tour_description": "Luke Wright used to think he had the answers. Now he's not so sure.\n\n\n\nFor twenty-five years, Fringe First winner Luke Wright has been writing poems that wrestle with the world around him. In this new show, he discovers that certainty is rarely as useful as he once thought.\n\n\n\nAs children grow up, heroes become more complicated and old certainties begin to wobble, Wright finds himself looking again: at the country he lives in, the people he loves, and even those he thought he'd already made his mind up about.\n\n\n\nPart poetry, part stand-up Yes. is about changing your mind without losing your convictions – and staying open in an increasingly entrenched world.",
-      "touring_event_flyer": "tour_lukewrightspring_2027.jpg",
+      "touring_event_flyer": "tour_lukewright_2027.jpg",
       "isPoetry": true
     },
     "graeme-cooke-tales-of-britain-ireland-tales-of-the-faeries-lust-loss-and-hollow-hills": {
@@ -25027,6 +25072,22 @@
       "latlon": [
         50.69774,
         -1.29475
+      ]
+    },
+    "the-forum-tunbridge-wells": {
+      "id": "the-forum-tunbridge-wells",
+      "name": "The Forum, Tunbridge Wells",
+      "venue_type": "Other / unknown",
+      "city": "Tunbridge Wells",
+      "postcode": "TN4 8YU",
+      "full_address": "The Forum, Fonthill, The Common, Tunbridge Wells, TN4 8YU",
+      "url": "https://www.twforum.co.uk/",
+      "facebook": "twforum",
+      "instagram": "twforum",
+      "description": "CAPACITY\n• Standing: 250 people\n\n\n\n• Seated: 90 people",
+      "latlon": [
+        51.12712,
+        0.25845
       ]
     },
     "ridgmount-pavilion-tunbridge-wells": {
