@@ -2934,7 +2934,172 @@
     }
   },
   "tours": {
-    "luke-wright-luke-wright-yes": {
+    "georgie-jones-more-ups-than-downs": {
+      "tour_name": "More Ups Than Downs",
+      "tour_dates": [
+        {
+          "date": "25/03/2027",
+          "venue_id": "norwich-theatre-playhouse",
+          "time": "7:30 PM  9:30 PM",
+          "price": "From: £17.88",
+          "ticket_url": "https://norwichtheatre.org/whats-on/georgie-jones-more-ups-than-downs/",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-georgie-jones-more-ups-than-downs-20270325-norwich-theatre-playhouse"
+        },
+        {
+          "date": "01/04/2027",
+          "venue_id": "band-on-the-wall-manchester",
+          "time": "8:00 PM  10:00 PM",
+          "ticket_url": "https://bandonthewall.org/events/georgie-jones-more-ups-than-downs/",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-georgie-jones-more-ups-than-downs-20270401-band-on-the-wall-manchester"
+        },
+        {
+          "date": "22/04/2027",
+          "venue_id": "the-hub-lichfield",
+          "time": "8pm",
+          "price": "£16",
+          "ticket_url": "https://thehubstmarys.co.uk/events/georgie-jones/",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-georgie-jones-more-ups-than-downs-20270422-the-hub-lichfield"
+        },
+        {
+          "date": "30/04/2027",
+          "venue_id": "assembly-roxy-edinburgh",
+          "time": "19:30-21:30",
+          "price": "£16.25",
+          "ticket_url": "https://assemblyroxy.com/whats-on/more-ups-than-downs",
+          "isSpecial": true,
+          "eventId": "T-georgie-jones-more-ups-than-downs-20270430-assembly-roxy-edinburgh"
+        }
+      ],
+      "name": "More Ups Than Downs",
+      "performer_id": "georgie-jones",
+      "tour_description": "Georgie Jones has (very scientifically) sorted her entire existence into two categories; Ups and Downs.\n- A cinematic kiss after a perfect date? Up\n- Contracting cystitis on day two of a five day camping trip? Down. Spectacular down.\n\n\n\nIn her latest hour, Georgie explores the ups, the downs, the ups that become downs, the downs that reveal themselves to be ups, the ups that are both downs and ups at the same time, the ups that are unequivocally ups, the downs that are undoubtedly downs and the ups that are only halfway up, so are neither up nor down (Grand Old Duke of York, is that you?).",
+      "isPoetry": true
+    },
+    "brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027": {
+      "tour_name": "How to Lay an Egg with a Horse Inside [2027]",
+      "tour_dates": [
+        {
+          "date": "14/04/2027",
+          "venue_id": "chipping-norton-theatre",
+          "time": "7.30pm",
+          "price": "£23.50",
+          "ticket_url": "https://www.chippingnortontheatre.com/events/brian-bilston-how-to-lay-an-egg-with-a-horse-inside",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270414-chipping-norton-theatre"
+        },
+        {
+          "date": "22/04/2027",
+          "venue_id": "the-stables-wavendon",
+          "time": "8:00pm",
+          "price": "£27.00 (inc. £2.50 fee)",
+          "ticket_url": "https://stables.org/events/brian-bilston-how-to-lay-an-egg-with-a-horse-inside/",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270422-the-stables-wavendon"
+        },
+        {
+          "date": "23/04/2027",
+          "venue_id": "theatre-severn-shrewsbury",
+          "time": "7.30pm",
+          "price": "£33 to £27.50",
+          "ticket_url": "https://www.theatresevern.co.uk/whats-on/brian-bilston/",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270423-theatre-severn-shrewsbury"
+        },
+        {
+          "date": "24/04/2027",
+          "venue_id": "parabola-arts-centre",
+          "time": "19.00-21.00",
+          "price": "£ 25.60",
+          "ticket_url": "https://boxoffice.cheltladiescollege.org/events/183431",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270424-parabola-arts-centre"
+        },
+        {
+          "date": "02/05/2027",
+          "venue_id": "curzon-clevedon",
+          "time": "19.00",
+          "price": "£24 (+ £1)",
+          "ticket_url": "https://www.curzon.org.uk/film/brian-bilston-how-to-lay-an-egg-with-a-horse-inside/",
+          "promoter_id": "edge-street-live",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270502-curzon-clevedon"
+        },
+        {
+          "date": "06/05/2027",
+          "venue_id": "cheese-grain-frome",
+          "time": "Doors 7pm / Show Start 7.30pm",
+          "price": "£24 (+ £2)",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270506-cheese-grain-frome"
+        },
+        {
+          "date": "07/05/2027",
+          "venue_id": "old-rep-birmingham",
+          "time": "7.30pm",
+          "price": "From £16.50",
+          "ticket_url": "https://www.oldrep.co.uk/event-details/362731AGRGCMCBPGRKRTVRSQCTRPMNGVL/brian-bilston-how-to-lay-an-egg-with-a-horse-inside/",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270507-old-rep-birmingham"
+        },
+        {
+          "date": "08/05/2027",
+          "venue_id": "reading-concert-hall",
+          "time": "19:30",
+          "price": "£27.50 (inc. £3.50 cmsn)",
+          "ticket_url": "https://whatsonreading.com/book/841402",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270508-reading-concert-hall"
+        },
+        {
+          "date": "19/05/2027",
+          "venue_id": "lowther-pavilion-theatre-lytham-st-annes",
+          "time": "7.30pm",
+          "price": "£19.50-£24.50",
+          "ticket_url": "https://lowtherpavilion.co.uk/shows/edge-street-live-presents-brian-bilston-how-to-lay-an-egg-with-a-horse-inside/",
+          "promoter_id": "edge-street-live",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270519-lowther-pavilion-theatre-lytham-st-annes"
+        },
+        {
+          "date": "20/05/2027",
+          "venue_id": "playhouse-whitley-bay",
+          "time": "7.30pm",
+          "ticket_url": "https://www.playhousewhitleybay.co.uk/events/brian-bilston-how-to-lay-an-egg-with-a-horse-inside//",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270520-playhouse-whitley-bay"
+        },
+        {
+          "date": "21/05/2027",
+          "venue_id": "the-witham-barnard-castle",
+          "time": "7:30 pm",
+          "price": "Standard £23.50 | Premium £27",
+          "ticket_url": "https://thewitham.org.uk/event/brian-bilston-how-to-lay-an-egg-with-a-horse-inside/",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270521-the-witham-barnard-castle"
+        },
+        {
+          "date": "27/05/2027",
+          "venue_id": "pavilion-arts-centre-buxton",
+          "time": "7.15pm",
+          "price": "From £27.50",
+          "ticket_url": "https://buxtonoperahouse.org.uk/events/brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027/",
+          "isSpecial": true,
+          "eventId": "T-brian-bilston-how-to-lay-an-egg-with-a-horse-inside-2027-20270527-pavilion-arts-centre-buxton"
+        }
+      ],
+      "name": "How to Lay an Egg with a Horse Inside [2027]",
+      "performer_id": "brian-bilston",
+      "tour_description": "Touring to support the book \"How to Lay an Egg with a Horse Inside\".\n\n\n\nThis is a book to help people overcome their suspicion (or loathing) of poetry, and maybe even encourage a few to write it. Well, maybe that’s a bit ambitious. You might just want to read the poems instead, of which there are 140, on subjects as diverse as pedantry, climate change, boogie management, beekeeping, procrastination, Mondays, Elon Musk and death.",
+      "touring_event_flyer": "tour_brian_bilston_spring_2027.jpg",
+      "isPoetry": true
+    },
+    "luke-wright-yes": {
       "tour_name": "Luke Wright — Yes",
       "tour_dates": [
         {
@@ -2943,7 +3108,7 @@
           "ticket_url": "https://komediabrighton.ticketsolve.com/ticketbooth/shows/873667415/events/128664577",
           "isSpecial": true,
           "isSoldOut": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270128-komedia-brighton"
+          "eventId": "T-luke-wright-yes-20270128-komedia-brighton"
         },
         {
           "date": "29/01/2027",
@@ -2952,7 +3117,7 @@
           "price": "£16.00",
           "ticket_url": "https://poundarts.org.uk/whats-on/luke-wright-yes",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270129-pound-arts-corsham"
+          "eventId": "T-luke-wright-yes-20270129-pound-arts-corsham"
         },
         {
           "date": [
@@ -2973,7 +3138,7 @@
           "price": "£12.00 - £28.00",
           "ticket_url": "https://theatreroyal.org/events/luke-wright-yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270210-theatre-royal-bury-st-edmunds"
+          "eventId": "T-luke-wright-yes-20270210-theatre-royal-bury-st-edmunds"
         },
         {
           "date": "11/02/2027",
@@ -2982,7 +3147,7 @@
           "price": "£15.00 (+ £2.00)",
           "ticket_url": "https://www.phoenixarts.co.uk/whats-on/events/luke-wright-yes-2027-02-11",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270211-phoenix-arts-bordon"
+          "eventId": "T-luke-wright-yes-20270211-phoenix-arts-bordon"
         },
         {
           "date": "12/02/2027",
@@ -2991,7 +3156,7 @@
           "price": "£20.00",
           "ticket_url": "https://www.theploughartscentre.org.uk/event/luke-wright-yes",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270212-plough-arts-centre-torrington"
+          "eventId": "T-luke-wright-yes-20270212-plough-arts-centre-torrington"
         },
         {
           "date": "18/02/2027",
@@ -3000,7 +3165,7 @@
           "price": "£19",
           "ticket_url": "https://www.lighthousepoole.co.uk/event/luke-wright-yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270218-lighthouse-poole"
+          "eventId": "T-luke-wright-yes-20270218-lighthouse-poole"
         },
         {
           "date": "19/02/2027",
@@ -3009,7 +3174,7 @@
           "price": "£18.50",
           "ticket_url": "https://www.wiltshirecreative.co.uk/book/instance/641601",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270219-salisbury-arts-centre"
+          "eventId": "T-luke-wright-yes-20270219-salisbury-arts-centre"
         },
         {
           "date": "24/02/2027",
@@ -3018,7 +3183,7 @@
           "price": "£15.00 (+ £1.50)",
           "ticket_url": "https://www.wedgewood-rooms.co.uk/events/2027-02-24-luke-wright-yes-dot-the-wedgewood-rooms",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270224-wedgewood-rooms-portsmouth"
+          "eventId": "T-luke-wright-yes-20270224-wedgewood-rooms-portsmouth"
         },
         {
           "date": "25/02/2027",
@@ -3027,7 +3192,7 @@
           "price": "£16.00",
           "ticket_url": "https://www.favershamliteraryfestival.org/2027/r2-all/2027/flf27-luke-wright",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270225-old-brewery-store-faversham"
+          "eventId": "T-luke-wright-yes-20270225-old-brewery-store-faversham"
         },
         {
           "date": "26/02/2027",
@@ -3040,7 +3205,7 @@
             "hollie-mcnish"
           ],
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270226-corn-hall-diss"
+          "eventId": "T-luke-wright-yes-20270226-corn-hall-diss"
         },
         {
           "date": "27/02/2027",
@@ -3049,7 +3214,7 @@
           "price": "£15 - £22",
           "ticket_url": "https://www.wolseytheatre.co.uk/events/luke-wright-yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270227-new-wolsey-theatre"
+          "eventId": "T-luke-wright-yes-20270227-new-wolsey-theatre"
         },
         {
           "date": "05/03/2027",
@@ -3058,7 +3223,7 @@
           "price": "£16; £12 U26s",
           "ticket_url": "https://www.theatrebythelake.com/event/yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270305-theatre-by-the-lake-keswick"
+          "eventId": "T-luke-wright-yes-20270305-theatre-by-the-lake-keswick"
         },
         {
           "date": "06/03/2027",
@@ -3067,7 +3232,7 @@
           "price": "£18.00 (+ £2.50)",
           "ticket_url": "https://northernstage.co.uk/whats-on/luke-wright-yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270306-northern-stage-newcastle"
+          "eventId": "T-luke-wright-yes-20270306-northern-stage-newcastle"
         },
         {
           "date": "10/03/2027",
@@ -3076,7 +3241,7 @@
           "price": "£20.00 (+ £1.50)",
           "ticket_url": "https://www.pleasance.co.uk/event/yes",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270310-the-pleasance-london"
+          "eventId": "T-luke-wright-yes-20270310-the-pleasance-london"
         },
         {
           "date": "11/03/2027",
@@ -3085,7 +3250,7 @@
           "price": "Standard £16 | Pay more £22 | Pay less £11",
           "ticket_url": "https://oldfirestation.org.uk/whats-on/luke-wright-yes/",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270311-old-fire-station"
+          "eventId": "T-luke-wright-yes-20270311-old-fire-station"
         },
         {
           "date": "12/02/2027",
@@ -3094,7 +3259,7 @@
           "price": "£15",
           "ticket_url": "https://www.ticketsource.com/theatreshop/luke-wright-yes/2027-03-12/19:30/t-oezqjve",
           "isSpecial": true,
-          "eventId": "T-luke-wright-luke-wright-yes-20270212-theatre-shop-clevedon"
+          "eventId": "T-luke-wright-yes-20270212-theatre-shop-clevedon"
         }
       ],
       "name": "Luke Wright — Yes",
@@ -16203,7 +16368,7 @@
     },
     "the-crossing-church-worksop": {
       "id": "the-crossing-church-worksop",
-      "name": "THe Crossing Church, Worksop",
+      "name": "The Crossing Church, Worksop",
       "venue_type": "Other / unknown",
       "city": "Worksop",
       "postcode": "S80 2AT",
@@ -16284,6 +16449,22 @@
         -3.18259
       ]
     },
+    "assembly-roxy-edinburgh": {
+      "id": "assembly-roxy-edinburgh",
+      "name": "Assembly Roxy, Edinburgh",
+      "venue_type": "Other / unknown",
+      "city": "Edinburgh",
+      "postcode": "EH8 9SU",
+      "full_address": "Assembly Roxy,  2 Roxburgh Place, Edinburgh, EH8 9SU",
+      "url": "https://assemblyroxy.com/",
+      "email": "Roxy@assemblyfestival.com",
+      "phone": "+44 (0)131 623 3001",
+      "description": "Assembly Roxy is a vibrant performing arts venue, situated in the heart of Edinburgh's Old Town. Home to comedy, theatre, circus, spoken word, ceilidhs and more, creativity brings life to our historic former church.\n\n\n\nCentral — Our largest space encompasses the nave and aisles of the former church and is a very spacious and flexible room for filming. With tall ornate stone pillars and period features, the space dazzles when dressed or used as a blank canvas.\n\n\n\nUpstairs — Our traditional theatre space seats up to 169 in an end-on raked setup. The black box space has a classic feel and can be configured to have a separate audience entrance from Roxy Central if required making it perfect for a film screening or launch.",
+      "latlon": [
+        55.94742,
+        -3.18413
+      ]
+    },
     "voodoo-rooms-edinburgh": {
       "id": "voodoo-rooms-edinburgh",
       "name": "Voodoo Rooms, Edinburgh",
@@ -16347,6 +16528,23 @@
       "latlon": [
         55.87215,
         -4.27219
+      ]
+    },
+    "adelaide-place-glasgow": {
+      "id": "adelaide-place-glasgow",
+      "name": "Adelaide Place, Glasgow",
+      "venue_type": "Other / unknown",
+      "city": "188 Pitt Street  Glasgow",
+      "postcode": "G2 4HZ",
+      "full_address": "Adelaide Place, 188 Pitt Street, Glasgow, G2 4HZ",
+      "url": "https://www.adelaide.place/",
+      "email": "venue@adelaide.place",
+      "facebook": "AdelaidePlaceBaptistChurch",
+      "instagram": "adelaideplacebaptistchurch",
+      "description": "An all purpose venue for hire in the city centre of Glasgow, with a recently renovated 380+ capacity auditorium and flexible breakout spaces.\n\n\n\nWe can seat 110 people downstairs in theatre setup (up to 75 for sit down meals), with an additional 250+ upstairs in pew seating.",
+      "latlon": [
+        55.86459,
+        -4.26422
       ]
     },
     "pavilion-theatre-glasgow": {
@@ -16651,6 +16849,22 @@
       "latlon": [
         51.54387,
         0.69182
+      ]
+    },
+    "norwich-theatre-playhouse": {
+      "id": "norwich-theatre-playhouse",
+      "name": "Norwich Theatre Playhouse",
+      "venue_type": "Theatre",
+      "city": "Norwich",
+      "postcode": "NR3 1AB",
+      "full_address": "Norwich Theatre Playhouse, 42-58 St George’s St, Norwich, NR3 1AB",
+      "url": "https://norwichtheatre.org/your-visit/norwich-theatre-playhouse/",
+      "facebook": "norwichtheatre",
+      "instagram": "norwichtheatre",
+      "description": "A relaxed, intimate 300-seat riverside venue a 10-minute walk from the Theatre Royal. Since becoming a theatre it has become recognised as one of the best fringe venues in the country and is also home to the famous Playhouse Bar.",
+      "latlon": [
+        52.63245,
+        1.29458
       ]
     },
     "gibraltar-gardens-norwich": {
@@ -17111,6 +17325,35 @@
         -1.29359
       ]
     },
+    "ark-cliftonville-margate": {
+      "id": "ark-cliftonville-margate",
+      "name": "ARK Cliftonville, Margate",
+      "venue_type": "Other / unknown",
+      "city": "Margate",
+      "postcode": "CT9 2HP",
+      "full_address": "ARK Cliftonville, Albion Road, Margate, CT9 2HP",
+      "url": "https://www.arkcliftonville.com/",
+      "email": "info@cliftonvilleculturalspace.com",
+      "facebook": "arkcliftonville",
+      "latlon": [
+        51.38935,
+        1.3987
+      ]
+    },
+    "olbys-soul-cafe-margate": {
+      "id": "olbys-soul-cafe-margate",
+      "name": "Olby's Soul Cafe, Margate",
+      "venue_type": "Pub / bar / café",
+      "city": "Margate",
+      "postcode": "CT9 1DD",
+      "full_address": "Soul Café, 3–5 King Street, Margate, CT9 1DD",
+      "url": "https://olbyscreativehub.co.uk/creative-space/olbys-soul-cafe/",
+      "description": "Olby’s is part of a live music and recording network in Margate.",
+      "latlon": [
+        51.38984,
+        1.38275
+      ]
+    },
     "tom-thumb-theatre": {
       "id": "tom-thumb-theatre",
       "name": "Tom Thumb Theatre",
@@ -17287,6 +17530,22 @@
       "latlon": [
         50.4556034,
         -4.465947
+      ]
+    },
+    "the-hub-lichfield": {
+      "id": "the-hub-lichfield",
+      "name": "The Hub, Lichfield",
+      "venue_type": "Other / unknown",
+      "city": "Lichfield",
+      "postcode": "WS13 6LG",
+      "full_address": "The Hub at St Mary’s,  Market Square, Lichfield, WS13 6LG",
+      "url": "https://thehubstmarys.co.uk/",
+      "email": "hello@thehubstmarys.co.uk",
+      "phone": "01543 256611",
+      "description": "The Hub is a multi-use heritage and arts venue, in the centre of Lichfield.  We run a community coffee shop, gallery and varied programme of high-quality performing arts events.",
+      "latlon": [
+        52.6835,
+        -1.8277
       ]
     },
     "kings-head-lichfield": {
@@ -17824,6 +18083,21 @@
         -2.80965
       ]
     },
+    "new-century-hall-manchester": {
+      "id": "new-century-hall-manchester",
+      "name": "New Century Hall, Manchester",
+      "venue_type": "Other / unknown",
+      "city": "Manchester",
+      "postcode": "M4 4AH",
+      "full_address": "New Century Hall, 34 Hanover St, Manchester, M4 4AH",
+      "url": "https://newcenturymcr.com/",
+      "instagram": "newcenturymcr",
+      "description": "New Century is one of Manchester’s hidden gems and plays a big part in its musical heritage.\n\n\n\nWith a 1300 and 450 capacity live events rooms, separate bar, in house catering, external terrace and a creative college buzzing with emerging talent, it's more than a venue.",
+      "latlon": [
+        53.48671,
+        -2.23957
+      ]
+    },
     "fairfield-social-club-manchester": {
       "id": "fairfield-social-club-manchester",
       "name": "Fairfield Social Club, Manchester",
@@ -18135,6 +18409,24 @@
       "latlon": [
         53.8297,
         -1.95461
+      ]
+    },
+    "left-bank-leeds": {
+      "id": "left-bank-leeds",
+      "name": "Left Bank, Leeds",
+      "venue_type": "Other / unknown",
+      "city": "Leeds",
+      "postcode": "LS6 1LJ",
+      "full_address": "Left Bank, Cardigan Rd, Leeds, LS6 1LJ",
+      "url": "https://www.leftbankleeds.org.uk/",
+      "email": "hello@leftbankleeds.org.uk",
+      "phone": "0113 2785822",
+      "facebook": "leftbankleeds",
+      "instagram": "leftbankleeds",
+      "description": "Left Bank Leeds is a progressive space for creativity, culture and community.",
+      "latlon": [
+        53.80994,
+        -1.57434
       ]
     },
     "fox-newt-leeds": {
@@ -22550,6 +22842,22 @@
         -2.41266
       ]
     },
+    "dembe-theatre-tring": {
+      "id": "dembe-theatre-tring",
+      "name": "Dembe Theatre, Tring",
+      "venue_type": "Theatre",
+      "city": "Tring",
+      "postcode": "HP23 5QY",
+      "full_address": "DEMBE Theatre, Penny Royal Court, Station Road, Tring, HP23 5QY",
+      "url": "https://dembetheatre.org/",
+      "facebook": "https://www.facebook.com/profile.php?id=61557838154783",
+      "instagram": "dembetheatre",
+      "description": "The Auditorium encompasses a flat floor stage and auditorium with 196 tiered retractable seats, seating 120 in a cabaret style, or capacity for up to 350 for standing events, making it a versatile space that can cater for a variety of production styles",
+      "latlon": [
+        51.79845,
+        -0.63338
+      ]
+    },
     "wilstone-village-hall-tring": {
       "id": "wilstone-village-hall-tring",
       "name": "Wilstone Village Hall, Tring",
@@ -23256,6 +23564,22 @@
       "latlon": [
         50.91507,
         -1.48625
+      ]
+    },
+    "the-stables-wavendon": {
+      "id": "the-stables-wavendon",
+      "name": "The Stables, Wavendon",
+      "venue_type": "Other / unknown",
+      "city": "Milton Keynes",
+      "postcode": "MK17 8LU",
+      "full_address": "The Stables, Stockwell Lane, Wavendon, Milton Keynes, MK17 8LU",
+      "url": "https://stables.org/",
+      "facebook": "StablesMK",
+      "instagram": "stablesmk",
+      "description": "The Stables offers a perfect setting for a wide range of meetings, conferences, workshops, training sessions, product launches, networking events, award ceremonies, life celebrations, private hires and much more.\n\n\n\nWith a professional events team, a number of flexible layout options and spaces to accommodate up to 400 people, state of the art sound, lighting and AV facilities and first class catering, we can provide you with everything you need to deliver your perfect event.",
+      "latlon": [
+        52.02678,
+        -0.67616
       ]
     },
     "the-stables-2-wavendon": {
@@ -24161,6 +24485,22 @@
         -1.47377
       ]
     },
+    "civic-theatre-rotherham": {
+      "id": "civic-theatre-rotherham",
+      "name": "Civic Theatre, Rotherham",
+      "venue_type": "Theatre",
+      "city": "Rotherham",
+      "postcode": "S65 1EB",
+      "full_address": "Rotherham Civic Theatre, Catherine St, Rotherham, S65 1EB",
+      "url": "https://www.rotherhamcivictheatre.co.uk/",
+      "facebook": "RotherhamTheatre",
+      "instagram": "rotherhamcivictheatre",
+      "description": "Our Auditorium seats 364 people and is ideal for performances, corporate presentations, or achievement ceremonies. A range of lighting and sound packages can be arranged with our technical team for your booking.\n\n\n\nThe Annexe is a bright and airy space ideal for rehearsals, workshops, and presentations. The Annex can accommodate up to 136 people.\n\n\n\nOur café space and bar area are ideal for intimate meetings, presentations, or community groups to gather. This area is suitable for up to 30 people.",
+      "latlon": [
+        53.43109,
+        -1.35177
+      ]
+    },
     "greystones-sheffield": {
       "id": "greystones-sheffield",
       "name": "Greystones, Sheffield",
@@ -24978,6 +25318,20 @@
       "latlon": [
         52.771,
         -1.209
+      ]
+    },
+    "leicester-y-theatre": {
+      "id": "leicester-y-theatre",
+      "name": "Leicester Y Theatre",
+      "venue_type": "Theatre",
+      "city": "Leicester",
+      "postcode": "LE1 6EY",
+      "full_address": "Y Theatre, 7 East Street, Leicester, LE1 6EY",
+      "url": "https://ytheatre.co.uk/",
+      "facebook": "TheYTheatre",
+      "latlon": [
+        52.63196,
+        -1.12697
       ]
     },
     "braunstone-civic-centre": {
