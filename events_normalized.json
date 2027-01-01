@@ -2934,6 +2934,21 @@
     }
   },
   "tours": {
+    "jess-silk-jess-silk-summer-tour-2027": {
+      "tour_name": "Jess Silk Summer Tour 2027",
+      "tour_dates": [
+        {
+          "date": "18/06/2027",
+          "venue_id": "the-giffard-arms-wolverhampton",
+          "isSpecial": true,
+          "eventId": "T-jess-silk-jess-silk-summer-tour-2027-20270618-the-giffard-arms-wolverhampton"
+        }
+      ],
+      "name": "Jess Silk Summer Tour 2027",
+      "performer_id": "jess-silk",
+      "touring_event_flyer": "tour_jess_silk_summer_2027.png",
+      "isMusic": true
+    },
     "georgie-jones-more-ups-than-downs": {
       "tour_name": "More Ups Than Downs",
       "tour_dates": [
@@ -3945,17 +3960,15 @@
             "matt-johnson"
           ],
           "isSpecial": true,
-          "eventId": "T-jess-silk-winter-tour-2027-20270129-prohibition-recording-studios-liverpool"
+          "eventId": "T-jess-silk-winter-tour-2027-20270129-prohibition-recording-studios-liverpool",
+          "isSoldOut": true
         },
         {
           "date": "30/01/2027",
-          "venue_id": "dubrek-studios-derby",
-          "other_performer_ids": [
-            "matt-johnson",
-            "sam-draisey"
-          ],
+          "venue_id": "station-hotel-ashton-under-lyne",
           "isSpecial": true,
-          "eventId": "T-jess-silk-winter-tour-2027-20270130-dubrek-studios-derby"
+          "previous_id": "T-jess-silk-winter-tour-2027-20270130-dubrek-studios-derby",
+          "eventId": "T-jess-silk-winter-tour-2027-20270130-station-hotel-ashton-under-lyne"
         },
         {
           "date": "06/02/2027",
@@ -3967,18 +3980,25 @@
           "date": "12/02/2027",
           "venue_id": "the-ropemakers-bridport",
           "isSpecial": true,
-          "eventId": "T-jess-silk-winter-tour-2027-20270212-the-ropemakers-bridport"
+          "eventId": "T-jess-silk-winter-tour-2027-20270212-the-ropemakers-bridport",
+          "other_performer_ids": [
+            "matt-johnson"
+          ]
         },
         {
           "date": "14/02/2027",
           "venue_id": "duke-of-wellington-shoreham-by-sea",
           "isSpecial": true,
-          "eventId": "T-jess-silk-winter-tour-2027-20270214-duke-of-wellington-shoreham-by-sea"
+          "eventId": "T-jess-silk-winter-tour-2027-20270214-duke-of-wellington-shoreham-by-sea",
+          "other_performer_ids": [
+            "attila-the-stockbroker",
+            "matt-johnson"
+          ]
         }
       ],
       "name": "Jess Silk Winter Tour 2027",
       "performer_id": "jess-silk",
-      "touring_event_flyer": "tour_jess_silk_winter_q1_2027.jpg",
+      "touring_event_flyer": "tour_jess_silk_winter_q1_2027.png",
       "isMusic": true
     },
     "gaz-brookfield-autumn-2026": {
@@ -17104,6 +17124,23 @@
       "latlon": [
         52.9268849,
         -1.2177308
+      ]
+    },
+    "wainsgate-chapel-hebden-bridge": {
+      "id": "wainsgate-chapel-hebden-bridge",
+      "name": "Wainsgate Chapel, Hebden Bridge",
+      "venue_type": "Church / faith venue",
+      "city": "Hebden Bridge",
+      "postcode": "HX7 8SU",
+      "full_address": "Wainsgate Chapel, Wainsgate Lane, Old Town, Hebden Bridge, HX7 8SU",
+      "url": "https://wainsgate.co.uk/",
+      "email": "contact@wainsgate.co.uk",
+      "facebook": "wainsgate",
+      "instagram": "wainsgatechapel",
+      "description": "Perched above Hebden Bridge, Wainsgate Chapel is full of character and calm.\n\n\n\nTHE SUNDAY SCHOOL — A generous space, great for rehearsals – Capacity 100\n\n\n\nTHE CHAPEL — A beautiful, resonant space for music rehearsals and workshops – Capacity 200",
+      "latlon": [
+        53.75438,
+        -2.00436
       ]
     },
     "stubbing-wharf-hebden": {
