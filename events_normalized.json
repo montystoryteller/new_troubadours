@@ -2936,6 +2936,7 @@
   "tours": {
     "harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027": {
       "tour_name": "If You're Harry And You Poet, Clap Your Hands 2027",
+      "isPoetry": true,
       "tour_dates": [
         {
           "date": "10/02/2027",
