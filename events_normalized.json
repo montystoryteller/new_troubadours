@@ -2934,6 +2934,117 @@
     }
   },
   "tours": {
+    "harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027": {
+      "tour_name": "If You're Harry And You Poet, Clap Your Hands 2027",
+      "tour_dates": [
+        {
+          "date": "10/02/2027",
+          "venue_id": "civic-theatre-rotherham",
+          "time": "7.30pm",
+          "price": "£15 / £18",
+          "ticket_url": "https://rotherhamtheatres.ticketsolve.com/ticketbooth/shows/1173669782",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270210-civic-theatre-rotherham"
+        },
+        {
+          "date": "11/02/2027",
+          "venue_id": "y-theatre-leicester",
+          "time": "19:30",
+          "price": "£16 / £18 (+ £1.50)",
+          "ticket_url": "https://ytheatre.ticketsolve.com/ticketbooth/shows/1173678758",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270211-y-theatre-leicester"
+        },
+        {
+          "date": "20/02/2027",
+          "venue_id": "old-brewery-store-faversham",
+          "time": "8:00 pm  10:00 pm",
+          "price": "£16.00",
+          "ticket_url": "https://www.favershamliteraryfestival.org/2027/r2-all/2027/flf27-harry-baker",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270220-old-brewery-store-faversham"
+        },
+        {
+          "date": "24/02/2027",
+          "venue_id": "ark-cliftonville-margate",
+          "time": "7:30 pm — 9:30 pm",
+          "price": "£12",
+          "ticket_url": "https://www.eventbrite.com/e/something-borrowed-with-harry-baker-ft-georgie-jones-tickets-2004009003877?aff=oddtdtcreator&keep_tld=true",
+          "other_performer_ids": [
+            "georgie-jones"
+          ],
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270224-ark-cliftonville-margate"
+        },
+        {
+          "date": [
+            "10/03/2027",
+            "11/03/2027"
+          ],
+          "venue_id": "the-attic-southampton",
+          "time": "5-7pm and 8-10pm",
+          "price": "£18 (+ £1.50)",
+          "isSpecial": true
+        },
+        {
+          "date": "24/03/2027",
+          "venue_id": "northern-stage-newcastle",
+          "price": "£15.00",
+          "ticket_url": "https://northernstage.co.uk/whats-on/harry-baker/",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270324-northern-stage-newcastle"
+        },
+        {
+          "date": "29/03/2027",
+          "venue_id": "olbys-soul-cafe-margate",
+          "time": "Doors Open: 19:00 Starts: 20:00",
+          "price": "£15 (+ £1.50) / £12 (+ £1.20)",
+          "ticket_url": "https://www.seetickets.com/event/harry-baker/olby-s-creative-hub/3764402",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270329-olbys-soul-cafe-margate"
+        },
+        {
+          "date": "05/05/2027",
+          "venue_id": "new-century-hall-manchester",
+          "time": "Doors Open: 19:00 Starts: 19:30",
+          "price": "£18.00 (+ £4)",
+          "ticket_url": "https://bandonthewall.seetickets.com/event/harry-baker-if-you-re-harry-and-you-poet-clap-your-hands/new-century-hall/3734719",
+          "isSpecial": true,
+          "isSoldOut": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270505-new-century-hall-manchester"
+        },
+        {
+          "date": "06/05/2027",
+          "venue_id": "adelaide-place-glasgow",
+          "time": "6-8pm & 8.30-10.30pm",
+          "ticket_url": "https://www.eventbrite.com/e/glasgow-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-tickets-2005457229559?aff=oddtdtcreator",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270506-adelaide-place-glasgow"
+        },
+        {
+          "date": "11/05/2027",
+          "venue_id": "left-bank-leeds",
+          "time": "6-8pm & 8.30-10.30pm",
+          "price": "£18 (+ £2.21) / £15 (+ £1.96)",
+          "ticket_url": "https://www.eventbrite.com/e/leeds-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-tickets-2005083576954",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270511-left-bank-leeds"
+        },
+        {
+          "date": "22/05/2027",
+          "venue_id": "dembe-theatre-tring",
+          "time": "Doors 6:45 PM, Start 7:30 PM",
+          "ticket_url": "https://www.get-stuffed.biz/whats-on/harry-baker-tender",
+          "isSpecial": true,
+          "eventId": "T-harry-baker-if-youre-harry-and-you-poet-clap-your-hands-2027-20270522-dembe-theatre-tring"
+        }
+      ],
+      "name": "If You're Harry And You Poet, Clap Your Hands 2027",
+      "performer_id": "harry-baker",
+      "touring_event_flyer": "tour_harry_baker_early_2027.jpg",
+      "isSpecial": true
+    },
     "jess-silk-jess-silk-summer-tour-2027": {
       "tour_name": "Jess Silk Summer Tour 2027",
       "tour_dates": [
@@ -4688,7 +4799,7 @@
         },
         {
           "date": "19/11/2026",
-          "venue_id": "sub-rooms-stroud",
+          "venue_id": "subscription-rooms-stroud",
           "time": "Doors: 18:30, Start: 19:30",
           "price": "£28 - £32.50",
           "ticket_url": "https://thesubrooms.co.uk/whats-on/brian-bilston/",
@@ -25240,20 +25351,23 @@
         -2.22504
       ]
     },
-    "sub-rooms-stroud": {
-      "id": "sub-rooms-stroud",
-      "name": "Sub rooms, Stroud",
+    "subscription-rooms-stroud": {
+      "id": "subscription-rooms-stroud",
+      "previous_id": "sub-rooms-stroud",
+      "name": "Subscription Rooms, Stroud",
       "venue_type": "Other / unknown",
       "city": "Stroud",
       "postcode": "GL5 1AE",
       "full_address": "The Subscription Rooms, George St, Stroud, GL5 1AE",
       "url": "https://thesubrooms.co.uk/",
+      "phone": "01453 796880",
+      "contact_form": "https://thesubrooms.co.uk/contact/",
       "facebook": "TheSubRooms",
       "instagram": "thesubrooms",
-      "description": "The Sub Rooms is a vital community hub, Stroud’s home for creativity, music and joy.\n\n\n\nIt is a place for all people at all stages of their lives. It is a unique venue providing an innovative programme of music, dance, theatre, visual arts, spoken word, exhibitions and workshops. It is a vibrant public space that enables everyone to come together to form a community.\n\n\n\nWe provide an enhanced and varied programme of arts events and experiences that take place in a community-focused accessible venue with well-appointed flexible performance spaces and welcoming bar and cafe facilities.\n\n\n\nThe Subscription Rooms were originally built by public subscription and sit physically and culturally at the heart of the town. Maintaining and acknowledging this sense of community ownership is key to our success – and we invite everyone to come and be part of our journey.",
+      "description": "The Sub Rooms has several spaces you can hire for your own concerts, events and parties and can offer a range of technical facilities and catering options to suit your needs. Our spaces can accommodate as few as 2 people, or as many as 500. The various spaces work equally well as meeting rooms, function rooms or training rooms.\n\n\n\nCentral Bar & Kitchen — An intimate performance and meeting space. — Max no of people: 80\n\n\n\nThe Ballroom — 500 standing, 390 seated\n\n\n\nGeorge Room — max 60",
       "latlon": [
-        51.74498,
-        -2.21703
+        51.74496,
+        -2.21709
       ]
     },
     "star-anise-cafe-stroud": {
@@ -25357,9 +25471,9 @@
         -1.209
       ]
     },
-    "leicester-y-theatre": {
-      "id": "leicester-y-theatre",
-      "name": "Leicester Y Theatre",
+    "y-theatre-leicester": {
+      "id": "y-theatre-leicester",
+      "name": "Y Theatre, Leicester",
       "venue_type": "Theatre",
       "city": "Leicester",
       "postcode": "LE1 6EY",
