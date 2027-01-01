@@ -2920,6 +2920,15 @@
           "ticket_url": "https://billetto.co.uk/e/the-mighty-goddess-stories-songs-spells-tickets-1988176",
           "venue_id": "tom-thumb-theatre",
           "eventId": "R-sally-pomme-clayton-mighty-goddess-20261127-tom-thumb-theatre"
+        },
+        {
+          "date": "20/01/2027",
+          "time": "Doors 7pm start 7.30pm",
+          "price": "£8 / £6",
+          "club": "stinginthetale",
+          "event_flyer": "2027_01_20_pomme_goddess_lock91.jpg",
+          "venue_id": "lock-91-bar-manchester",
+          "eventId": "R-sally-pomme-clayton-mighty-goddess-20270120-lock-91-bar-manchester"
         }
       ]
     }
@@ -15159,6 +15168,7 @@
       "date_added": "15/07/2026",
       "time": "7.30pm for 8pm start",
       "club": "blast",
+      "event_flyer": "2027_01_15_mace_herbs_blast.jpg",
       "price": "£10",
       "isSpecial": true,
       "eventId": "20270115-claire-mace-town-hall-bishops-castle"
@@ -19951,6 +19961,23 @@
         -1.26093
       ]
     },
+    "chipping-norton-theatre": {
+      "id": "chipping-norton-theatre",
+      "name": "Chipping Norton Theatre",
+      "venue_type": "Theatre",
+      "city": "Chipping Norton",
+      "postcode": "OX7 5NL",
+      "full_address": "Chipping Norton Theatre, 2 Spring Street, Chipping Norton, OX7 5NL",
+      "url": "https://www.chippingnortontheatre.com/",
+      "phone": "01608 642349",
+      "facebook": "ChippingNortonTheatre",
+      "instagram": "chippytheatre",
+      "description": "Auodtorium — Ideal for performances and film screenings as well as lectures, conferences and celebrations, the Auditorium can seat up to 220 guests. Adjoining the Bar and Foyer on the ground floor, it has a complete range of professional lighting and is fully equipped for presentations, DJs, bands and of course live performances.",
+      "latlon": [
+        51.94306,
+        -1.54496
+      ]
+    },
     "burton-taylor-studio-oxford": {
       "id": "burton-taylor-studio-oxford",
       "name": "Burton Taylor Studio",
@@ -20112,6 +20139,22 @@
       "latlon": [
         52.47517,
         -1.88141
+      ]
+    },
+    "old-rep-birmingham": {
+      "id": "old-rep-birmingham",
+      "name": "Old Rep, Birmingham",
+      "venue_type": "Other / unknown",
+      "city": "Birmingham",
+      "postcode": "B5 4DY",
+      "full_address": "The Old Rep Theatre, Station Street, Birmingham, B5 4DY",
+      "url": "https://www.oldrep.co.uk/",
+      "facebook": "TheOldRepTheatre",
+      "instagram": "TheOldRepTheatre",
+      "description": "The Old Rep Theatre has been a fixture of Birmingham since 1913. As the UK’s oldest repetory theatre it holds a place in the history books.\n\n\n\nOld Rep Stage\nMax Capacity: 380\n\n\n\nThe Old Rep Stage has a seating capacity of 257 in the Stalls and 123 in the Balcony, totalling 380. Offering a raked stage, hemp and winch fly system and orchestra pit, the theatre’s grade II listed status offers tons of character. Whilst the Stalls and Hinckley Bar are wheelchair accessible, due to the age of the building the backstage area is accessed by stairs only.",
+      "latlon": [
+        52.47655,
+        -1.89886
       ]
     },
     "merlins-cafe-bar-birmingham": {
@@ -20427,6 +20470,20 @@
         -1.94348
       ]
     },
+    "reading-concert-hall": {
+      "id": "reading-concert-hall",
+      "name": "Reading Concert Hall",
+      "venue_type": "Other / unknown",
+      "city": "Reading",
+      "postcode": "RG1 1QH",
+      "full_address": "The Concert Hall, Reading Town Hall, Blagrave Street, Reading, RG1 1QH",
+      "url": "https://whatsonreading.com/venues/town-hall/whats-on",
+      "facebook": "ReadingTownHall",
+      "latlon": [
+        51.45698,
+        -0.96982
+      ]
+    },
     "silchester-village-hall-reading": {
       "id": "silchester-village-hall-reading",
       "name": "Silchester Village Hall",
@@ -20641,6 +20698,22 @@
         -3.5315
       ]
     },
+    "playhouse-whitley-bay": {
+      "id": "playhouse-whitley-bay",
+      "name": "Playhouse, Whitley Bay",
+      "venue_type": "Theatre",
+      "city": "Whitley Bay",
+      "postcode": "NE26 1LZ",
+      "full_address": "PLAYHOUSE, Marine Avenue, Whitley Bay, NE26 1LZ",
+      "url": "https://www.playhousewhitleybay.co.uk/",
+      "facebook": "playhousewb",
+      "instagram": "playhouse_whitleybay",
+      "description": "The venue boasts 638 luxury auditorium seats.",
+      "latlon": [
+        55.04675,
+        -1.44997
+      ]
+    },
     "northern-stage-newcastle": {
       "id": "northern-stage-newcastle",
       "name": "Northern Stage, Newcastle",
@@ -20669,6 +20742,24 @@
       "latlon": [
         54.970653,
         -1.628815
+      ]
+    },
+    "the-witham-barnard-castle": {
+      "id": "the-witham-barnard-castle",
+      "name": "The Witham, Barnard Castle",
+      "venue_type": "Other / unknown",
+      "city": "Barnard Castle",
+      "postcode": "DL12 8LY",
+      "full_address": "The Witham, 3 Horse Market, Barnard Castle, DL12 8LY",
+      "url": "https://thewitham.org.uk/",
+      "email": "info@thewitham.org.uk",
+      "phone": "01833 631107",
+      "facebook": "https://www.facebook.com/TheWitham/?ref=hl",
+      "instagram": "the_witham",
+      "description": "For more than 150 years, The Witham has been at the heart of Barnard Castle and Teesdale's cultural and community life. We offer all sorts of events – theatre, music, art, dance, film, comedy and classes.\n\n\n\nThe Georgian-style Witham Room — This lovely room has high ceilings and lots of natural light. Overlooking the town, and accessible by stairs or a lift, it is a great space for small numbers up to a maximum of 60 people.\n\n\n\nThe Victorian Music Hall — this spacious heritage room can be set up in a variety of different ways. We can slide the raked seating away and use the whole area for, say, an indoor market during the day. Or we can close the acoustic curtains on three sides to make it cosy and create a more intimate feel for between about 50 and 150 people, we can dress up the tables and add some great lighting.",
+      "latlon": [
+        54.54384,
+        -1.92365
       ]
     },
     "seven-stars-falmouth": {
@@ -21484,6 +21575,22 @@
         -2.74988
       ]
     },
+    "theatre-severn-shrewsbury": {
+      "id": "theatre-severn-shrewsbury",
+      "name": "Walker Theatre, Shrewsbury",
+      "venue_type": "Theatre",
+      "city": "Shrewsbury",
+      "postcode": "SY3 8FT",
+      "full_address": "Theatre Severn, Frankwell Quay, Shrewsbury, SY3 8FT",
+      "url": "https://www.theatresevern.co.uk/",
+      "facebook": "https://en-gb.facebook.com/theatresevern",
+      "instagram": "theatre.severn",
+      "description": "Auditorium — 650-seat theatre with seating across three levels.\n\n\n\nWalker Theatre — A 250-seat studio theatre which can also host flat floor events and standing gigs.",
+      "latlon": [
+        52.71071,
+        -2.75771
+      ]
+    },
     "alberts-shed-shrewsbury": {
       "id": "alberts-shed-shrewsbury",
       "name": "Alberts Shed, Shrewsbury",
@@ -21811,6 +21918,22 @@
       "latlon": [
         51.45679,
         -2.57905
+      ]
+    },
+    "curzon-clevedon": {
+      "id": "curzon-clevedon",
+      "name": "Curzon Clevedon",
+      "venue_type": "Other / unknown",
+      "city": "Clevedon",
+      "postcode": "BS21 6NN",
+      "full_address": "Curzon Clevedon, 46 Old Church Road, Clevedon, BS21 6NN",
+      "url": "https://www.curzon.org.uk/",
+      "facebook": "CurzonClevedon",
+      "instagram": "curzonclevedon",
+      "description": "STUDIO 44 — The perfect place for parties of up to 12\n\n\n\nTHE AUDITORIUM & BALCONY — Seats: downstairs auditorium 331, balcony 49",
+      "latlon": [
+        51.436,
+        -2.85463
       ]
     },
     "theatre-shop-clevedon": {
@@ -22335,6 +22458,24 @@
       "latlon": [
         52.58234,
         -2.12478
+      ]
+    },
+    "pavilion-arts-centre-buxton": {
+      "id": "pavilion-arts-centre-buxton",
+      "name": "Pavilion Arts Centre, Buxton",
+      "venue_type": "Arts centre / venue",
+      "city": "Buxton",
+      "postcode": "SK17 6XN",
+      "full_address": "Pavilion Arts Centre, Water Street, Buxton, SK17 6XN",
+      "url": "https://buxtonoperahouse.org.uk/",
+      "email": "admin@boh.org.uk",
+      "phone": "01298 72050",
+      "facebook": "BuxtonOpHouse",
+      "instagram": "buxtonoperahouse",
+      "description": "Located in the heart of Buxton, we operate and programme two much-loved heritage theatres, Buxton Opera House and the Pavilion Arts Centre.\n\n\n\nLovingly restored in 2001, Buxton Opera House is one of the UK’s finest examples of Frank Matcham’s theatre design. With 902 seats, its beautiful interior and cosy atmosphere create a magical setting for live performances.\n\n\n\nJust behind Buxton Opera House is the Pavilion Arts Centre, a flexible venue with 355 seats. It’s perfect for smaller performances like drama, stand-up comedy, and live music, including the popular Buxton Buzz Comedy Club and Coffee Concerts.",
+      "latlon": [
+        53.25837,
+        -1.917
       ]
     },
     "taddington-village-hall-bramwell-memorial-institute": {
@@ -24129,6 +24270,22 @@
         -4.14288
       ]
     },
+    "cheese-grain-frome": {
+      "id": "cheese-grain-frome",
+      "name": "Cheese & Grain, Frome",
+      "venue_type": "Other / unknown",
+      "city": "Frome",
+      "postcode": "BA11 1BE",
+      "full_address": "se & Grain, Market Yard, Frome, BA11 1BE",
+      "url": "https://www.cheeseandgrain.com/",
+      "facebook": "cheeseandgrain",
+      "instagram": "cheesegrainfrome",
+      "description": "The Cheese and Grain (charity no. 1108074) is an iconic independent venue located in the heart of Frome, Somerset. The venue is a dynamic hub for live music, community events, and the cultural heartbeat of the area.",
+      "latlon": [
+        51.2332,
+        -2.32025
+      ]
+    },
     "nunney-village-hall-frome": {
       "id": "nunney-village-hall-frome",
       "name": "Nunney Village Hall, Frome",
@@ -24182,6 +24339,20 @@
       "latlon": [
         53.1969,
         -2.88216
+      ]
+    },
+    "lowther-pavilion-theatre-lytham-st-annes": {
+      "id": "lowther-pavilion-theatre-lytham-st-annes",
+      "name": "Lowther Pavilion Theatre, Lytham St Annes",
+      "venue_type": "Theatre",
+      "city": "Lytham St Annes",
+      "postcode": "FY8 5QQ",
+      "full_address": "Lowther Pavilion & Gardens, Lowther Pavilion, West Beach, Lytham St Annes, FY8 5QQ",
+      "url": "https://lowtherpavilion.co.uk",
+      "facebook": "LowtherPavilion",
+      "latlon": [
+        53.73547,
+        -2.97179
       ]
     },
     "waterloo-music-bar-blackpool": {
